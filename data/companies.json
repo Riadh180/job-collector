@@ -16329,7 +16329,9 @@
   "slug": "tolken",
   "addedBy": "probe 2026-11-23",
   "lastOk": "2026-11-27",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Reddit, Inc.",
@@ -16418,7 +16420,9 @@
   "slug": "featherlessai",
   "addedBy": "probe 2026-11-24",
   "lastOk": "2026-11-27",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "RealDefense",
@@ -17233,6 +17237,29 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "buildops",
+  "addedBy": "probe 2026-11-28",
+  "lastOk": "2026-11-28"
+ },
+ {
+  "name": "PriceLabs",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "pricelabs",
+  "addedBy": "probe 2026-11-28"
+ },
+ {
+  "name": "Project Q GmbH",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "project-q",
+  "tld": "de",
+  "addedBy": "probe 2026-11-28"
+ },
+ {
+  "name": "Flow Engineering",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "flowengineering",
   "addedBy": "probe 2026-11-28",
   "lastOk": "2026-11-28"
  }
