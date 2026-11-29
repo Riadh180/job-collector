@@ -1644,6 +1644,59 @@ def _job_id_in(url):
     return m[-1] if m else ""
 
 
+_ATS_CACHE = {}
+_ATS_LOCK = threading.Lock()
+
+
+def _ats_feed(key, url):
+    with _ATS_LOCK:
+        if key in _ATS_CACHE:
+            return _ATS_CACHE[key]
+    try:
+        code, body = http(url, timeout=20)
+        val = (code, body.decode("utf-8", "replace") if isinstance(body, bytes) else str(body))
+    except Exception:
+        val = (0, "")
+    with _ATS_LOCK:
+        _ATS_CACHE[key] = val
+    return val
+
+
+def ats_listed(url):
+    """29 Nov 2026: a closed Personio job page still loaded its title, so a page that opens proves nothing.
+    Ask the ATS's public feed / API instead. True = listed, False = not listed (closed), None = can't tell."""
+    u = url or ""
+    m = re.search(r"https?://([a-z0-9-]+)\.jobs\.personio\.(?:de|com)/job/(\d+)", u)
+    if m:
+        code, body = _ats_feed("personio:" + m.group(1), f"https://{m.group(1)}.jobs.personio.de/xml?language=de")
+        if code != 200 or "<position" not in body:
+            return None
+        return f"<id>{m.group(2)}</id>" in body
+    m = re.search(r"https?://(?:job-boards|boards)(\.eu)?\.greenhouse\.io/([^/]+)/jobs/(\d+)", u)
+    if m:
+        api = "https://boards-api" + (m.group(1) or "") + f".greenhouse.io/v1/boards/{m.group(2)}/jobs/{m.group(3)}"
+        code, _ = _ats_feed("gh:" + api, api)
+        return True if code == 200 else False if code == 404 else None
+    m = re.search(r"https?://jobs\.(eu\.)?lever\.co/([^/]+)/([0-9a-f-]{36})", u)
+    if m:
+        api = "https://api." + (m.group(1) or "") + f"lever.co/v0/postings/{m.group(2)}/{m.group(3)}"
+        code, _ = _ats_feed("lever:" + api, api)
+        return True if code == 200 else False if code == 404 else None
+    m = re.search(r"https?://jobs\.ashbyhq\.com/([^/]+)/([0-9a-f-]{36})", u)
+    if m:
+        code, body = _ats_feed("ashby:" + m.group(1), f"https://api.ashbyhq.com/posting-api/job-board/{m.group(1)}")
+        if code != 200 or '"jobs"' not in body:
+            return None
+        return m.group(2) in body
+    m = re.search(r"https?://([a-z0-9-]+)\.recruitee\.com/o/([a-z0-9-]+)", u)
+    if m:
+        code, body = _ats_feed("recruitee:" + m.group(1), f"https://{m.group(1)}.recruitee.com/api/offers/")
+        if code != 200 or '"offers"' not in body:
+            return None
+        return f'"slug":"{m.group(2)}"' in body.replace(" ", "")
+    return None
+
+
 def check_links(matches, budget_s=8 * 60):
     """Sets linkStatus on every match: "ok", "gone" or "unchecked" (site did not answer / blocked us).
     Board jobs whose ad redirects to the employer get url = the employer page (boardUrl keeps the old one)."""
@@ -1693,7 +1746,12 @@ def check_links(matches, budget_s=8 * 60):
                 status, note = "unchecked", "empty page"
             else:
                 status, note = "ok", "opened " + NOW.strftime("%Y-%m-%d")
-                if final and final != url and not BOARD_HOSTS.search(final) and \
+                listed = ats_listed(final or url)
+                if listed is False:
+                    status, note = "gone", "not listed in the employer's job feed any more (page still loads)"
+                elif listed:
+                    note = "listed in the employer's job feed " + NOW.strftime("%Y-%m-%d")
+                if status == "ok" and final and final != url and not BOARD_HOSTS.search(final) and \
                         m["source"] in ("adzuna", "jooble", "careerjet", "arbeitnow", "himalayas", "jobicy",
                                         "remotive", "remoteok", "workingnomads", "weworkremotely"):
                     m["boardUrl"] = url
