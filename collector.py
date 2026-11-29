@@ -2074,8 +2074,13 @@ def fl_accept(r):
         return None
     f = fl_facts(r["title"], desc + " " + r.pop("_snippet", ""))
     if r["source"].startswith("linkedin"):
-        emp = (r.get("employment") or "").lower()
-        if emp and not re.search(r"contract|freelance|temporary|befristet|vertrag", emp):
+        # 27 Nov 2026: LinkedIn's contract filter returned mostly permanent jobs in Germany. Keep a LinkedIn
+        # job only when its own page was read and says it is freelance / contract / a project.
+        emp = (r.get("employment") or r.get("employmentType") or "").lower()
+        is_fl = re.search(r"contract|freelance|temporary|befristet|vertrag", emp) or \
+            re.search(r"freelance|freiberuf|selbstständig|selbststaendig|contractor|\bcontract\b|projektbasis|"
+                      r"projekteinsatz|stundensatz|hourly rate|day rate|tagessatz|b2b", desc[:6000], re.I)
+        if not desc or not is_fl:
             FL_FUNNEL["not_freelance"] = FL_FUNNEL.get("not_freelance", 0) + 1
             return None
         if f["remotePct"] is None and r.get("remote"):
