@@ -811,10 +811,10 @@
     "pause": 1.0
   },
   "freelance": {
-    "_note": "Freelance projects (added 27 Nov 2026). Kept apart from permanent jobs: written to out/freelance.json. Riadh: min. €75/h, remote or NRW, some travel OK, full-time and part-time.",
+    "_note": "Freelance projects (added 27 Nov 2026). Kept apart from permanent jobs: written to out/freelance.json. Riadh: min. €65/h (first freelance project; ask €75/h), remote or NRW, some travel OK, full-time and part-time.",
     "enabled": true,
     "minutes": 8,
-    "rate_floor_eur": 75,
+    "rate_floor_eur": 65,
     "min_remote_pct_outside_nrw": 50,
     "max_age_days": 30,
     "freelancermap": {
