@@ -4331,7 +4331,7 @@
   "slug": "quincus",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "ISEE",
@@ -4455,7 +4455,7 @@
   "slug": "overmind",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Chooose",
@@ -4788,7 +4788,7 @@
   "slug": "buildingswell",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Field AI",
@@ -5490,7 +5490,7 @@
   "slug": "xage-security",
   "addedBy": "probe 2026-10-08",
   "lastOk": "2026-11-29",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Jalasoft",
@@ -8508,7 +8508,7 @@
   "ats": "workable",
   "slug": "houst",
   "addedBy": "probe 2026-10-14",
-  "lastOk": "2026-11-28"
+  "lastOk": "2026-11-30"
  },
  {
   "name": "CoLab Software",
@@ -12532,8 +12532,7 @@
   "ats": "lever",
   "slug": "arcadia",
   "addedBy": "probe 2026-11-02",
-  "lastOk": "2026-11-29",
-  "failCount": 1
+  "lastOk": "2026-11-30"
  },
  {
   "name": "Konecranes",
@@ -17444,6 +17443,22 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "sailorhealth",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Relae",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "relae",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "IP Fabric",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "ipfabric",
   "addedBy": "probe 2026-11-30",
   "lastOk": "2026-11-30"
  }
