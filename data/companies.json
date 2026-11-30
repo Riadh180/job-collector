@@ -4331,7 +4331,7 @@
   "slug": "quincus",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "ISEE",
@@ -4455,7 +4455,7 @@
   "slug": "overmind",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Chooose",
@@ -4788,7 +4788,7 @@
   "slug": "buildingswell",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Field AI",
@@ -5490,7 +5490,7 @@
   "slug": "xage-security",
   "addedBy": "probe 2026-10-08",
   "lastOk": "2026-11-29",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Jalasoft",
@@ -8981,7 +8981,8 @@
   "ats": "lever",
   "slug": "weride",
   "addedBy": "probe 2026-10-16",
-  "lastOk": "2026-11-30"
+  "lastOk": "2026-11-30",
+  "failCount": 1
  },
  {
   "name": "Trading212",
@@ -17459,6 +17460,14 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "ipfabric",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Forvis Mazars GmbH & Co. KG",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "forvismazars",
   "addedBy": "probe 2026-11-30",
   "lastOk": "2026-11-30"
  }
