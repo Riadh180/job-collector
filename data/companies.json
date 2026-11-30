@@ -4331,7 +4331,7 @@
   "slug": "quincus",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "ISEE",
@@ -4455,7 +4455,7 @@
   "slug": "overmind",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Chooose",
@@ -4788,7 +4788,7 @@
   "slug": "buildingswell",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Field AI",
@@ -5490,7 +5490,7 @@
   "slug": "xage-security",
   "addedBy": "probe 2026-10-08",
   "lastOk": "2026-11-29",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Jalasoft",
@@ -6460,7 +6460,7 @@
   "ats": "workable",
   "slug": "stakefish",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-11-28"
+  "lastOk": "2026-11-30"
  },
  {
   "name": "Zeal Network",
@@ -7665,7 +7665,8 @@
   "ats": "recruitee",
   "slug": "motivee",
   "addedBy": "probe 2026-10-11",
-  "lastOk": "2026-11-30"
+  "lastOk": "2026-11-30",
+  "failCount": 1
  },
  {
   "name": "Grip",
@@ -8981,8 +8982,7 @@
   "ats": "lever",
   "slug": "weride",
   "addedBy": "probe 2026-10-16",
-  "lastOk": "2026-11-30",
-  "failCount": 1
+  "lastOk": "2026-11-30"
  },
  {
   "name": "Trading212",
@@ -17468,6 +17468,71 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "forvismazars",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Enjoy Gaming LLC",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "enjoygaming",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "TASKOM",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "taskom",
+  "tld": "de",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Arrible",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "arrible",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Enveda",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "enveda",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Assemble",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "assemble",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Arize AI",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "arizeai",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Blinqlabs",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "blinqlabs",
+  "addedBy": "probe 2026-11-30",
+  "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Active Theory",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "activetheory",
   "addedBy": "probe 2026-11-30",
   "lastOk": "2026-11-30"
  }
