@@ -2365,7 +2365,8 @@
   "ats": "personio",
   "slug": "pixelproduction",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-11-30"
+  "lastOk": "2026-11-30",
+  "failCount": 1
  },
  {
   "name": "PixelProduction GmbH & Co. KG",
@@ -2373,7 +2374,8 @@
   "ats": "personio",
   "slug": "pixelproduction",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-11-30"
+  "lastOk": "2026-11-30",
+  "failCount": 1
  },
  {
   "name": "Skalbach GmbH",
@@ -4331,7 +4333,9 @@
   "slug": "quincus",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "ISEE",
@@ -4455,7 +4459,9 @@
   "slug": "overmind",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Chooose",
@@ -4788,7 +4794,9 @@
   "slug": "buildingswell",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-11-29",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Field AI",
@@ -5052,7 +5060,7 @@
   "ats": "workable",
   "slug": "boardofinnovation",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-11-28"
+  "lastOk": "2026-11-30"
  },
  {
   "name": "Jumpfactor",
@@ -5490,7 +5498,9 @@
   "slug": "xage-security",
   "addedBy": "probe 2026-10-08",
   "lastOk": "2026-11-29",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Jalasoft",
@@ -7666,7 +7676,7 @@
   "slug": "motivee",
   "addedBy": "probe 2026-10-11",
   "lastOk": "2026-11-30",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Grip",
@@ -17535,5 +17545,12 @@
   "slug": "activetheory",
   "addedBy": "probe 2026-11-30",
   "lastOk": "2026-11-30"
+ },
+ {
+  "name": "Riverside Insights",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "riverside-insights",
+  "addedBy": "probe 2026-11-30"
  }
 ]
