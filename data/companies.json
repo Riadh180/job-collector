@@ -1116,7 +1116,7 @@
   "slug": "stark",
   "addedBy": "probe 2026-10-05",
   "lastOk": "2026-11-30",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Neura Robotics",
@@ -2367,7 +2367,9 @@
   "slug": "pixelproduction",
   "addedBy": "probe 2026-10-06",
   "lastOk": "2026-11-30",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "PixelProduction GmbH & Co. KG",
@@ -2376,7 +2378,9 @@
   "slug": "pixelproduction",
   "addedBy": "probe 2026-10-06",
   "lastOk": "2026-11-30",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Skalbach GmbH",
@@ -6151,8 +6155,7 @@
   "ats": "lever",
   "slug": "360learning",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-01",
-  "failCount": 1
+  "lastOk": "2026-12-01"
  },
  {
   "name": "Peter Park",
@@ -15056,8 +15059,7 @@
   "ats": "lever",
   "slug": "shakacode",
   "addedBy": "probe 2026-11-17",
-  "lastOk": "2026-12-01",
-  "failCount": 1
+  "lastOk": "2026-12-01"
  },
  {
   "name": "Brafton",
