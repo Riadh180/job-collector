@@ -1116,7 +1116,7 @@
   "slug": "stark",
   "addedBy": "probe 2026-10-05",
   "lastOk": "2026-11-30",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Neura Robotics",
@@ -2367,7 +2367,7 @@
   "slug": "pixelproduction",
   "addedBy": "probe 2026-10-06",
   "lastOk": "2026-11-30",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "PixelProduction GmbH & Co. KG",
@@ -2376,7 +2376,7 @@
   "slug": "pixelproduction",
   "addedBy": "probe 2026-10-06",
   "lastOk": "2026-11-30",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Skalbach GmbH",
@@ -6151,7 +6151,8 @@
   "ats": "lever",
   "slug": "360learning",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-01"
+  "lastOk": "2026-12-01",
+  "failCount": 1
  },
  {
   "name": "Peter Park",
@@ -7677,7 +7678,9 @@
   "slug": "motivee",
   "addedBy": "probe 2026-10-11",
   "lastOk": "2026-11-30",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Grip",
@@ -15053,7 +15056,8 @@
   "ats": "lever",
   "slug": "shakacode",
   "addedBy": "probe 2026-11-17",
-  "lastOk": "2026-12-01"
+  "lastOk": "2026-12-01",
+  "failCount": 1
  },
  {
   "name": "Brafton",
@@ -15734,7 +15738,7 @@
   "ats": "workable",
   "slug": "it1",
   "addedBy": "probe 2026-11-21",
-  "lastOk": "2026-11-28"
+  "lastOk": "2026-12-01"
  },
  {
   "name": "Prosper",
@@ -15758,7 +15762,7 @@
   "ats": "workable",
   "slug": "ripjar",
   "addedBy": "probe 2026-11-21",
-  "lastOk": "2026-11-28"
+  "lastOk": "2026-12-01"
  },
  {
   "name": "Zerion",
@@ -15943,7 +15947,7 @@
   "ats": "workable",
   "slug": "leena-ai",
   "addedBy": "probe 2026-11-22",
-  "lastOk": "2026-11-28"
+  "lastOk": "2026-12-01"
  },
  {
   "name": "Hoppe Marine GmbH",
@@ -16232,7 +16236,7 @@
   "ats": "workable",
   "slug": "dwf",
   "addedBy": "probe 2026-11-22",
-  "lastOk": "2026-11-28"
+  "lastOk": "2026-12-01"
  },
  {
   "name": "Encephalo Investments",
@@ -16687,7 +16691,7 @@
   "ats": "workable",
   "slug": "1global",
   "addedBy": "probe 2026-11-25",
-  "lastOk": "2026-11-28"
+  "lastOk": "2026-12-01"
  },
  {
   "name": "Dymatrix",
@@ -17656,6 +17660,54 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "numeral",
+  "addedBy": "probe 2026-12-01",
+  "lastOk": "2026-12-01"
+ },
+ {
+  "name": "Raydar",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "raydar",
+  "addedBy": "probe 2026-12-01",
+  "lastOk": "2026-12-01"
+ },
+ {
+  "name": "Siro",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "siro",
+  "addedBy": "probe 2026-12-01",
+  "lastOk": "2026-12-01"
+ },
+ {
+  "name": "Re Cap",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "re-cap",
+  "addedBy": "probe 2026-12-01",
+  "lastOk": "2026-12-01"
+ },
+ {
+  "name": "Brigit",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "brigit",
+  "addedBy": "probe 2026-12-01",
+  "lastOk": "2026-12-01"
+ },
+ {
+  "name": "Wpromote",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "wpromote",
+  "addedBy": "probe 2026-12-01",
+  "lastOk": "2026-12-01"
+ },
+ {
+  "name": "Simscale",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "simscale",
   "addedBy": "probe 2026-12-01",
   "lastOk": "2026-12-01"
  }
