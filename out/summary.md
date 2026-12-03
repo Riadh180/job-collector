@@ -1,33 +1,33 @@
-## Job collector run — 03 Dec 2026 04:31 UTC
+## Job collector run — 03 Dec 2026 10:16 UTC
 
-**356 jobs passed the filters, 5 of them are new since the last run.** Total time: 24.1 min.
+**346 jobs passed the filters, 23 of them are new since the last run.** Total time: 22.3 min.
 
 | Source | Read | Kept | State | Why / note |
 |---|---:|---:|---|---|
-| Adzuna | 0 | 12 | ❌ down | weekly free limit reached — skipped this run (its jobs from the last 3 days are kept) · down 5 runs in a row |
-| Working Nomads | 38 | 0 | ✅ ok |  |
-| GermanTechJobs | 1235 | 12 | ✅ ok |  |
+| Adzuna | 0 | 11 | ❌ down | weekly free limit reached — skipped this run (its jobs from the last 3 days are kept) · down 5 runs in a row |
+| GermanTechJobs | 1283 | 13 | ✅ ok |  |
 | RemoteOK | 100 | 0 | ✅ ok |  |
-| Remotive | 128 | 0 | ✅ ok |  |
-| We Work Remotely | 372 | 27 | ✅ ok |  |
-| Hacker News | 200 | 8 | ✅ ok |  |
-| Himalayas | 1000 | 5 | ✅ ok |  |
-| Arbeitnow | 4037 | 11 | ✅ ok |  |
-| Jobicy | 320 | 8 | ✅ ok |  |
-| Jooble | 60 | 0 | ✅ ok |  |
-| Arbeitsagentur | 364 | 24 | ✅ ok |  |
-| Instaffo | 40 | 4 | ✅ ok |  |
-| LinkedIn | 295 | 14 | ⚠ partly | rate-limited by the site (8× HTTP 429), read fewer jobs |
-| freelancermap (freelance) | 52 | 14 | ✅ ok |  |
-| XING | 81 | 26 | ✅ ok |  |
-| StepStone | 96 | 38 | ✅ ok |  |
-| LinkedIn contract (freelance) | 151 | 2 | ⚠ partly | rate-limited by the site (5× HTTP 429), read fewer jobs |
+| Remotive | 120 | 0 | ✅ ok |  |
+| We Work Remotely | 378 | 29 | ✅ ok |  |
+| Hacker News | 206 | 8 | ✅ ok |  |
+| Himalayas | 1000 | 17 | ✅ ok |  |
+| Working Nomads | 38 | 0 | ✅ ok |  |
+| Jobicy | 328 | 8 | ✅ ok |  |
+| Arbeitnow | 4053 | 9 | ✅ ok |  |
+| Jooble | 59 | 0 | ✅ ok |  |
+| Arbeitsagentur | 363 | 24 | ✅ ok |  |
+| Instaffo | 39 | 4 | ✅ ok |  |
+| LinkedIn | 365 | 20 | ⚠ partly | rate-limited by the site (6× HTTP 429), read fewer jobs |
+| freelancermap (freelance) | 50 | 14 | ✅ ok |  |
+| StepStone | 0 | 3 | ❌ down | StepStone does not answer GitHub — covered by the hunt instead · down 2 runs in a row |
+| XING | 84 | 30 | ✅ ok |  |
+| LinkedIn contract (freelance) | 135 | 1 | ⚠ partly | rate-limited by the site (5× HTTP 429), read fewer jobs |
 | Hays projects (freelance) | 37 | 1 | ✅ ok |  |
-| Company career pages | 2126 | 167 | ✅ ok |  |
+| Company career pages | 2126 | 170 | ✅ ok |  |
 
-**Links checked:** 164 opened live · 2 dead and removed · 25 site did not answer · 167 straight from employer feeds · 0 board links replaced by the employer's page
+**Links checked:** 137 opened live · 3 dead and removed · 39 site did not answer · 170 straight from employer feeds · 0 board links replaced by the employer's page
 
-**Freelance projects:** 17 passed the filters, 0 new (freelancermap 14, linkedin_freelance 2, hays 1) → out/freelance.json
-**Kept from earlier runs** (source failed this time): 12 jobs
+**Freelance projects:** 16 passed the filters, 1 new (freelancermap 14, linkedin_freelance 1, hays 1) → out/freelance.json
+**Kept from earlier runs** (source failed this time): 14 jobs
 
-**Why jobs were dropped:** title not a fit 82491, location 3474, too old 228, duplicate 100, excluded company 64, not permanent 20, salary below floor 11, dead link 2
+**Why jobs were dropped:** title not a fit 82513, location 3472, too old 228, duplicate 96, excluded company 49, not permanent 26, salary below floor 11, dead link 3
