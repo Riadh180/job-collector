@@ -1347,9 +1347,7 @@
   "slug": "getyourguide",
   "addedBy": "probe 2026-10-05",
   "lastOk": "2026-12-02",
-  "failCount": 5,
-  "disabled": true,
-  "disabledReason": "HTTP 404"
+  "failCount": 4
  },
  {
   "name": "Tourlane",
@@ -5178,9 +5176,7 @@
   "slug": "axon",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-02",
-  "failCount": 5,
-  "disabled": true,
-  "disabledReason": "HTTP 200"
+  "failCount": 4
  },
  {
   "name": "Lyra Health",
@@ -5261,7 +5257,8 @@
   "ats": "lever",
   "slug": "extremenetworks",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-03"
+  "lastOk": "2026-12-03",
+  "failCount": 1
  },
  {
   "name": "M3 USA",
@@ -7119,9 +7116,7 @@
   "slug": "comet",
   "addedBy": "probe 2026-10-10",
   "lastOk": "2026-12-02",
-  "failCount": 5,
-  "disabled": true,
-  "disabledReason": "HTTP 404"
+  "failCount": 4
  },
  {
   "name": "Artera",
@@ -17814,6 +17809,14 @@
   "lastOk": "2026-12-03"
  },
  {
+  "name": "Kit",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "kit",
+  "addedBy": "probe 2026-12-03",
+  "lastOk": "2026-12-03"
+ },
+ {
   "name": "Teamworks",
   "industry": "from job boards",
   "ats": "ashby",
@@ -17830,26 +17833,10 @@
   "lastOk": "2026-12-03"
  },
  {
-  "name": "True Tandem",
-  "industry": "from job boards",
-  "ats": "lever",
-  "slug": "truetandem",
-  "addedBy": "probe 2026-12-03",
-  "lastOk": "2026-12-03"
- },
- {
-  "name": "Kit",
+  "name": "Harmonic",
   "industry": "from job boards",
   "ats": "ashby",
-  "slug": "kit",
-  "addedBy": "probe 2026-12-03",
-  "lastOk": "2026-12-03"
- },
- {
-  "name": "Netconomy",
-  "industry": "from job boards",
-  "ats": "recruitee",
-  "slug": "netconomy",
+  "slug": "harmonic",
   "addedBy": "probe 2026-12-03",
   "lastOk": "2026-12-03"
  },
