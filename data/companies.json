@@ -1347,7 +1347,9 @@
   "slug": "getyourguide",
   "addedBy": "probe 2026-10-05",
   "lastOk": "2026-12-02",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Tourlane",
@@ -5176,7 +5178,9 @@
   "slug": "axon",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-02",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 200"
  },
  {
   "name": "Lyra Health",
@@ -7115,7 +7119,9 @@
   "slug": "comet",
   "addedBy": "probe 2026-10-10",
   "lastOk": "2026-12-02",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Artera",
@@ -10632,7 +10638,8 @@
   "ats": "lever",
   "slug": "florence",
   "addedBy": "probe 2026-10-23",
-  "lastOk": "2026-12-03"
+  "lastOk": "2026-12-03",
+  "failCount": 1
  },
  {
   "name": "TexAu",
@@ -10704,7 +10711,8 @@
   "ats": "lever",
   "slug": "starcompliance",
   "addedBy": "probe 2026-10-23",
-  "lastOk": "2026-12-03"
+  "lastOk": "2026-12-03",
+  "failCount": 1
  },
  {
   "name": "Banyan Software",
@@ -17826,6 +17834,30 @@
   "industry": "from job boards",
   "ats": "lever",
   "slug": "truetandem",
+  "addedBy": "probe 2026-12-03",
+  "lastOk": "2026-12-03"
+ },
+ {
+  "name": "Kit",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "kit",
+  "addedBy": "probe 2026-12-03",
+  "lastOk": "2026-12-03"
+ },
+ {
+  "name": "Netconomy",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "netconomy",
+  "addedBy": "probe 2026-12-03",
+  "lastOk": "2026-12-03"
+ },
+ {
+  "name": "Juniper Square",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "junipersquare",
   "addedBy": "probe 2026-12-03",
   "lastOk": "2026-12-03"
  }
