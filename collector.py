@@ -1832,7 +1832,7 @@ def write_run_summary():
         if sc.get("http_429") or sc.get("stopped_rate_limited"):
             note = (note + " " if note else "") + f"rate-limited by the site ({sc.get('http_429', 0)}× HTTP 429), read fewer jobs"
         if "budget used up" in err:
-            note = "weekly free limit reached — skipped this run (its jobs from the last 3 days are kept)"
+            note = "free call limit reached (day/week/30-day budget) — skipped this run, comes back as old calls age out (its jobs from the last 3 days are kept)"
         if k == "stepstone" and err:
             note = "StepStone does not answer GitHub — covered by the hunt instead"
         if h.get("zeroRunsInARow", 0) >= 2:
