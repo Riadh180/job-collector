@@ -1347,7 +1347,7 @@
   "slug": "getyourguide",
   "addedBy": "probe 2026-10-05",
   "lastOk": "2026-12-02",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Tourlane",
@@ -5176,7 +5176,7 @@
   "slug": "axon",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-02",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Lyra Health",
@@ -7115,7 +7115,7 @@
   "slug": "comet",
   "addedBy": "probe 2026-10-10",
   "lastOk": "2026-12-02",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Artera",
@@ -11185,7 +11185,9 @@
   "slug": "leegle",
   "addedBy": "probe 2026-10-24",
   "lastOk": "2026-12-01",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Impossible Cloud",
@@ -16325,7 +16327,9 @@
   "slug": "prisma",
   "addedBy": "probe 2026-11-23",
   "lastOk": "2026-12-01",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Brevo",
@@ -17767,6 +17771,14 @@
   "ats": "lever",
   "slug": "thinkahead",
   "addedBy": "probe 2026-12-02",
+  "lastOk": "2026-12-03"
+ },
+ {
+  "name": "Coalfire",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "coalfire",
+  "addedBy": "probe 2026-12-03",
   "lastOk": "2026-12-03"
  }
 ]
