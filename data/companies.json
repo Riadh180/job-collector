@@ -14411,7 +14411,7 @@
   "slug": "abnormalsecurity",
   "addedBy": "probe 2026-11-13",
   "lastOk": "2026-12-04",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Castrol",
@@ -17153,7 +17153,9 @@
   "tld": "de",
   "addedBy": "probe 2026-11-28",
   "lastOk": "2026-12-03",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "LifeRaft",
@@ -18012,6 +18014,14 @@
   "industry": "from job boards",
   "ats": "recruitee",
   "slug": "purazell",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Thrill Labs",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "thrill-labs",
   "addedBy": "probe 2026-12-04",
   "lastOk": "2026-12-04"
  }
