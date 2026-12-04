@@ -14410,7 +14410,8 @@
   "ats": "greenhouse",
   "slug": "abnormalsecurity",
   "addedBy": "probe 2026-11-13",
-  "lastOk": "2026-12-04"
+  "lastOk": "2026-12-04",
+  "failCount": 1
  },
  {
   "name": "Castrol",
@@ -17152,7 +17153,7 @@
   "tld": "de",
   "addedBy": "probe 2026-11-28",
   "lastOk": "2026-12-03",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "LifeRaft",
@@ -17947,6 +17948,70 @@
   "industry": "from job boards",
   "ats": "lever",
   "slug": "weloglobal",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "LILT (Production)",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "lilt-production",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Skrepr",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "skrepr",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Outset",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "outset",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Manta Cares",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "mantacares",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Abby Care",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "abby-care",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Mesh",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "mesh",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Handshake",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "handshake",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Purazell GmbH",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "purazell",
   "addedBy": "probe 2026-12-04",
   "lastOk": "2026-12-04"
  }
