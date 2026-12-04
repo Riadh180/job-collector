@@ -14411,7 +14411,7 @@
   "slug": "abnormalsecurity",
   "addedBy": "probe 2026-11-13",
   "lastOk": "2026-12-04",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Castrol",
@@ -18022,6 +18022,22 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "thrill-labs",
+  "addedBy": "probe 2026-12-04",
+  "lastOk": "2026-12-04"
+ },
+ {
+  "name": "Flosum",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "flosum",
+  "addedBy": "probe 2026-12-04"
+ },
+ {
+  "name": "OLX",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "olx",
+  "eu": true,
   "addedBy": "probe 2026-12-04",
   "lastOk": "2026-12-04"
  }
