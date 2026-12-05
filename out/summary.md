@@ -1,33 +1,33 @@
-## Job collector run — 05 Dec 2026 11:01 UTC
+## Job collector run — 05 Dec 2026 13:57 UTC
 
-**389 jobs passed the filters, 18 of them are new since the last run.** Total time: 23.1 min.
+**410 jobs passed the filters, 23 of them are new since the last run.** Total time: 24.1 min.
 
 | Source | Read | Kept | State | Why / note |
 |---|---:|---:|---|---|
-| GermanTechJobs | 0 | 7 | ❌ down | unclosed CDATA section: line 58755, column 859 · down 6 runs in a row |
 | Working Nomads | 37 | 0 | ✅ ok |  |
-| Remotive | 120 | 0 | ✅ ok |  |
+| GermanTechJobs | 0 | 7 | ❌ down | unclosed CDATA section: line 58755, column 859 · down 7 runs in a row |
 | RemoteOK | 99 | 2 | ✅ ok |  |
-| We Work Remotely | 416 | 30 | ✅ ok |  |
-| Himalayas | 1000 | 5 | ✅ ok |  |
-| Arbeitnow | 3998 | 15 | ✅ ok |  |
-| Jobicy | 363 | 9 | ✅ ok |  |
+| Remotive | 120 | 0 | ✅ ok |  |
 | Hacker News | 229 | 9 | ✅ ok |  |
-| Jooble | 54 | 0 | ✅ ok |  |
-| Arbeitsagentur | 362 | 23 | ✅ ok |  |
-| Adzuna | 690 | 87 | ✅ ok |  |
+| We Work Remotely | 420 | 30 | ✅ ok |  |
+| Himalayas | 1000 | 0 | ✅ ok |  |
+| Arbeitnow | 4003 | 16 | ✅ ok |  |
+| Jobicy | 361 | 10 | ✅ ok |  |
+| Jooble | 26 | 1 | ✅ ok |  |
+| Arbeitsagentur | 361 | 22 | ✅ ok |  |
+| Adzuna | 901 | 114 | ✅ ok |  |
+| LinkedIn | 322 | 14 | ⚠ partly | rate-limited by the site (8× HTTP 429), read fewer jobs |
 | Instaffo | 38 | 4 | ✅ ok |  |
-| LinkedIn | 260 | 13 | ⚠ partly | rate-limited by the site (6× HTTP 429), read fewer jobs |
-| StepStone | 0 | 1 | ❌ down | StepStone does not answer GitHub — covered by the hunt instead · down 3 runs in a row |
-| XING | 81 | 20 | ✅ ok |  |
+| StepStone | 0 | 1 | ❌ down | StepStone does not answer GitHub — covered by the hunt instead · down 4 runs in a row |
 | freelancermap (freelance) | 35 | 13 | ✅ ok |  |
-| LinkedIn contract (freelance) | 115 | 5 | ⚠ partly | rate-limited by the site (5× HTTP 429), read fewer jobs |
+| XING | 81 | 19 | ✅ ok |  |
+| LinkedIn contract (freelance) | 175 | 1 | ⚠ partly | rate-limited by the site (5× HTTP 429), read fewer jobs |
 | Hays projects (freelance) | 38 | 1 | ✅ ok |  |
-| Company career pages | 2158 | 164 | ✅ ok |  |
+| Company career pages | 2158 | 161 | ✅ ok |  |
 
-**Links checked:** 199 opened live · 1 dead and removed · 26 site did not answer · 164 straight from employer feeds · 0 board links replaced by the employer's page
+**Links checked:** 210 opened live · 1 dead and removed · 39 site did not answer · 161 straight from employer feeds · 0 board links replaced by the employer's page
 
-**Freelance projects:** 19 passed the filters, 1 new (freelancermap 13, linkedin_freelance 5, hays 1) → out/freelance.json
+**Freelance projects:** 15 passed the filters, 0 new (freelancermap 13, linkedin_freelance 1, hays 1) → out/freelance.json
 **Kept from earlier runs** (source failed this time): 8 jobs
 
-**Why jobs were dropped:** title not a fit 82496, location 3405, too old 227, duplicate 202, excluded company 85, not permanent 23, salary below floor 13, dead link 1
+**Why jobs were dropped:** title not a fit 82528, location 3442, duplicate 288, too old 227, excluded company 103, not permanent 20, salary below floor 13, dead link 1
