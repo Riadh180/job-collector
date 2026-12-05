@@ -11121,7 +11121,9 @@
   "slug": "choco",
   "addedBy": "probe 2026-10-24",
   "lastOk": "2026-12-04",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Reev",
@@ -18132,6 +18134,22 @@
   "industry": "from job boards",
   "ats": "smartrecruiters",
   "slug": "boschgroup",
+  "addedBy": "probe 2026-12-05",
+  "lastOk": "2026-12-05"
+ },
+ {
+  "name": "Hayward Tyler",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "haywardtyler",
+  "addedBy": "probe 2026-12-05",
+  "lastOk": "2026-12-05"
+ },
+ {
+  "name": "InMarket",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "inmarket",
   "addedBy": "probe 2026-12-05",
   "lastOk": "2026-12-05"
  }
