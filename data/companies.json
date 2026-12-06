@@ -10968,7 +10968,7 @@
   "ats": "workable",
   "slug": "thorlabs",
   "addedBy": "probe 2026-10-24",
-  "lastOk": "2026-12-04"
+  "lastOk": "2026-12-06"
  },
  {
   "name": "1Password",
@@ -12753,8 +12753,7 @@
   "ats": "lever",
   "slug": "arcadia",
   "addedBy": "probe 2026-11-02",
-  "lastOk": "2026-12-06",
-  "failCount": 1
+  "lastOk": "2026-12-06"
  },
  {
   "name": "Konecranes",
@@ -18167,5 +18166,13 @@
   "ats": "workable",
   "slug": "ammortal",
   "addedBy": "probe 2026-12-06"
+ },
+ {
+  "name": "Karriere",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "karriere",
+  "addedBy": "probe 2026-12-06",
+  "lastOk": "2026-12-06"
  }
 ]
