@@ -1,7 +1,107 @@
 {
- "collectedAt": "2026-12-06T01:23:37+00:00",
- "count": 7,
+ "collectedAt": "2026-12-06T10:57:51+00:00",
+ "count": 14,
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/resourceful-talent-group/jobs/mobile-app-developer-react-native-typescript-next-js",
+   "company": "Resourceful Talent Group",
+   "title": "Mobile App Developer (React Native, Typescript, Next.js)",
+   "url": "https://himalayas.app/companies/resourceful-talent-group/jobs/mobile-app-developer-react-native-typescript-next-js?utm_source=api",
+   "location": "Albania / Armenia / Austria / Belgium / Bosnia and Herzegovina / Bulgaria / Croatia / Czechia / Denmark / Estonia / Finland / France / Georgia / Germany / Greece / Ireland / Italy / Kazakhstan / Kosov",
+   "remote": true,
+   "postedAt": "2026-12-06",
+   "salary": "",
+   "salaryMax": null,
+   "employment": "Full Time",
+   "industry": "",
+   "source": "himalayas",
+   "ats": "himalayas",
+   "stackHits": [
+    "next.js",
+    "react",
+    "typescript"
+   ],
+   "match": "title; remote",
+   "facts": "We’re looking for an experienced mobile developer with React Native, TypeScript, and Next.js experience to help build an innovative, industry-changing health tech application! | Responsibilities Develop the mobile app using React Native and TypeScript, from the initial build through launch. | Collaborate with the team in English and help plan future mobile capabilities, including wearable device and EMR integrations. | Requirements Hands-on experience developing mobile apps with React Native and TypeScript. | B2 English or higher, with the ability to communicate and collaborate effectively in English.",
+   "remoteProof": "",
+   "linkStatus": "unchecked",
+   "linkNote": "HTTP 403",
+   "firstSeen": "2026-12-06T10:57:51+00:00"
+  },
+  {
+   "id": "arbeitnow:staff-software-engineer-berlin-98899",
+   "company": "Solactive AG",
+   "title": "Staff Software Engineer (m/f/d)",
+   "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/staff-software-engineer-berlin-98899",
+   "location": "Berlin",
+   "remote": false,
+   "postedAt": "2026-12-06",
+   "salary": "",
+   "salaryMax": null,
+   "employment": "Permanent employment (unbefristeter arbeitsvertrag) professional / experienced",
+   "industry": "",
+   "source": "arbeitnow",
+   "ats": "arbeitnow",
+   "stackHits": [
+    "react",
+    "typescript"
+   ],
+   "match": "generic+stack; DE+remote-in-text",
+   "facts": "The German multi-asset index provider focusses on tailor-made indices, offering to its clients a faster service, with greater flexibility and at a reasonable cost. | Solactive AG and its subsidiaries have become one of the fastest growing index providers over the past few years and support the leading investment banks and asset managers across the globe. | Your Profile Strong hands-on software engineering background (7+ years) with deep expertise in Java and Spring-based backend development in distributed systems. | Experience with React / TypeScript frontend development in product teams owning full-stack delivery. | Competitive Compensation: Receive a competitive compensation package. | Fle",
+   "remoteProof": "Flexibility: Embrace a flexible work culture with the freedom to choose your work hours, including a hybrid work model, all within a diverse and dynamic environment.",
+   "linkStatus": "ok",
+   "linkNote": "opened 2026-12-06",
+   "firstSeen": "2026-12-06T10:57:51+00:00"
+  },
+  {
+   "id": "jobicy:167626",
+   "company": "Amplemarket",
+   "title": "Tech Lead",
+   "url": "https://jobicy.com/jobs/167626-tech-lead-4",
+   "location": "EMEA,  LATAM,  Canada,  USA",
+   "remote": true,
+   "postedAt": "2026-12-06",
+   "salary": "",
+   "salaryMax": null,
+   "employment": "Full-Time",
+   "industry": "",
+   "source": "jobicy",
+   "ats": "jobicy",
+   "stackHits": [
+    "react"
+   ],
+   "match": "generic+stack; remote",
+   "facts": "Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. | Among other things, our stack includes: Ruby on Rails, React, PostgresQL, Elasticsearch, Redis We don't require you to have experience in our stack to apply.",
+   "remoteProof": "",
+   "linkStatus": "ok",
+   "linkNote": "opened 2026-12-06",
+   "firstSeen": "2026-12-06T10:57:51+00:00"
+  },
+  {
+   "id": "jobicy:167619",
+   "company": "Trading 212",
+   "title": "Senior Frontend Engineer",
+   "url": "https://jobicy.com/jobs/167619-senior-frontend-engineer-5",
+   "location": "Bulgaria,  Germany,  Poland,  Romania,  Spain,  UK",
+   "remote": true,
+   "postedAt": "2026-12-06",
+   "salary": "",
+   "salaryMax": null,
+   "employment": "Full-Time",
+   "industry": "",
+   "source": "jobicy",
+   "ats": "jobicy",
+   "stackHits": [
+    "react",
+    "typescript"
+   ],
+   "match": "title; remote",
+   "facts": "Today, we serve over 6 million clients, with more than €38 billion in assets under management. | Our frontend platform spans web and mobile: TypeScript, React, React Native and React Native Web in an Nx and pnpm monorepo, with TanStack Query, Zustand, Playwright, Detox and Jest. | Design and evolve React and React Native systems, shared libraries and durable abstractions. | Use TypeScript to make behaviour explicit and prevent defects rather than suppressing type errors. | What you need to have Proven ownership of production frontend systems built with React or React Native and TypeScript. | Strong knowledge of React rendering, component boundaries, data flow and state management. | What to ",
+   "remoteProof": "",
+   "linkStatus": "ok",
+   "linkNote": "opened 2026-12-06",
+   "firstSeen": "2026-12-06T10:57:51+00:00"
+  },
   {
    "id": "adzuna:5961326637",
    "company": "Stolzberger GmbH",
@@ -25,7 +125,7 @@
    "linkBoardOnly": true,
    "linkStatus": "ok",
    "linkNote": "opens only the job board's page, no employer link",
-   "firstSeen": "2026-12-06T01:23:37+00:00"
+   "firstSeen": "2026-12-06T10:57:51+00:00"
   },
   {
    "id": "adzuna:5991207361",
@@ -52,13 +152,36 @@
    "linkBoardOnly": true,
    "linkStatus": "ok",
    "linkNote": "opens only the job board's page, no employer link",
-   "firstSeen": "2026-12-06T01:23:37+00:00"
+   "firstSeen": "2026-12-06T10:57:51+00:00"
+  },
+  {
+   "id": "adzuna:5992110004",
+   "company": "Deutsche Bahn AG",
+   "title": "Fullstack-Entwickler:in Betriebsprozessanalyse",
+   "url": "https://www.adzuna.de/land/ad/5992110004?se=fE8w7WPx8RGvlI6bCQEXiQ&utm_medium=api&utm_source=c19f1397&v=2FB842AED2BB02C53FB16F8CF4757F2A0A03C6B4",
+   "location": "Deutschland / Deutschland / Homeoffice",
+   "remote": null,
+   "postedAt": "2026-12-06",
+   "salary": "",
+   "salaryMax": null,
+   "employment": " ",
+   "industry": "",
+   "source": "adzuna",
+   "ats": "adzuna",
+   "_km": null,
+   "stackHits": [],
+   "match": "title; remote",
+   "facts": "",
+   "remoteProof": "",
+   "linkStatus": "unchecked",
+   "linkNote": "HTTP 403",
+   "firstSeen": "2026-12-06T10:57:51+00:00"
   },
   {
    "id": "adzuna:5991477424",
    "company": "Maschinen- und Anlagenbau Karriere",
    "title": "Softwareentwickler (Full-Stack) (m/w/d)",
-   "url": "https://www.adzuna.de/land/ad/5991477424?se=CsssuhPx8RG-s8q3f6_rgg&utm_medium=api&utm_source=c19f1397&v=E502A3FC4243E38D1D16184B819E8F33A403D33A",
+   "url": "https://www.adzuna.de/land/ad/5991477424?se=fE8w7WPx8RGvlI6bCQEXiQ&utm_medium=api&utm_source=c19f1397&v=E502A3FC4243E38D1D16184B819E8F33A403D33A",
    "location": "Deutschland / Deutschland / Homeoffice",
    "remote": null,
    "postedAt": "2026-12-05",
@@ -75,13 +198,68 @@
    "remoteProof": "",
    "linkStatus": "unchecked",
    "linkNote": "HTTP 403",
-   "firstSeen": "2026-12-06T01:23:37+00:00"
+   "firstSeen": "2026-12-06T10:57:51+00:00"
+  },
+  {
+   "id": "adzuna:5991390630",
+   "company": "LuxExperience",
+   "title": "Senior Platform & Enablement Engineer (f/m/d)",
+   "url": "https://www.adzuna.de/details/5991390630?utm_medium=api&utm_source=c19f1397",
+   "location": "Aschheim, München (Kreis) / Bayern / München (Kreis) / Deutschland / Homeoffice",
+   "remote": null,
+   "postedAt": "2026-12-05",
+   "salary": "",
+   "salaryMax": null,
+   "employment": " full_time",
+   "industry": "",
+   "source": "adzuna",
+   "ats": "adzuna",
+   "_km": 497.1512826038426,
+   "kmFromEssen": 497,
+   "stackHits": [
+    "typescript"
+   ],
+   "match": "generic+stack; remote",
+   "facts": "United Kingdom Australia Österreich België Brasil Canada France Deutschland India Italia México Nederland New Zealand Polska Singapore South Africa España Schweiz United States Continue Was? | To support our Platform & Enablement engineering team, we are looking for a motivated Senior Platform & Enablement Engineer (f/m/d) to be based in our Munich office . | You write clean, maintainable code and are confident in Node.js/TypeScript and/or Python to build bespoke solutions; experience with PHP or other languages to maintain existing integrations is a plus. | You are proactive, collaborative and comfortable communicating technical solutions in German and English to stakeholders with varying l",
+   "remoteProof": "Experience Level: Mid-Senior levelWorkplace Type: Hybrid Auf diesen Job bewerben Jetzt ähnliche Jobs per E-Mail erhalten Job-E-Mail bestellen Mit dem Klick auf “Job-E-Mail bestellen” stimmst du unseren AGBs , unseren Datenschutzbestimmungen und der Nutzung von Cookies zu.",
+   "linkBoardOnly": true,
+   "linkStatus": "ok",
+   "linkNote": "opens only the job board's page, no employer link",
+   "firstSeen": "2026-12-06T10:57:51+00:00"
+  },
+  {
+   "id": "adzuna:5992107886",
+   "company": "Instaffo GmbH",
+   "title": "Senior Fullstack Entwickler:in - Digital Banking (d/m/w)",
+   "url": "https://www.adzuna.de/details/5992107886?utm_medium=api&utm_source=c19f1397",
+   "location": "Betzenhausen, Freiburg im Breisgau / Baden-Württemberg / Freiburg im Breisgau / Deutschland / Homeoffice",
+   "remote": null,
+   "postedAt": "2026-12-06",
+   "salary": "",
+   "salaryMax": null,
+   "employment": " full_time",
+   "industry": "",
+   "source": "adzuna",
+   "ats": "adzuna",
+   "_km": 386.98192739618884,
+   "kmFromEssen": 387,
+   "stackHits": [
+    "react",
+    "typescript"
+   ],
+   "match": "title; remote",
+   "facts": "United Kingdom Australia Österreich België Brasil Canada France Deutschland India Italia México Nederland New Zealand Polska Singapore South Africa España Schweiz United States Continue Was? | Bitte beachte, dass für diese Stelle eine Arbeitserlaubnis für Deutschland erforderlich ist. | Die Sprachanforderungen für diese Stelle sind: Deutsch - Fließend (C1) Die geschätzte Gehaltsspanne von XING entspricht nicht unbedingt der Gehaltsspanne dieses Jobangebotes. | Wir halten unseren Kund:innen den Rücken frei, indem wir eine Banklösung schaffen, die sich optimal in die Buchhaltungswelt von Lexware Office integriert. | Bei uns in Freiburg im Breisgau, einer der sonnigsten Städte Deutschlands. | U",
+   "remoteProof": "Unser Büro bietet die ideale Umgebung für Zusammenarbeit und kreativen Austausch. | Wir legen Wert auf direkte Kommunikation vor Ort, schätzen aber auch die Vorteile des Arbeitens von zu Hause.",
+   "linkBoardOnly": true,
+   "linkStatus": "ok",
+   "linkNote": "opens only the job board's page, no employer link",
+   "firstSeen": "2026-12-06T10:57:51+00:00"
   },
   {
    "id": "adzuna:5991475297",
    "company": "Sonstige Dienstleistungen Karriere",
    "title": "IT Entwickler 2 (w/m/d)",
-   "url": "https://www.adzuna.de/land/ad/5991475297?se=bq3r0hPx8RG-s8q3f6_rgg&utm_medium=api&utm_source=c19f1397&v=051DA79A960408AE4532DE950FFB37CA1BF6F494",
+   "url": "https://www.adzuna.de/land/ad/5991475297?se=5lH1AWTx8RGvou8MyeytbQ&utm_medium=api&utm_source=c19f1397&v=051DA79A960408AE4532DE950FFB37CA1BF6F494",
    "location": "Deutschland / Deutschland / Homeoffice",
    "remote": null,
    "postedAt": "2026-12-05",
@@ -100,7 +278,7 @@
    "remoteProof": "",
    "linkStatus": "unchecked",
    "linkNote": "HTTP 403",
-   "firstSeen": "2026-12-06T01:23:37+00:00"
+   "firstSeen": "2026-12-06T10:57:51+00:00"
   },
   {
    "id": "adzuna:5991338562",
@@ -128,13 +306,38 @@
    "linkBoardOnly": true,
    "linkStatus": "ok",
    "linkNote": "opens only the job board's page, no employer link",
-   "firstSeen": "2026-12-06T01:23:37+00:00"
+   "firstSeen": "2026-12-06T10:57:51+00:00"
+  },
+  {
+   "id": "adzuna:5990832509",
+   "company": "Gesundheit & soziale Dienste Karriere",
+   "title": "Senior AI Software Engineer (m/w/d)",
+   "url": "https://www.adzuna.de/land/ad/5990832509?se=5lH1AWTx8RGvou8MyeytbQ&utm_medium=api&utm_source=c19f1397&v=40DEDF21FCE86612E94DFDC76C279BB77651EC1B",
+   "location": "Deutschland / Deutschland / Homeoffice",
+   "remote": null,
+   "postedAt": "2026-12-05",
+   "salary": "",
+   "salaryMax": null,
+   "employment": " ",
+   "industry": "",
+   "source": "adzuna",
+   "ats": "adzuna",
+   "_km": null,
+   "stackHits": [
+    "react"
+   ],
+   "match": "generic+stack; remote",
+   "facts": "CGM Leverages AI: Wir suchen Menschen, die die Kraft von KI im E-Health-Umfeld spüren, den Wandel mitgestalten wollen und mit neugi… react",
+   "remoteProof": "",
+   "linkStatus": "unchecked",
+   "linkNote": "HTTP 403",
+   "firstSeen": "2026-12-06T10:57:51+00:00"
   },
   {
    "id": "adzuna:5989940302",
    "company": "Fahrzeugbau/-zulieferer Karriere",
    "title": "Senior Full-Stack Developer - Integration, Legacy Modernization & Digital Platforms (m/w/d)",
-   "url": "https://www.adzuna.de/land/ad/5989940302?se=FgRe1RPx8RGd66TepZIIPg&utm_medium=api&utm_source=c19f1397&v=DCA49A29A0C5FD2A2FE680271E61FB1E9FE68FD9",
+   "url": "https://www.adzuna.de/land/ad/5989940302?se=bpH-A2Tx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=c19f1397&v=DCA49A29A0C5FD2A2FE680271E61FB1E9FE68FD9",
    "location": "Deutschland / Deutschland / Homeoffice",
    "remote": null,
    "postedAt": "2026-12-04",
@@ -153,32 +356,7 @@
    "remoteProof": "",
    "linkStatus": "unchecked",
    "linkNote": "HTTP 403",
-   "firstSeen": "2026-12-06T01:23:37+00:00"
-  },
-  {
-   "id": "stepstone:14786252",
-   "company": "GETEC Energie GmbH",
-   "title": "Full Stack Developer (w/m/d)",
-   "url": "https://www.stepstone.de/stellenangebote--Full-Stack-Developer-w-m-d-Hannover-GETEC-Energie-GmbH--14786252-inline.html",
-   "location": "Hannover, DE (Homeoffice)",
-   "remote": true,
-   "postedAt": "2026-11-23",
-   "salary": "",
-   "salaryMax": null,
-   "employment": "FULL_TIME",
-   "industry": "",
-   "source": "stepstone",
-   "ats": "stepstone",
-   "stackHits": [
-    "react",
-    "typescript"
-   ],
-   "match": "title; remote",
-   "facts": "2024 wurden wir vom bp-Geschäftsbereich gas & power trading international (GPTI) übernommen und erweitern damit die Präsenz von bp in Europa. | Hannover – An der Börse 4 Aufgaben Du konzipierst und entwickelst Anwendungen mit C#/.NET, React und TypeScript. | Du bist sicher im Umgang mit React, TypeScript und modernen Frontend-Technologien.",
-   "remoteProof": "2024 wurden wir vom bp-Geschäftsbereich gas & power trading international (GPTI) übernommen und erweitern damit die Präsenz von bp in Europa.",
-   "linkStatus": "ok",
-   "linkNote": "opened 2026-12-06",
-   "firstSeen": "2026-12-06T01:23:37+00:00"
+   "firstSeen": "2026-12-06T10:57:51+00:00"
   }
  ]
 }
