@@ -1,12 +1,12 @@
 {
- "collectedAt": "2026-12-06T18:34:17+00:00",
+ "collectedAt": "2026-12-06T21:30:13+00:00",
  "count": 2,
  "jobs": [
   {
-   "id": "himalayas:https://himalayas.app/companies/european-dynamics/jobs/lead-data-engineer",
-   "company": "EUROPEAN DYNAMICS",
-   "title": "Lead Data Engineer",
-   "url": "https://himalayas.app/companies/european-dynamics/jobs/lead-data-engineer?utm_source=api",
+   "id": "himalayas:https://himalayas.app/companies/chaos-labs/jobs/senior-full-stack-ai-engineer",
+   "company": "Chaos Labs",
+   "title": "Senior Full Stack AI Engineer",
+   "url": "https://himalayas.app/companies/chaos-labs/jobs/senior-full-stack-ai-engineer?utm_source=api",
    "location": "Albania / Andorra / Austria / Belarus / Belgium / Bosnia and Herzegovina / Bulgaria / Croatia / Cyprus / Czechia / Denmark / Estonia / Faroe Islands / Finland / France / Germany / Gibraltar / Greece /",
    "remote": true,
    "postedAt": "2026-12-06",
@@ -16,13 +16,16 @@
    "industry": "",
    "source": "himalayas",
    "ats": "himalayas",
-   "stackHits": [],
+   "stackHits": [
+    "react",
+    "typescript"
+   ],
    "match": "title; remote",
-   "facts": "We currently have a vacancy for a Lead Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . | You may also consider all our other open vacancies by visiting the career section of our web site (www.eurodyn.com) and follow us on Twitter (@EURODYN_Careers) and LinkedIn. | EUROPEAN DYNAMICS ( ) is a leading Software, Information and Communication Technologies company, operating internationally (Athens, Brussels, Luxembourg, Copenhagen, Stockholm, London, Nicosia, Hong-Kong, Valetta, etc). | The group generates annual revenues in the range of EURO 40 million, with an EBITDA in the range of 20%. | The value of our contract portfolio exceeds EURO 300 millio",
-   "remoteProof": "We currently have a vacancy for a Lead Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) .",
+   "facts": "Responsibilities Build responsive frontend applications exclusively with React and TypeScript. | Requirements 5+ years of professional software engineering experience. | Strong Python and JavaScript/TypeScript skills. | Production experience with React. | Preferred Qualifications: Flexibility to work remotely. | Benefits: Compensation & Equity – competitive package aligned with growth, performance, and merit Career Growth Opportunities – be part of a rapidly expanding, global technology company with room to grow professionally Originally posted on Himalayas",
+   "remoteProof": "Preferred Qualifications: Flexibility to work remotely.",
    "linkStatus": "unchecked",
    "linkNote": "HTTP 403",
-   "firstSeen": "2026-12-06T18:34:17+00:00"
+   "firstSeen": "2026-12-06T21:30:13+00:00"
   },
   {
    "id": "arbeitnow:ai-engineer-full-stack-developer-berlin-423233",
@@ -42,11 +45,11 @@
     "typescript"
    ],
    "match": "title; remote",
-   "facts": "Wir von Tim & Co , einem Design- und Digitalbüro mit langjähriger Erfahrung in der Entwicklung digitaler Produkte, suchen für ein junges Tech-Startup einen erfahrenen AI Engineer / Full-Stack Developer (m/w/d) . | Find Jobs in Germany on Arbeitnow",
+   "facts": "Wir von Tim & Co , einem Design- und Digitalbüro mit langjähriger Erfahrung in der Entwicklung digitaler Produkte, suchen für ein junges Tech-Startup einen erfahrenen AI Engineer / Full-Stack Developer (m/w/d) . | Find more English Speaking Jobs in Germany on Arbeitnow",
    "remoteProof": "Wir von Tim & Co , einem Design- und Digitalbüro mit langjähriger Erfahrung in der Entwicklung digitaler Produkte, suchen für ein junges Tech-Startup einen erfahrenen AI Engineer / Full-Stack Developer (m/w/d) .",
    "linkStatus": "ok",
    "linkNote": "opened 2026-12-06",
-   "firstSeen": "2026-12-06T18:34:17+00:00"
+   "firstSeen": "2026-12-06T21:30:13+00:00"
   }
  ]
 }

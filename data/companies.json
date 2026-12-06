@@ -12753,7 +12753,8 @@
   "ats": "lever",
   "slug": "arcadia",
   "addedBy": "probe 2026-11-02",
-  "lastOk": "2026-12-06"
+  "lastOk": "2026-12-06",
+  "failCount": 1
  },
  {
   "name": "Konecranes",
@@ -18151,5 +18152,20 @@
   "slug": "boschgroup",
   "addedBy": "probe 2026-12-06",
   "lastOk": "2026-12-06"
+ },
+ {
+  "name": "Auto1Group",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "auto1group",
+  "addedBy": "probe 2026-12-06",
+  "lastOk": "2026-12-06"
+ },
+ {
+  "name": "Ammortal",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "ammortal",
+  "addedBy": "probe 2026-12-06"
  }
 ]
