@@ -1,32 +1,32 @@
-## Job collector run — 07 Dec 2026 09:42 UTC
+## Job collector run — 07 Dec 2026 16:34 UTC
 
-**388 jobs passed the filters, 9 of them are new since the last run.** Total time: 21.5 min.
+**394 jobs passed the filters, 7 of them are new since the last run.** Total time: 23.8 min.
 
 | Source | Read | Kept | State | Why / note |
 |---|---:|---:|---|---|
-| GermanTechJobs | 0 | 0 | ❌ down | unclosed CDATA section: line 57782, column 19 · down 12 runs in a row |
-| RemoteOK | 99 | 1 | ✅ ok |  |
 | Working Nomads | 37 | 0 | ✅ ok |  |
+| GermanTechJobs | 0 | 0 | ❌ down | unclosed token: line 59728, column 114 · down 13 runs in a row |
+| RemoteOK | 100 | 1 | ✅ ok |  |
 | Remotive | 112 | 0 | ✅ ok |  |
-| Hacker News | 231 | 9 | ✅ ok |  |
 | We Work Remotely | 433 | 33 | ✅ ok |  |
-| Himalayas | 1000 | 1 | ✅ ok |  |
-| Arbeitnow | 3758 | 18 | ✅ ok |  |
-| Jobicy | 314 | 12 | ✅ ok |  |
-| Jooble | 60 | 0 | ✅ ok |  |
-| Adzuna | 535 | 52 | ✅ ok |  |
-| Arbeitsagentur | 356 | 20 | ✅ ok |  |
-| LinkedIn | 184 | 13 | ⚠ partly | rate-limited by the site (10× HTTP 429), read fewer jobs |
-| Instaffo | 38 | 4 | ✅ ok |  |
-| freelancermap (freelance) | 49 | 13 | ✅ ok |  |
-| LinkedIn contract (freelance) | 104 | 0 | ⚠ partly | rate-limited by the site (6× HTTP 429), read fewer jobs |
+| Hacker News | 232 | 9 | ✅ ok |  |
+| Himalayas | 1000 | 3 | ✅ ok |  |
+| Arbeitnow | 5390 | 29 | ✅ ok |  |
+| Jobicy | 312 | 12 | ✅ ok |  |
+| Jooble | 31 | 1 | ✅ ok |  |
+| Arbeitsagentur | 356 | 21 | ✅ ok |  |
+| Adzuna | 545 | 55 | ✅ ok |  |
+| LinkedIn | 264 | 13 | ⚠ partly | rate-limited by the site (9× HTTP 429), read fewer jobs |
+| Instaffo | 39 | 4 | ✅ ok |  |
+| freelancermap (freelance) | 48 | 13 | ✅ ok |  |
+| XING | 88 | 23 | ✅ ok |  |
+| LinkedIn contract (freelance) | 92 | 1 | ⚠ partly | rate-limited by the site (6× HTTP 429), read fewer jobs |
 | Hays projects (freelance) | 40 | 1 | ✅ ok |  |
-| XING | 85 | 25 | ✅ ok |  |
-| StepStone | 98 | 36 | ✅ ok |  |
-| Company career pages | 2171 | 164 | ✅ ok |  |
+| StepStone | 99 | 35 | ✅ ok |  |
+| Company career pages | 2174 | 155 | ✅ ok |  |
 
-**Links checked:** 167 opened live · 1 dead and removed · 57 site did not answer · 164 straight from employer feeds · 0 board links replaced by the employer's page
+**Links checked:** 224 opened live · 1 dead and removed · 15 site did not answer · 155 straight from employer feeds · 0 board links replaced by the employer's page
 
-**Freelance projects:** 14 passed the filters, 0 new (freelancermap 13, linkedin_freelance 0, hays 1) → out/freelance.json
+**Freelance projects:** 15 passed the filters, 1 new (freelancermap 13, linkedin_freelance 1, hays 1) → out/freelance.json
 
-**Why jobs were dropped:** title not a fit 88243, location 3754, duplicate 242, too old 242, excluded company 81, not permanent 17, salary below floor 9, dead link 1
+**Why jobs were dropped:** title not a fit 85577, location 3509, too old 241, duplicate 216, excluded company 103, not permanent 17, salary below floor 9, dead link 1
