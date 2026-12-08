@@ -9,61 +9,64 @@
   "workingnomads": {
    "fetched": 37
   },
-  "remotive": {
-   "fetched": 112
+  "weworkremotely": {
+   "fetched": 451
   },
   "remoteok": {
    "fetched": 100
   },
-  "hn": {
-   "fetched": 234
+  "remotive": {
+   "fetched": 120
   },
-  "weworkremotely": {
-   "fetched": 450
+  "hn": {
+   "fetched": 233
+  },
+  "germantechjobs": {
+   "error": "unclosed CDATA section: line 59613, column 741"
   },
   "himalayas": {
    "fetched": 1000
   },
   "arbeitnow": {
-   "fetched": 3706
+   "fetched": 5302
   },
   "jobicy": {
-   "fetched": 314
+   "fetched": 311
   },
   "jooble": {
-   "fetched": 40
+   "fetched": 39
   },
   "arbeitsagentur": {
-   "fetched": 356
+   "fetched": 363
   },
   "adzuna": {
-   "fetched": 691
+   "fetched": 371
   },
   "linkedin": {
-   "fetched": 116
+   "fetched": 255
+  },
+  "freelancermap": {
+   "fetched": 49
   },
   "instaffo": {
    "fetched": 40
   },
-  "freelancermap": {
-   "fetched": 48
-  },
   "stepstone": {
-   "error": "no jobs read: {'timeouts': 4, '_miss_row': 4, 'search_failed_0': 8, '_dead': 1, 'gave_up_site_not_answering': 1, 'unique_jobs': 0, 'details_opened': 0}"
-  },
-  "linkedin_freelance": {
-   "fetched": 80
-  },
-  "hays": {
-   "fetched": 40
+   "fetched": 86
   },
   "xing": {
    "fetched": 89
   },
+  "linkedin_freelance": {
+   "fetched": 153
+  },
+  "hays": {
+   "fetched": 40
+  },
   "companies": {
-   "checked": 2183,
-   "failed": 127,
-   "rateLimited": 126
+   "checked": 2170,
+   "failed": 125,
+   "rateLimited": 123
   }
  },
  "errors": {
@@ -79,7 +82,7 @@
    "EUROPEAN DYNAMICS": "HTTP 429",
    "SalesCaptain": "HTTP 429",
    "Universalquantum": "HTTP 429",
-   "Kooku": "HTTP 429",
+   "Jalasoft": "HTTP 429",
    "Aretum": "HTTP 429",
    "Flatgigs": "HTTP 429",
    "MP Solutions Ltd.": "HTTP 429",
@@ -89,7 +92,7 @@
    "Board of Innovation": "HTTP 429",
    "Emerging Travel Group": "HTTP 429",
    "Worth AI": "HTTP 429",
-   "Jalasoft": "HTTP 429",
+   "Kooku": "HTTP 429",
    "Remotebase": "HTTP 429",
    "OptiTrack": "HTTP 429",
    "InnovationTeam": "HTTP 429",
@@ -104,7 +107,7 @@
    "1Kosmos": "HTTP 429",
    "Teamified": "HTTP 429",
    "Wordwall": "HTTP 429",
-   "Lucidya": "HTTP 429",
+   "Symmetrio": "HTTP 429",
    "Codurance": "HTTP 429",
    "Vasion": "HTTP 429",
    "crewAI": "HTTP 429",
@@ -113,6 +116,7 @@
    "Payabl": "HTTP 429",
    "Houst": "HTTP 429",
    "Sperasoft": "HTTP 429",
+   "Choco": "HTTP 404",
    "Azeus Convene": "HTTP 429",
    "Newrich Network": "HTTP 429",
    "Crystalia Glass": "HTTP 429",
@@ -120,7 +124,7 @@
    "Hireframe": "HTTP 429",
    "Searoutes": "HTTP 429",
    "Space Inch": "HTTP 429",
-   "Seeq": "HTTP 429",
+   "Writesonic": "HTTP 429",
    "Getolo": "HTTP 429",
    "Moneyhub": "HTTP 429",
    "TrustEngine": "HTTP 429",
@@ -132,13 +136,13 @@
    "Prominence Advisors": "HTTP 429",
    "Dentons Europe": "HTTP 429",
    "Cara Care": "HTTP 429",
-   "Writesonic": "HTTP 429",
+   "Seeq": "HTTP 429",
    "Advancing Eco Agriculture": "HTTP 429",
    "Paperpile": "HTTP 429",
    "Thanx": "HTTP 429",
    "QuickTeam": "HTTP 429",
    "Creative Chaos": "HTTP 429",
-   "HERO Software GmbH": "HTTP 429",
+   "CoverGo": "HTTP 429",
    "Circonomit GmbH": "HTTP 429",
    "ReWorks Solutions": "HTTP 429",
    "payabl.": "HTTP 429",
@@ -149,7 +153,7 @@
    "Portless": "HTTP 429",
    "Awesome Motive": "HTTP 429",
    "robusta": "HTTP 429",
-   "CoverGo": "HTTP 429",
+   "Treatwell": "HTTP 429",
    "Climax Studios": "HTTP 429",
    "Triptease": "HTTP 429",
    "ArabyBrand": "HTTP 429",
@@ -163,7 +167,7 @@
    "Devsu": "HTTP 429",
    "NeoWork": "HTTP 429",
    "Scalepex": "HTTP 429",
-   "Treatwell": "HTTP 429",
+   "HERO Software GmbH": "HTTP 429",
    "Astrid Entertainment": "HTTP 429",
    "CentralApp": "HTTP 429",
    "LifeRaft": "HTTP 429",
@@ -199,31 +203,31 @@
  },
  "timings": {
   "careerjet": 0,
-  "germantechjobs": 0,
-  "workingnomads": 1,
+  "workingnomads": 0,
+  "weworkremotely": 0,
+  "remoteok": 0,
   "remotive": 1,
-  "remoteok": 1,
-  "hn": 2,
-  "weworkremotely": 2,
-  "himalayas": 4,
-  "arbeitnow": 7,
-  "jobicy": 8,
+  "hn": 1,
+  "germantechjobs": 3,
+  "himalayas": 3,
+  "arbeitnow": 4,
+  "jobicy": 6,
   "jooble": 12,
-  "arbeitsagentur": 60,
-  "adzuna": 74,
-  "linkedin": 78,
-  "instaffo": 138,
-  "freelancermap": 170,
-  "stepstone": 177,
-  "linkedin_freelance": 238,
-  "hays": 229,
-  "_freelance": 238,
-  "xing": 241,
-  "_all_boards": 241,
-  "_probe": 538,
-  "_companies": 681,
-  "_total": 1461,
-  "_links": 46
+  "arbeitsagentur": 36,
+  "adzuna": 64,
+  "linkedin": 86,
+  "freelancermap": 143,
+  "instaffo": 147,
+  "stepstone": 190,
+  "xing": 202,
+  "_all_boards": 202,
+  "linkedin_freelance": 256,
+  "hays": 390,
+  "_freelance": 390,
+  "_probe": 557,
+  "_companies": 629,
+  "_total": 1388,
+  "_links": 324
  },
  "arbeitsagentur_sample": {
   "keys": [
@@ -274,7 +278,7 @@
   }
  },
  "arbeitsagentur_tries": [
-  "pc/v6/jobs -> 200, 5 items, max=289, keys=['ergebnisliste', 'maxErgebnisse', 'page', 'size', 'facetten']"
+  "pc/v6/jobs -> 200, 5 items, max=288, keys=['ergebnisliste', 'maxErgebnisse', 'page', 'size', 'facetten']"
  ],
  "jooble_usage": {
   "calls": 10,
@@ -283,56 +287,62 @@
  "arbeitsagentur_searches": {
   "searches": 69,
   "failed": 0,
-  "jobs": 356,
+  "jobs": 363,
   "details": {
-   "tried": 133,
-   "ok": 133
+   "tried": 135,
+   "ok": 135
   }
  },
  "adzuna_usage": {
   "callsThisRun": 20,
-  "searchesThisRun": 12,
+  "searchesThisRun": 16,
   "searchesTotal": 51,
   "callsToday": 20,
-  "callsLast7Days": 200
+  "callsLast7Days": 100
  },
  "freelance": {
-  "projects": 14,
-  "new": 0,
+  "projects": 18,
+  "new": 2,
   "funnel": {
-   "not_freelance": 57,
-   "passed": 15,
+   "passed": 19,
+   "not_freelance": 104,
    "duplicate": 1,
    "too_old": 24,
    "location": 2,
-   "title": 70
+   "title": 93
   },
   "bySource": {
-   "freelancermap": 12,
-   "linkedin_freelance": 1,
+   "freelancermap": 13,
+   "linkedin_freelance": 4,
    "hays": 1
   }
  },
  "probe": {
-  "tried": 62,
+  "tried": 120,
   "found": [
-   "Intetics 2 (workable:intetics-2)",
-   "Acto (personio:acto)",
-   "RIS Rx, LLC (smartrecruiters:risrx)"
+   "Keeper Security (greenhouse:keepersecurity)",
+   "geocgi (greenhouse:geocgi)",
+   "Impower (personio:impower)",
+   "Auto1Group (greenhouse:auto1group)",
+   "Esper (lever:esper)",
+   "Dave (ashby:dave)",
+   "Etude (ashby:etude)"
   ]
  },
  "adzuna_pages": {
-  "tried": 175,
-  "ok": 149
+  "tried": 111,
+  "ok": 95
  },
  "scrape": {
-  "instaffo": {
+  "stepstone": {
    "_miss_row": 0,
-   "http_200": 101,
-   "links": 60,
-   "unique_jobs": 60,
-   "skipped_by_title": 20,
-   "details_opened": 40
+   "http_200": 102,
+   "links": 178,
+   "unique_jobs": 178,
+   "skipped_by_title": 90,
+   "http_410": 2,
+   "no_jobposting_data": 2,
+   "details_opened": 88
   },
   "xing": {
    "_miss_row": 0,
@@ -342,49 +352,49 @@
    "skipped_by_title": 71,
    "details_opened": 89
   },
+  "instaffo": {
+   "_miss_row": 0,
+   "http_200": 100,
+   "links": 58,
+   "unique_jobs": 58,
+   "skipped_by_title": 18,
+   "details_opened": 40
+  },
   "freelancermap": {
    "_miss_row": 0,
-   "http_200": 68,
-   "links": 102,
-   "unique_projects": 102,
-   "skipped_by_title": 54,
-   "details_opened": 48
+   "http_200": 69,
+   "links": 98,
+   "unique_projects": 98,
+   "skipped_by_title": 49,
+   "details_opened": 49
   },
   "linkedin": {
    "_miss_row": 0,
-   "http_429": 10,
-   "stopped_rate_limited": 9,
-   "http_200": 13,
-   "cards": 120,
-   "unique_jobs": 116,
+   "http_429": 6,
+   "stopped_rate_limited": 5,
+   "http_200": 29,
+   "cards": 275,
+   "unique_jobs": 255,
    "details_rate_limited": 1,
-   "skipped_by_title_or_company": 43,
+   "skipped_by_title_or_company": 76,
    "details_opened": 120
   },
   "hays": {
    "_miss_row": 0,
    "http_200": 56,
-   "links": 267,
-   "unique_projects": 267,
-   "skipped_by_title": 227,
+   "links": 263,
+   "unique_projects": 263,
+   "skipped_by_title": 208,
    "details_opened": 40
-  },
-  "stepstone": {
-   "timeouts": 4,
-   "_miss_row": 4,
-   "search_failed_0": 8,
-   "_dead": 1,
-   "gave_up_site_not_answering": 1,
-   "unique_jobs": 0,
-   "details_opened": 0
   },
   "linkedin_freelance": {
    "_miss_row": 0,
-   "http_429": 6,
-   "stopped_rate_limited": 5,
-   "http_200": 11,
-   "cards": 90,
-   "unique_jobs": 80,
+   "http_200": 24,
+   "cards": 190,
+   "http_429": 5,
+   "stopped_rate_limited": 4,
+   "unique_jobs": 153,
+   "skipped_by_title_or_company": 54,
    "details_rate_limited": 1,
    "skipped_by_title_or_company": 31,
    "details_opened": 40
@@ -393,14 +403,13 @@
  "carriedOver": {
   "sources": [
    "careerjet",
-   "germantechjobs",
-   "stepstone"
+   "germantechjobs"
   ],
-  "jobs": 1
+  "jobs": 0
  },
  "links": {
-  "feed_ok": 151,
-  "ok": 188,
+  "feed_ok": 149,
+  "ok": 179,
   "gone": 1,
   "unchecked": 18,
   "moved_to_employer": 0
@@ -420,33 +429,40 @@
    "error": "",
    "zeroRunsInARow": 0
   },
-  "remotive": {
-   "fetched": 112,
-   "matches": 0,
+  "weworkremotely": {
+   "fetched": 451,
+   "matches": 33,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
   "remoteok": {
    "fetched": 100,
-   "matches": 1,
+   "matches": 0,
+   "state": "ok",
+   "error": "",
+   "zeroRunsInARow": 0
+  },
+  "remotive": {
+   "fetched": 120,
+   "matches": 0,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
   "hn": {
-   "fetched": 234,
+   "fetched": 233,
    "matches": 9,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
-  "weworkremotely": {
-   "fetched": 450,
-   "matches": 35,
-   "state": "ok",
-   "error": "",
-   "zeroRunsInARow": 0
+  "germantechjobs": {
+   "fetched": 0,
+   "matches": 0,
+   "state": "down",
+   "error": "unclosed CDATA section: line 59613, column 741",
+   "zeroRunsInARow": 10
   },
   "himalayas": {
    "fetched": 1000,
@@ -456,43 +472,50 @@
    "zeroRunsInARow": 0
   },
   "arbeitnow": {
-   "fetched": 3706,
-   "matches": 24,
+   "fetched": 5302,
+   "matches": 34,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
   "jobicy": {
-   "fetched": 314,
+   "fetched": 311,
    "matches": 12,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
   "jooble": {
-   "fetched": 40,
-   "matches": 0,
+   "fetched": 39,
+   "matches": 1,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
   "arbeitsagentur": {
-   "fetched": 356,
-   "matches": 20,
+   "fetched": 363,
+   "matches": 21,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
   "adzuna": {
-   "fetched": 691,
-   "matches": 65,
+   "fetched": 371,
+   "matches": 44,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
   "linkedin": {
-   "fetched": 116,
-   "matches": 7,
+   "fetched": 255,
+   "matches": 8,
+   "state": "ok",
+   "error": "",
+   "zeroRunsInARow": 0
+  },
+  "freelancermap": {
+   "fetched": 49,
+   "matches": 0,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
@@ -504,22 +527,22 @@
    "error": "",
    "zeroRunsInARow": 0
   },
-  "freelancermap": {
-   "fetched": 48,
-   "matches": 0,
+  "stepstone": {
+   "fetched": 86,
+   "matches": 30,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   },
-  "stepstone": {
-   "fetched": 0,
-   "matches": 1,
-   "state": "down",
-   "error": "no jobs read: {'timeouts': 4, '_miss_row': 4, 'search_failed_0': 8, '_dead': 1, 'gave_up_site_not_answering': 1, 'unique_jobs': 0, 'details_opened': 0}",
-   "zeroRunsInARow": 2
+  "xing": {
+   "fetched": 89,
+   "matches": 22,
+   "state": "ok",
+   "error": "",
+   "zeroRunsInARow": 0
   },
   "linkedin_freelance": {
-   "fetched": 80,
+   "fetched": 153,
    "matches": 0,
    "state": "ok",
    "error": "",
@@ -540,48 +563,48 @@
    "zeroRunsInARow": 0
   },
   "companies": {
-   "fetched": 2183,
+   "fetched": 2170,
    "matches": 0,
    "state": "ok",
    "error": "",
    "zeroRunsInARow": 0
   }
  },
- "collectedAt": "2026-12-08T03:58:41+00:00",
- "rawJobs": 88356,
- "matches": 357,
- "new": 0,
- "companies": 2256,
- "activeCompanies": 2183,
+ "collectedAt": "2026-12-08T12:34:37+00:00",
+ "rawJobs": 89485,
+ "matches": 369,
+ "new": 17,
+ "companies": 2242,
+ "activeCompanies": 2170,
  "funnel": {
-  "company": 85,
-  "title": 84033,
-  "passed": 599,
-  "employment": 16,
-  "location": 3359,
-  "duplicate": 242,
-  "too_old": 245,
-  "salary": 12,
+  "company": 86,
+  "title": 85046,
+  "passed": 578,
+  "location": 3495,
+  "duplicate": 208,
+  "too_old": 243,
+  "employment": 20,
+  "salary": 10,
   "link_gone": 1
  },
  "matchesBySource": {
-  "weworkremotely": 35,
-  "arbeitnow": 24,
-  "adzuna": 65,
-  "greenhouse": 29,
-  "ashby": 68,
-  "stepstone": 1,
+  "weworkremotely": 33,
+  "arbeitnow": 34,
+  "arbeitsagentur": 21,
+  "adzuna": 44,
+  "greenhouse": 30,
+  "ashby": 65,
+  "stepstone": 30,
   "jobicy": 12,
-  "remoteok": 1,
-  "recruitee": 23,
+  "recruitee": 22,
   "himalayas": 2,
-  "linkedin": 7,
+  "linkedin": 8,
   "hn": 9,
-  "arbeitsagentur": 20,
   "instaffo": 4,
   "lever": 2,
-  "xing": 26,
-  "personio": 23,
-  "smartrecruiters": 6
+  "xing": 22,
+  "personio": 24,
+  "smartrecruiters": 6,
+  "jooble": 1
  }
 }
