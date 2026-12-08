@@ -1,32 +1,33 @@
-## Job collector run — 07 Dec 2026 16:34 UTC
+## Job collector run — 07 Dec 2026 23:38 UTC
 
-**394 jobs passed the filters, 7 of them are new since the last run.** Total time: 23.8 min.
+**367 jobs passed the filters, 6 of them are new since the last run.** Total time: 24.6 min.
 
 | Source | Read | Kept | State | Why / note |
 |---|---:|---:|---|---|
-| Working Nomads | 37 | 0 | ✅ ok |  |
-| GermanTechJobs | 0 | 0 | ❌ down | unclosed token: line 59728, column 114 · down 13 runs in a row |
-| RemoteOK | 100 | 1 | ✅ ok |  |
+| GermanTechJobs | 0 | 0 | ❌ down | unclosed CDATA section: line 58321, column 326 · down 14 runs in a row |
+| RemoteOK | 99 | 1 | ✅ ok |  |
 | Remotive | 112 | 0 | ✅ ok |  |
-| We Work Remotely | 433 | 33 | ✅ ok |  |
-| Hacker News | 232 | 9 | ✅ ok |  |
-| Himalayas | 1000 | 3 | ✅ ok |  |
-| Arbeitnow | 5390 | 29 | ✅ ok |  |
-| Jobicy | 312 | 12 | ✅ ok |  |
-| Jooble | 31 | 1 | ✅ ok |  |
+| Working Nomads | 37 | 0 | ✅ ok |  |
+| Hacker News | 234 | 9 | ✅ ok |  |
+| We Work Remotely | 446 | 35 | ✅ ok |  |
+| Arbeitnow | 3744 | 24 | ✅ ok |  |
+| Himalayas | 1000 | 1 | ✅ ok |  |
+| Jobicy | 320 | 12 | ✅ ok |  |
+| Jooble | 49 | 0 | ✅ ok |  |
 | Arbeitsagentur | 356 | 21 | ✅ ok |  |
-| Adzuna | 545 | 55 | ✅ ok |  |
-| LinkedIn | 264 | 13 | ⚠ partly | rate-limited by the site (9× HTTP 429), read fewer jobs |
+| Adzuna | 462 | 68 | ✅ ok |  |
+| LinkedIn | 270 | 12 | ⚠ partly | rate-limited by the site (10× HTTP 429), read fewer jobs |
 | Instaffo | 39 | 4 | ✅ ok |  |
-| freelancermap (freelance) | 48 | 13 | ✅ ok |  |
-| XING | 88 | 23 | ✅ ok |  |
-| LinkedIn contract (freelance) | 92 | 1 | ⚠ partly | rate-limited by the site (6× HTTP 429), read fewer jobs |
+| freelancermap (freelance) | 47 | 12 | ✅ ok |  |
+| StepStone | 0 | 1 | ❌ down | StepStone does not answer GitHub — covered by the hunt instead |
+| XING | 89 | 24 | ✅ ok |  |
+| LinkedIn contract (freelance) | 129 | 0 | ⚠ partly | rate-limited by the site (6× HTTP 429), read fewer jobs |
 | Hays projects (freelance) | 40 | 1 | ✅ ok |  |
-| StepStone | 99 | 35 | ✅ ok |  |
-| Company career pages | 2174 | 155 | ✅ ok |  |
+| Company career pages | 2180 | 155 | ✅ ok |  |
 
-**Links checked:** 224 opened live · 1 dead and removed · 15 site did not answer · 155 straight from employer feeds · 0 board links replaced by the employer's page
+**Links checked:** 200 opened live · 1 dead and removed · 12 site did not answer · 155 straight from employer feeds · 0 board links replaced by the employer's page
 
-**Freelance projects:** 15 passed the filters, 1 new (freelancermap 13, linkedin_freelance 1, hays 1) → out/freelance.json
+**Freelance projects:** 13 passed the filters, 0 new (freelancermap 12, linkedin_freelance 0, hays 1) → out/freelance.json
+**Kept from earlier runs** (source failed this time): 1 jobs
 
-**Why jobs were dropped:** title not a fit 85577, location 3509, too old 241, duplicate 216, excluded company 103, not permanent 17, salary below floor 9, dead link 1
+**Why jobs were dropped:** title not a fit 83941, location 3452, too old 242, duplicate 208, excluded company 59, not permanent 16, salary below floor 11, dead link 1
