@@ -1,32 +1,33 @@
-## Job collector run — 08 Dec 2026 18:40 UTC
+## Job collector run — 08 Dec 2026 21:47 UTC
 
-**381 jobs passed the filters, 24 of them are new since the last run.** Total time: 20.5 min.
+**399 jobs passed the filters, 18 of them are new since the last run.** Total time: 17.8 min.
 
 | Source | Read | Kept | State | Why / note |
 |---|---:|---:|---|---|
+| We Work Remotely | 457 | 33 | ✅ ok |  |
+| GermanTechJobs | 0 | 0 | ❌ down | unclosed CDATA section: line 59543, column 521 · down 11 runs in a row |
 | Working Nomads | 38 | 0 | ✅ ok |  |
-| We Work Remotely | 455 | 33 | ✅ ok |  |
 | RemoteOK | 100 | 0 | ✅ ok |  |
 | Remotive | 120 | 0 | ✅ ok |  |
-| Hacker News | 234 | 9 | ✅ ok |  |
-| GermanTechJobs | 0 | 0 | ❌ down | unclosed CDATA section: line 59543, column 521 · down 10 runs in a row |
-| Himalayas | 1000 | 0 | ✅ ok |  |
-| Arbeitnow | 3668 | 27 | ✅ ok |  |
+| Hacker News | 235 | 9 | ✅ ok |  |
+| Himalayas | 1000 | 1 | ✅ ok |  |
+| Arbeitnow | 3672 | 27 | ✅ ok |  |
 | Jobicy | 315 | 12 | ✅ ok |  |
-| Jooble | 39 | 1 | ✅ ok |  |
+| Jooble | 40 | 0 | ✅ ok |  |
 | Arbeitsagentur | 367 | 21 | ✅ ok |  |
-| Adzuna | 377 | 48 | ✅ ok |  |
+| Adzuna | 738 | 95 | ✅ ok |  |
+| LinkedIn | 299 | 15 | ⚠ partly | rate-limited by the site (8× HTTP 429), read fewer jobs |
 | Instaffo | 40 | 4 | ✅ ok |  |
-| LinkedIn | 356 | 14 | ⚠ partly | rate-limited by the site (5× HTTP 429), read fewer jobs |
+| StepStone | 0 | 3 | ❌ down | StepStone does not answer GitHub — covered by the hunt instead |
 | freelancermap (freelance) | 50 | 16 | ✅ ok |  |
-| XING | 89 | 25 | ✅ ok |  |
-| StepStone | 100 | 34 | ✅ ok |  |
-| LinkedIn contract (freelance) | 189 | 3 | ⚠ partly | rate-limited by the site (3× HTTP 429), read fewer jobs |
+| XING | 89 | 26 | ✅ ok |  |
+| LinkedIn contract (freelance) | 176 | 0 | ⚠ partly | rate-limited by the site (6× HTTP 429), read fewer jobs |
 | Hays projects (freelance) | 40 | 2 | ✅ ok |  |
-| Company career pages | 2171 | 153 | ✅ ok |  |
+| Company career pages | 2174 | 153 | ✅ ok |  |
 
-**Links checked:** 215 opened live · 1 dead and removed · 13 site did not answer · 153 straight from employer feeds · 0 board links replaced by the employer's page
+**Links checked:** 228 opened live · 1 dead and removed · 18 site did not answer · 153 straight from employer feeds · 0 board links replaced by the employer's page
 
-**Freelance projects:** 21 passed the filters, 4 new (freelancermap 16, linkedin_freelance 3, hays 2) → out/freelance.json
+**Freelance projects:** 18 passed the filters, 0 new (freelancermap 16, linkedin_freelance 0, hays 2) → out/freelance.json
+**Kept from earlier runs** (source failed this time): 3 jobs
 
-**Why jobs were dropped:** title not a fit 86562, location 3738, too old 238, duplicate 202, excluded company 87, not permanent 17, salary below floor 10, dead link 1
+**Why jobs were dropped:** title not a fit 89627, location 3814, duplicate 286, too old 240, excluded company 89, not permanent 16, salary below floor 9, dead link 1
