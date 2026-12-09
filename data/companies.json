@@ -645,7 +645,7 @@
   "ats": "workable",
   "slug": "usercentrics",
   "addedBy": "probe 2026-10-05",
-  "lastOk": "2026-12-04"
+  "lastOk": "2026-12-09"
  },
  {
   "name": "Zenjob",
@@ -1265,8 +1265,7 @@
   "ats": "recruitee",
   "slug": "sofatutor",
   "addedBy": "probe 2026-10-05",
-  "lastOk": "2026-12-08",
-  "failCount": 1
+  "lastOk": "2026-12-09"
  },
  {
   "name": "Studysmarter",
@@ -5497,7 +5496,8 @@
   "ats": "recruitee",
   "slug": "insidem2m",
   "addedBy": "probe 2026-10-08",
-  "lastOk": "2026-12-09"
+  "lastOk": "2026-12-09",
+  "failCount": 1
  },
  {
   "name": "Worth AI",
@@ -15330,7 +15330,7 @@
   "ats": "workable",
   "slug": "astrid-entertainment",
   "addedBy": "probe 2026-11-19",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-09"
  },
  {
   "name": "Fin",
@@ -15845,7 +15845,7 @@
   "slug": "innovecs",
   "addedBy": "probe 2026-11-21",
   "lastOk": "2026-12-06",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "LOBOVO",
@@ -16914,7 +16914,7 @@
   "ats": "workable",
   "slug": "divio",
   "addedBy": "probe 2026-11-26",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-09"
  },
  {
   "name": "ORGATEX GmbH",
@@ -18321,6 +18321,37 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "replit",
+  "addedBy": "probe 2026-12-09",
+  "lastOk": "2026-12-09"
+ },
+ {
+  "name": "NineTwoThree AI Studio",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "ninetwothree-ai-studio",
+  "addedBy": "probe 2026-12-09"
+ },
+ {
+  "name": "Distilled",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "distilled",
+  "addedBy": "probe 2026-12-09",
+  "lastOk": "2026-12-09"
+ },
+ {
+  "name": "Confidential",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "confidential",
+  "addedBy": "probe 2026-12-09",
+  "lastOk": "2026-12-09"
+ },
+ {
+  "name": "Kiddom",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "kiddom",
   "addedBy": "probe 2026-12-09",
   "lastOk": "2026-12-09"
  }
