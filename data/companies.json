@@ -5462,7 +5462,7 @@
   "slug": "2brains",
   "addedBy": "probe 2026-10-08",
   "lastOk": "2026-12-09",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Huzzle",
@@ -12330,7 +12330,8 @@
   "ats": "lever",
   "slug": "unlimit",
   "addedBy": "probe 2026-10-31",
-  "lastOk": "2026-12-10"
+  "lastOk": "2026-12-10",
+  "failCount": 1
  },
  {
   "name": "Braze",
