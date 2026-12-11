@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Job collector for Riadh's Job Radar.
+"""Job collector: a small data pipeline that gathers, filters and validates job postings.
 
 Pulls job postings from company job-board feeds (Ashby, Greenhouse, Lever, Personio,
 Recruitee, Workable, SmartRecruiters), the Bundesagentur für Arbeit job search, and a few
@@ -1087,7 +1087,7 @@ def careerjet():
 
 
 # ---------------------------------------------------------------- LinkedIn + XING (public pages, no login)
-# Added 22 Nov 2026 at Riadh's request: search LinkedIn and XING automatically instead of pasting alerts.
+# Added 22 Nov 2026: search LinkedIn and XING public job pages automatically.
 # Only the public, logged-out search pages are read. No account, cookie or login is ever used.
 BROWSER_H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                            "Chrome/124.0 Safari/537.36",
@@ -1380,8 +1380,7 @@ def stepstone():
 
 def instaffo():
     """Instaffo public job pages (jobs.instaffo.com, no login): category + city listing pages, then each job page
-    (schema.org JobPosting when present, otherwise the page's title/heading). Added 26 Nov 2026 — Riadh gets his
-    best responses through Instaffo."""
+    (schema.org JobPosting when present, otherwise the page's title/heading). Added 26 Nov 2026."""
     cfg = CFG.get("instaffo", {})
     pause = cfg.get("pause", 1.0)
     slugs = {}
@@ -1883,8 +1882,7 @@ def norm_key(r):
 
 
 # ---------------------------------------------------------------- freelance projects (added 27 Nov 2026)
-# Riadh also takes freelance projects now (min. €75/h, remote or NRW, some travel OK, full-time and
-# part-time both shown). Projects are kept completely apart from the permanent jobs: they go to
+# Freelance projects (remote or NRW, full-time and part-time). Projects are kept completely apart from the permanent jobs: they go to
 # out/freelance.json and the hunt saves them to the Job Radar's "freelance" collection.
 FLCFG = CFG.get("freelance", {})
 FREELANCE_SOURCES = {"freelancermap", "linkedin_freelance"} | set(CFG.get("freelance", {}).get("sites", {}))
