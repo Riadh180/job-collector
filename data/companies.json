@@ -4260,7 +4260,7 @@
   "slug": "veda",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-11",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Atlas Financial Services",
@@ -11267,7 +11267,7 @@
   "slug": "veda",
   "addedBy": "probe 2026-10-24",
   "lastOk": "2026-12-11",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Voltus GmbH",
@@ -18510,6 +18510,29 @@
   "industry": "from job boards",
   "ats": "smartrecruiters",
   "slug": "navasoftwaresolutions",
+  "addedBy": "probe 2026-12-11",
+  "lastOk": "2026-12-11"
+ },
+ {
+  "name": "Karriere",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "karriere",
+  "addedBy": "probe 2026-12-11",
+  "lastOk": "2026-12-11"
+ },
+ {
+  "name": "Fluent, LLC",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "fluent",
+  "addedBy": "probe 2026-12-11"
+ },
+ {
+  "name": "Netic",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "netic",
   "addedBy": "probe 2026-12-11",
   "lastOk": "2026-12-11"
  }
