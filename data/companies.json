@@ -4259,7 +4259,8 @@
   "ats": "ashby",
   "slug": "veda",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-11"
+  "lastOk": "2026-12-11",
+  "failCount": 1
  },
  {
   "name": "Atlas Financial Services",
@@ -11265,7 +11266,8 @@
   "ats": "ashby",
   "slug": "veda",
   "addedBy": "probe 2026-10-24",
-  "lastOk": "2026-12-11"
+  "lastOk": "2026-12-11",
+  "failCount": 1
  },
  {
   "name": "Voltus GmbH",
@@ -18437,6 +18439,22 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "teamrubicon",
+  "addedBy": "probe 2026-12-11",
+  "lastOk": "2026-12-11"
+ },
+ {
+  "name": "Forward",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "forward",
+  "addedBy": "probe 2026-12-11",
+  "lastOk": "2026-12-11"
+ },
+ {
+  "name": "Teach For All",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "teachforall",
   "addedBy": "probe 2026-12-11",
   "lastOk": "2026-12-11"
  }
