@@ -2809,7 +2809,7 @@
   "ats": "workable",
   "slug": "unitary",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-12-04"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Bridgemaker",
@@ -3528,7 +3528,7 @@
   "ats": "workable",
   "slug": "fortanix",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Prenosis",
@@ -3544,7 +3544,7 @@
   "ats": "workable",
   "slug": "libertexgroup",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Delinea",
@@ -3568,7 +3568,7 @@
   "ats": "workable",
   "slug": "crystalia-glass",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-12-04"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Evolve",
@@ -3651,7 +3651,7 @@
   "ats": "workable",
   "slug": "european-dynamics",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Circle",
@@ -4313,7 +4313,7 @@
   "ats": "workable",
   "slug": "salescaptain",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Omnora GmbH",
@@ -4536,7 +4536,7 @@
   "ats": "workable",
   "slug": "universalquantum",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Kooku",
@@ -4544,7 +4544,7 @@
   "ats": "workable",
   "slug": "kooku",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-04"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Xu De",
@@ -4865,7 +4865,7 @@
   "ats": "workable",
   "slug": "aretum",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "JumpCloud",
@@ -4945,7 +4945,7 @@
   "ats": "workable",
   "slug": "flatgigs",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-04"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Alpaca",
@@ -4961,7 +4961,7 @@
   "ats": "workable",
   "slug": "mpsolutions",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "SORACOM",
@@ -4969,7 +4969,7 @@
   "ats": "workable",
   "slug": "soracom",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "DAMEDIC",
@@ -5009,7 +5009,7 @@
   "ats": "workable",
   "slug": "stellar-cyber",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-13"
  },
  {
   "name": "Levanta",
@@ -9266,7 +9266,8 @@
   "ats": "greenhouse",
   "slug": "wongdoody",
   "addedBy": "probe 2026-10-17",
-  "lastOk": "2026-12-13"
+  "lastOk": "2026-12-13",
+  "failCount": 1
  },
  {
   "name": "Reply",
@@ -18638,6 +18639,31 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "bedrock-robotics",
+  "addedBy": "probe 2026-12-13",
+  "lastOk": "2026-12-13"
+ },
+ {
+  "name": "SpeedlineHub",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "speedlinehub",
+  "addedBy": "probe 2026-12-13",
+  "lastOk": "2026-12-13"
+ },
+ {
+  "name": "Bolster Inc.",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "bolster",
+  "addedBy": "probe 2026-12-13",
+  "lastOk": "2026-12-13"
+ },
+ {
+  "name": "Cirrus",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "cirrus",
+  "eu": true,
   "addedBy": "probe 2026-12-13",
   "lastOk": "2026-12-13"
  }
