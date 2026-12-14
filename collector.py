@@ -147,6 +147,7 @@ RE_BAD_REGION = term_re(CFG["remote_bad_regions"])
 RE_NRW = term_re(CFG["nrw_places"])
 RE_DE = term_re(CFG["germany_words"])
 RE_HYBRID = term_re(["hybrid"])
+RE_RELOC = term_re((CFG.get("relocation_cities") or {}).get("words", []) or ["(no relocation cities)"])
 
 
 def parse_date(v):
@@ -213,6 +214,10 @@ def location_ok(loc_text, remote_flag=None, desc="", source="", dist=None):
     if RE_NRW.search(l) and dist is None:  # with coordinates, distance decides instead of the place name
         return True, "NRW"
     remoteish = bool(remote_flag) or bool(RE_REMOTE.search(l))
+    m_reloc = RE_RELOC.search(l)
+    if m_reloc and not (remoteish and (RE_OK_REGION.search(l) or RE_DE.search(l))):
+        # Riadh, 14 Dec 2026: office in a relocation city (Hamburg, Berlin, Frankfurt) is OK without remote
+        return True, "relocate:" + m_reloc.group(0).strip()
     if remoteish:
         if RE_BAD_REGION.search(l) and not (RE_OK_REGION.search(l) or RE_DE.search(l)):
             return False, ""

@@ -321,6 +321,18 @@
         "keywords": "Next.js",
         "location": "Deutschland",
         "remote": true
+      },
+      {
+        "keywords": "React",
+        "location": "Hamburg, Deutschland"
+      },
+      {
+        "keywords": "React",
+        "location": "Berlin, Deutschland"
+      },
+      {
+        "keywords": "React",
+        "location": "Frankfurt am Main, Deutschland"
       }
     ]
   },
@@ -366,6 +378,21 @@
       {
         "keywords": "Fullstack remote",
         "remote": true
+      },
+      {
+        "keywords": "React",
+        "location": "Hamburg",
+        "radius": 30
+      },
+      {
+        "keywords": "React",
+        "location": "Berlin",
+        "radius": 30
+      },
+      {
+        "keywords": "React",
+        "location": "Frankfurt am Main",
+        "radius": 30
       }
     ]
   },
@@ -412,6 +439,21 @@
       {
         "keywords": "Fullstack TypeScript",
         "remote": true
+      },
+      {
+        "keywords": "React",
+        "location": "Hamburg",
+        "radius": 30
+      },
+      {
+        "keywords": "React",
+        "location": "Berlin",
+        "radius": 30
+      },
+      {
+        "keywords": "React",
+        "location": "Frankfurt am Main",
+        "radius": 30
       }
     ]
   },
@@ -763,7 +805,10 @@
       "Essen",
       "Köln",
       "Düsseldorf",
-      "Deutschland"
+      "Deutschland",
+      "Hamburg",
+      "Berlin",
+      "Frankfurt am Main"
     ],
     "calls_per_run": 10
   },
@@ -804,7 +849,10 @@
       "-koeln",
       "-essen",
       "-dortmund",
-      "-bochum"
+      "-bochum",
+      "-hamburg",
+      "-berlin",
+      "-frankfurt"
     ],
     "pages": 4,
     "detail_limit": 80,
@@ -923,5 +971,20 @@
         "_disabled": "27 Nov 2026: the page loads (HTTP 200) but its project list is built by JavaScript, so no project links can be read without a browser."
       }
     }
+  },
+  "relocation_cities": {
+    "_note": "Riadh, 14 Dec 2026: open to moving for a good job. Jobs with an office in these cities pass the location filter even without remote; the hunt files them under 'Relocation cities'.",
+    "words": [
+      "hamburg",
+      "berlin",
+      "frankfurt am main",
+      "frankfurt (main)",
+      "frankfurt/main",
+      "frankfurt a. m.",
+      "frankfurt",
+      "eschborn",
+      "offenbach am main",
+      "bad homburg"
+    ]
   }
 }
