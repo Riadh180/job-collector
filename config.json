@@ -333,6 +333,10 @@
       {
         "keywords": "React",
         "location": "Frankfurt am Main, Deutschland"
+      },
+      {
+        "keywords": "React",
+        "location": "München, Deutschland"
       }
     ]
   },
@@ -392,6 +396,11 @@
       {
         "keywords": "React",
         "location": "Frankfurt am Main",
+        "radius": 30
+      },
+      {
+        "keywords": "React",
+        "location": "München",
         "radius": 30
       }
     ]
@@ -453,6 +462,11 @@
       {
         "keywords": "React",
         "location": "Frankfurt am Main",
+        "radius": 30
+      },
+      {
+        "keywords": "React",
+        "location": "München",
         "radius": 30
       }
     ]
@@ -808,7 +822,8 @@
       "Deutschland",
       "Hamburg",
       "Berlin",
-      "Frankfurt am Main"
+      "Frankfurt am Main",
+      "München"
     ],
     "calls_per_run": 10
   },
@@ -852,7 +867,8 @@
       "-bochum",
       "-hamburg",
       "-berlin",
-      "-frankfurt"
+      "-frankfurt",
+      "-muenchen"
     ],
     "pages": 4,
     "detail_limit": 80,
@@ -973,7 +989,7 @@
     }
   },
   "relocation_cities": {
-    "_note": "Riadh, 14 Dec 2026: open to moving for a good job. Jobs with an office in these cities pass the location filter even without remote; the hunt files them under 'Relocation cities'.",
+    "_note": "Riadh, 14 Dec 2026: open to moving for a HYBRID job (max 3 office days/week) in these cities. Jobs here pass the location filter; the hunt checks office days and files hybrid ones under 'Relocation cities'.",
     "words": [
       "hamburg",
       "berlin",
@@ -984,7 +1000,13 @@
       "frankfurt",
       "eschborn",
       "offenbach am main",
-      "bad homburg"
+      "bad homburg",
+      "münchen",
+      "munich",
+      "muenchen",
+      "garching",
+      "unterföhring",
+      "ismaning"
     ]
   }
 }
