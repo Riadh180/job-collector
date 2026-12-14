@@ -4356,7 +4356,8 @@
   "ats": "lever",
   "slug": "isee",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-14"
+  "lastOk": "2026-12-14",
+  "failCount": 1
  },
  {
   "name": "Phiture",
@@ -4930,7 +4931,7 @@
   "slug": "terraquantum",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-14",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Jobtome",
@@ -11669,7 +11670,7 @@
   "ats": "workable",
   "slug": "dentons-europe",
   "addedBy": "probe 2026-10-27",
-  "lastOk": "2026-12-13"
+  "lastOk": "2026-12-14"
  },
  {
   "name": "Distru",
@@ -13398,7 +13399,7 @@
   "ats": "workable",
   "slug": "prominence-advisors",
   "addedBy": "probe 2026-11-05",
-  "lastOk": "2026-12-13"
+  "lastOk": "2026-12-14"
  },
  {
   "name": "Catapultsports",
@@ -18807,6 +18808,29 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "epianeuro",
+  "addedBy": "probe 2026-12-14",
+  "lastOk": "2026-12-14"
+ },
+ {
+  "name": "Hugging Face",
+  "industry": "ai",
+  "ats": "workable",
+  "slug": "huggingface",
+  "addedBy": "probe 2026-12-14"
+ },
+ {
+  "name": "Paxos",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "paxos",
+  "addedBy": "probe 2026-12-14",
+  "lastOk": "2026-12-14"
+ },
+ {
+  "name": "Panda Drum",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "pandadrum",
   "addedBy": "probe 2026-12-14",
   "lastOk": "2026-12-14"
  }
