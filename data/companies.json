@@ -2994,7 +2994,8 @@
   "ats": "recruitee",
   "slug": "techbizglobal",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-12-16"
+  "lastOk": "2026-12-16",
+  "failCount": 1
  },
  {
   "name": "Education Partners",
@@ -4330,7 +4331,7 @@
   "slug": "adventus",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-15",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Resilinc",
@@ -7867,7 +7868,9 @@
   "slug": "tonies",
   "addedBy": "probe 2026-10-12",
   "lastOk": "2026-12-15",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Entrix GmbH",
@@ -19049,6 +19052,46 @@
   "ats": "personio",
   "slug": "sparxity",
   "tld": "de",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "Arsipa",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "arsipa",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "Kong Inc.",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "kong",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "PUM",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "pum",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "Certus",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "certus",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "N-Power Medicine",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "npowermedicine",
   "addedBy": "probe 2026-12-16",
   "lastOk": "2026-12-16"
  }
