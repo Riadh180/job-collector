@@ -2994,8 +2994,7 @@
   "ats": "recruitee",
   "slug": "techbizglobal",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-12-16",
-  "failCount": 1
+  "lastOk": "2026-12-16"
  },
  {
   "name": "Education Partners",
@@ -4331,7 +4330,9 @@
   "slug": "adventus",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-15",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Resilinc",
@@ -19092,6 +19093,31 @@
   "industry": "from job boards",
   "ats": "lever",
   "slug": "npowermedicine",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "cigus GmbH",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "cigusgmbh",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "empit",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "empit",
+  "tld": "de",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "Scalable GmbH",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "scalablegmbh",
   "addedBy": "probe 2026-12-16",
   "lastOk": "2026-12-16"
  }
