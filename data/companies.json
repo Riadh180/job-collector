@@ -1586,7 +1586,7 @@
   "ats": "workable",
   "slug": "rydoo",
   "addedBy": "probe 2026-10-05",
-  "lastOk": "2026-12-08"
+  "lastOk": "2026-12-16"
  },
  {
   "name": "Tide",
@@ -6241,7 +6241,8 @@
   "ats": "lever",
   "slug": "netlight",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-16"
+  "lastOk": "2026-12-16",
+  "failCount": 1
  },
  {
   "name": "Finnofleet GmbH",
@@ -19118,6 +19119,38 @@
   "industry": "from job boards",
   "ats": "smartrecruiters",
   "slug": "scalablegmbh",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "M3USA",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "m3usa",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "Verve",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "verve",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "finbyte GmbH",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "finbyte",
+  "addedBy": "probe 2026-12-16",
+  "lastOk": "2026-12-16"
+ },
+ {
+  "name": "STOW Group",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "stowgroup",
   "addedBy": "probe 2026-12-16",
   "lastOk": "2026-12-16"
  }
