@@ -7716,7 +7716,8 @@
   "ats": "recruitee",
   "slug": "grip",
   "addedBy": "probe 2026-10-11",
-  "lastOk": "2026-12-17"
+  "lastOk": "2026-12-17",
+  "failCount": 1
  },
  {
   "name": "JetRails",
@@ -7724,7 +7725,8 @@
   "ats": "recruitee",
   "slug": "jetrails",
   "addedBy": "probe 2026-10-11",
-  "lastOk": "2026-12-17"
+  "lastOk": "2026-12-17",
+  "failCount": 1
  },
  {
   "name": "Securitas",
@@ -13614,7 +13616,8 @@
   "ats": "recruitee",
   "slug": "aikidosecurity",
   "addedBy": "probe 2026-11-06",
-  "lastOk": "2026-12-17"
+  "lastOk": "2026-12-17",
+  "failCount": 1
  },
  {
   "name": "Moonpay",
@@ -13678,7 +13681,8 @@
   "ats": "recruitee",
   "slug": "schulzemarketing",
   "addedBy": "probe 2026-11-06",
-  "lastOk": "2026-12-17"
+  "lastOk": "2026-12-17",
+  "failCount": 1
  },
  {
   "name": "dieseo GmbH",
@@ -19207,6 +19211,24 @@
   "industry": "from job boards",
   "ats": "lever",
   "slug": "bioagilytix",
+  "addedBy": "probe 2026-12-17",
+  "lastOk": "2026-12-17"
+ },
+ {
+  "name": "Everbrent GmbH",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "everbrent",
+  "tld": "de",
+  "addedBy": "probe 2026-12-17",
+  "lastOk": "2026-12-17"
+ },
+ {
+  "name": "360T",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "360t",
+  "tld": "de",
   "addedBy": "probe 2026-12-17",
   "lastOk": "2026-12-17"
  }
