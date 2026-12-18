@@ -2994,7 +2994,8 @@
   "ats": "recruitee",
   "slug": "techbizglobal",
   "addedBy": "probe 2026-10-06",
-  "lastOk": "2026-12-18"
+  "lastOk": "2026-12-18",
+  "failCount": 1
  },
  {
   "name": "Education Partners",
@@ -11717,8 +11718,7 @@
   "ats": "recruitee",
   "slug": "payflows",
   "addedBy": "probe 2026-10-27",
-  "lastOk": "2026-12-18",
-  "failCount": 1
+  "lastOk": "2026-12-18"
  },
  {
   "name": "Wagmo",
@@ -19393,6 +19393,30 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "cape",
+  "addedBy": "probe 2026-12-18",
+  "lastOk": "2026-12-18"
+ },
+ {
+  "name": "JustPlay",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "justplay",
+  "addedBy": "probe 2026-12-18",
+  "lastOk": "2026-12-18"
+ },
+ {
+  "name": "Infoya",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "infoya",
+  "addedBy": "probe 2026-12-18",
+  "lastOk": "2026-12-18"
+ },
+ {
+  "name": "Orcrist Technologies GmbH",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "orcristtechnologies",
   "addedBy": "probe 2026-12-18",
   "lastOk": "2026-12-18"
  }
