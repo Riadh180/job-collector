@@ -11717,7 +11717,8 @@
   "ats": "recruitee",
   "slug": "payflows",
   "addedBy": "probe 2026-10-27",
-  "lastOk": "2026-12-18"
+  "lastOk": "2026-12-18",
+  "failCount": 1
  },
  {
   "name": "Wagmo",
@@ -19384,6 +19385,14 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "lithic",
+  "addedBy": "probe 2026-12-18",
+  "lastOk": "2026-12-18"
+ },
+ {
+  "name": "Cape",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "cape",
   "addedBy": "probe 2026-12-18",
   "lastOk": "2026-12-18"
  }
