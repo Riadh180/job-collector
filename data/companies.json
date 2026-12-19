@@ -5584,7 +5584,7 @@
   "slug": "awsmsystemsspzoo",
   "addedBy": "probe 2026-10-08",
   "lastOk": "2026-12-18",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Jumio",
@@ -7726,7 +7726,7 @@
   "slug": "jetrails",
   "addedBy": "probe 2026-10-11",
   "lastOk": "2026-12-18",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Securitas",
@@ -15593,7 +15593,8 @@
   "ats": "recruitee",
   "slug": "intent",
   "addedBy": "probe 2026-11-20",
-  "lastOk": "2026-12-19"
+  "lastOk": "2026-12-19",
+  "failCount": 1
  },
  {
   "name": "Flying Bisons",
@@ -15601,7 +15602,8 @@
   "ats": "recruitee",
   "slug": "flyingbisons",
   "addedBy": "probe 2026-11-20",
-  "lastOk": "2026-12-19"
+  "lastOk": "2026-12-19",
+  "failCount": 1
  },
  {
   "name": "Rhoda Ai",
@@ -19504,6 +19506,44 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "anydesk",
+  "addedBy": "probe 2026-12-19",
+  "lastOk": "2026-12-19"
+ },
+ {
+  "name": "Prointegrate",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "prointegrate",
+  "addedBy": "probe 2026-12-19"
+ },
+ {
+  "name": "Jirav",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "jirav",
+  "addedBy": "probe 2026-12-19"
+ },
+ {
+  "name": "Atmosera",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "atmosera",
+  "addedBy": "probe 2026-12-19",
+  "lastOk": "2026-12-19"
+ },
+ {
+  "name": "Agave",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "agave",
+  "addedBy": "probe 2026-12-19",
+  "lastOk": "2026-12-19"
+ },
+ {
+  "name": "Dragos, Inc.",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "dragos",
   "addedBy": "probe 2026-12-19",
   "lastOk": "2026-12-19"
  }
