@@ -5584,7 +5584,7 @@
   "slug": "awsmsystemsspzoo",
   "addedBy": "probe 2026-10-08",
   "lastOk": "2026-12-18",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Jumio",
@@ -7671,7 +7671,8 @@
   "ats": "recruitee",
   "slug": "lucidrealitylabs",
   "addedBy": "probe 2026-10-11",
-  "lastOk": "2026-12-19"
+  "lastOk": "2026-12-19",
+  "failCount": 1
  },
  {
   "name": "BlackSky",
@@ -7698,7 +7699,8 @@
   "ats": "recruitee",
   "slug": "deepdsg",
   "addedBy": "probe 2026-10-11",
-  "lastOk": "2026-12-19"
+  "lastOk": "2026-12-19",
+  "failCount": 1
  },
  {
   "name": "Motivee",
@@ -7726,7 +7728,7 @@
   "slug": "jetrails",
   "addedBy": "probe 2026-10-11",
   "lastOk": "2026-12-18",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Securitas",
@@ -15593,8 +15595,7 @@
   "ats": "recruitee",
   "slug": "intent",
   "addedBy": "probe 2026-11-20",
-  "lastOk": "2026-12-19",
-  "failCount": 1
+  "lastOk": "2026-12-19"
  },
  {
   "name": "Flying Bisons",
@@ -15602,8 +15603,7 @@
   "ats": "recruitee",
   "slug": "flyingbisons",
   "addedBy": "probe 2026-11-20",
-  "lastOk": "2026-12-19",
-  "failCount": 1
+  "lastOk": "2026-12-19"
  },
  {
   "name": "Rhoda Ai",
@@ -19544,6 +19544,14 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "dragos",
+  "addedBy": "probe 2026-12-19",
+  "lastOk": "2026-12-19"
+ },
+ {
+  "name": "Ruby Hotels",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "rubyhotels",
   "addedBy": "probe 2026-12-19",
   "lastOk": "2026-12-19"
  }
