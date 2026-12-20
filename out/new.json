@@ -1,15 +1,42 @@
 {
- "collectedAt": "2026-12-20T11:22:55+00:00",
- "count": 1,
+ "collectedAt": "2026-12-20T15:34:13+00:00",
+ "count": 2,
  "jobs": [
   {
-   "id": "linkedin:4502003156",
-   "company": "Fressnapf Deutschland",
-   "title": "Lead Data Engineer (m/f/d)",
-   "url": "https://www.linkedin.com/jobs/view/4502003156/",
-   "location": "Krefeld",
+   "id": "adzuna:6011403853",
+   "company": "Grouplink IT Solutions",
+   "title": "AI Software Engineer / Agentic Developer (m/w/d)",
+   "url": "https://www.adzuna.de/details/6011403853?utm_medium=api&utm_source=c19f1397",
+   "location": "Lehe, Bremen / Bremen / Lehe / Deutschland / Homeoffice",
    "remote": null,
-   "postedAt": "2026-12-17",
+   "postedAt": "2026-12-19",
+   "salary": "",
+   "salaryMax": null,
+   "employment": " full_time",
+   "industry": "",
+   "source": "adzuna",
+   "ats": "adzuna",
+   "_km": 222.04740684302269,
+   "kmFromEssen": 222,
+   "stackHits": [
+    "typescript"
+   ],
+   "match": "generic+stack; remote",
+   "facts": "United Kingdom Australia Österreich België Brasil Canada France Deutschland India Italia México Nederland New Zealand Polska Singapore South Africa España Schweiz United States Continue Was? | Ob on-premises, hybrid oder cloudbasiert: Wir denken IT ganzheitlich. | 30 Tage Urlaub plus 2 zusätzliche freie Tage (Heiligabend & Silvester) Flache Hierarchien, kurze Entscheidungswege & viel Eigenverantwortung Individuelle Weiterbildungen Moderne IT-Ausstattung & ein kollegiales Team mit echter Hands-on-Mentalität Klingt gut? | Gemeinsame Events und Aktionen am IT-Campus stehen bei uns genauso auf dem Speiseplan wie kostenloses Obst, Gemüse, Kaffee, Tee und die Möglichkeit, unseren firmeneigenen Mas",
+   "remoteProof": "Ob on-premises, hybrid oder cloudbasiert: Wir denken IT ganzheitlich.",
+   "linkBoardOnly": true,
+   "linkStatus": "ok",
+   "linkNote": "opens only the job board's page, no employer link",
+   "firstSeen": "2026-12-20T15:34:13+00:00"
+  },
+  {
+   "id": "linkedin:4501945087",
+   "company": "Autohaus Royal GmbH",
+   "title": "Full-Stack-Developer (w/m/d)",
+   "url": "https://www.linkedin.com/jobs/view/4501945087/",
+   "location": "Berlin, Deutschland",
+   "remote": null,
+   "postedAt": "2026-12-14",
    "salary": "",
    "salaryMax": null,
    "employment": "",
@@ -17,12 +44,12 @@
    "source": "linkedin",
    "ats": "linkedin",
    "stackHits": [],
-   "match": "title; NRW",
+   "match": "title; relocate:berlin",
    "facts": "",
    "remoteProof": "",
-   "linkStatus": "unchecked",
-   "linkNote": "HTTP 429",
-   "firstSeen": "2026-12-20T11:22:55+00:00"
+   "linkStatus": "ok",
+   "linkNote": "opened 2026-12-20",
+   "firstSeen": "2026-12-20T15:34:13+00:00"
   }
  ]
 }

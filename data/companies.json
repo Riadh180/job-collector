@@ -7674,7 +7674,7 @@
   "slug": "lucidrealitylabs",
   "addedBy": "probe 2026-10-11",
   "lastOk": "2026-12-19",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "BlackSky",
@@ -7702,7 +7702,7 @@
   "slug": "deepdsg",
   "addedBy": "probe 2026-10-11",
   "lastOk": "2026-12-19",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Motivee",
@@ -19596,6 +19596,22 @@
   "industry": "from job boards",
   "ats": "smartrecruiters",
   "slug": "kostalgroup",
+  "addedBy": "probe 2026-12-20",
+  "lastOk": "2026-12-20"
+ },
+ {
+  "name": "DNAnexus",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "dnanexus",
+  "addedBy": "probe 2026-12-20",
+  "lastOk": "2026-12-20"
+ },
+ {
+  "name": "Onlinebirdsgmbh",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "onlinebirdsgmbh",
   "addedBy": "probe 2026-12-20",
   "lastOk": "2026-12-20"
  }
