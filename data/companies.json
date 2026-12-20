@@ -1666,7 +1666,8 @@
   "ats": "lever",
   "slug": "doctrine",
   "addedBy": "probe 2026-10-05",
-  "lastOk": "2026-12-20"
+  "lastOk": "2026-12-20",
+  "failCount": 1
  },
  {
   "name": "Legartis",
@@ -7674,7 +7675,9 @@
   "slug": "lucidrealitylabs",
   "addedBy": "probe 2026-10-11",
   "lastOk": "2026-12-19",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "BlackSky",
@@ -7702,7 +7705,9 @@
   "slug": "deepdsg",
   "addedBy": "probe 2026-10-11",
   "lastOk": "2026-12-19",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Motivee",
@@ -19612,6 +19617,14 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "onlinebirdsgmbh",
+  "addedBy": "probe 2026-12-20",
+  "lastOk": "2026-12-20"
+ },
+ {
+  "name": "Resultant",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "resultant",
   "addedBy": "probe 2026-12-20",
   "lastOk": "2026-12-20"
  }
