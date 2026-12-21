@@ -1,50 +1,5 @@
 [
  {
-  "at": "2026-12-18T10:54:32+00:00",
-  "fetched": {
-   "careerjet": 0,
-   "workingnomads": 43,
-   "remoteok": 100,
-   "weworkremotely": 441,
-   "remotive": 104,
-   "hn": 255,
-   "germantechjobs": 0,
-   "himalayas": 1000,
-   "arbeitnow": 3609,
-   "jobicy": 325,
-   "jooble": 120,
-   "stepstone": 0,
-   "adzuna": 591,
-   "arbeitsagentur": 342,
-   "linkedin": 374,
-   "freelancermap": 50,
-   "instaffo": 40,
-   "linkedin_freelance": 155,
-   "hays": 31,
-   "xing": 120,
-   "companies": 2302
-  },
-  "matches": {
-   "remoteok": 1,
-   "weworkremotely": 27,
-   "hn": 9,
-   "arbeitnow": 48,
-   "jobicy": 8,
-   "adzuna": 62,
-   "arbeitsagentur": 16,
-   "instaffo": 9,
-   "recruitee": 25,
-   "greenhouse": 31,
-   "smartrecruiters": 20,
-   "ashby": 74,
-   "personio": 40,
-   "lever": 3,
-   "workable": 1,
-   "linkedin": 28,
-   "xing": 47
-  }
- },
- {
   "at": "2026-12-18T16:04:52+00:00",
   "fetched": {
    "careerjet": 0,
@@ -664,6 +619,49 @@
    "lever": 2,
    "linkedin": 37,
    "xing": 45
+  }
+ },
+ {
+  "at": "2026-12-21T22:22:28+00:00",
+  "fetched": {
+   "careerjet": 0,
+   "workingnomads": 39,
+   "remoteok": 99,
+   "weworkremotely": 387,
+   "remotive": 104,
+   "germantechjobs": 0,
+   "hn": 252,
+   "arbeitnow": 4567,
+   "himalayas": 1000,
+   "jobicy": 227,
+   "jooble": 90,
+   "stepstone": 0,
+   "arbeitsagentur": 339,
+   "adzuna": 653,
+   "freelancermap": 50,
+   "linkedin": 429,
+   "xing": 70,
+   "instaffo": 40,
+   "linkedin_freelance": 171,
+   "hays": 31,
+   "companies": 2343
+  },
+  "matches": {
+   "weworkremotely": 21,
+   "hn": 9,
+   "arbeitnow": 43,
+   "jobicy": 5,
+   "arbeitsagentur": 16,
+   "adzuna": 70,
+   "instaffo": 9,
+   "recruitee": 26,
+   "smartrecruiters": 22,
+   "greenhouse": 30,
+   "ashby": 82,
+   "personio": 43,
+   "lever": 2,
+   "linkedin": 25,
+   "xing": 31
   }
  }
 ]
