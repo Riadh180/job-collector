@@ -809,7 +809,7 @@
   "slug": "hive",
   "addedBy": "probe 2026-10-05",
   "lastOk": "2026-12-20",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Sentry",
@@ -19651,6 +19651,22 @@
   "ats": "personio",
   "slug": "rtx",
   "tld": "de",
+  "addedBy": "probe 2026-12-21",
+  "lastOk": "2026-12-21"
+ },
+ {
+  "name": "ACTICO",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "actico",
+  "addedBy": "probe 2026-12-21",
+  "lastOk": "2026-12-21"
+ },
+ {
+  "name": "aedifion",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "aedifion",
   "addedBy": "probe 2026-12-21",
   "lastOk": "2026-12-21"
  }
