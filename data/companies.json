@@ -12427,7 +12427,8 @@
   "ats": "recruitee",
   "slug": "redsky",
   "addedBy": "probe 2026-10-31",
-  "lastOk": "2026-12-24"
+  "lastOk": "2026-12-24",
+  "failCount": 1
  },
  {
   "name": "Hostaway",
@@ -12459,7 +12460,8 @@
   "ats": "recruitee",
   "slug": "eleken",
   "addedBy": "probe 2026-11-01",
-  "lastOk": "2026-12-24"
+  "lastOk": "2026-12-24",
+  "failCount": 1
  },
  {
   "name": "OnHires",
@@ -19919,6 +19921,37 @@
   "industry": "from job boards",
   "ats": "lever",
   "slug": "coupa",
+  "addedBy": "probe 2026-12-24",
+  "lastOk": "2026-12-24"
+ },
+ {
+  "name": "Model N",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "modeln",
+  "addedBy": "probe 2026-12-24",
+  "lastOk": "2026-12-24"
+ },
+ {
+  "name": "iPullRank",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "ipullrank",
+  "addedBy": "probe 2026-12-24"
+ },
+ {
+  "name": "Conga",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "conga",
+  "addedBy": "probe 2026-12-24",
+  "lastOk": "2026-12-24"
+ },
+ {
+  "name": "ProBio",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "probio",
   "addedBy": "probe 2026-12-24",
   "lastOk": "2026-12-24"
  }
