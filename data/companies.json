@@ -5507,7 +5507,9 @@
   "slug": "chrono24",
   "addedBy": "probe 2026-10-08",
   "lastOk": "2026-12-22",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "INSIDE M2M GmbH",
@@ -19901,6 +19903,22 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "amplify",
+  "addedBy": "probe 2026-12-24",
+  "lastOk": "2026-12-24"
+ },
+ {
+  "name": "LichtBlick eMobility GmbH",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "lichtblickemobility",
+  "addedBy": "probe 2026-12-24",
+  "lastOk": "2026-12-24"
+ },
+ {
+  "name": "Coupa",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "coupa",
   "addedBy": "probe 2026-12-24",
   "lastOk": "2026-12-24"
  }
