@@ -18796,7 +18796,8 @@
   "ats": "recruitee",
   "slug": "represent",
   "addedBy": "probe 2026-12-14",
-  "lastOk": "2026-12-25"
+  "lastOk": "2026-12-25",
+  "failCount": 1
  },
  {
   "name": "Roger",
@@ -20011,6 +20012,14 @@
   "industry": "from job boards",
   "ats": "smartrecruiters",
   "slug": "shijigroup",
+  "addedBy": "probe 2026-12-25",
+  "lastOk": "2026-12-25"
+ },
+ {
+  "name": "accilium",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "accilium",
   "addedBy": "probe 2026-12-25",
   "lastOk": "2026-12-25"
  }
