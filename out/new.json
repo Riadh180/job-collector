@@ -1,13 +1,13 @@
 {
- "collectedAt": "2026-12-26T16:02:47+00:00",
+ "collectedAt": "2026-12-26T19:15:53+00:00",
  "count": 2,
  "jobs": [
   {
-   "id": "linkedin:4404338675",
-   "company": "Langdock",
-   "title": "(Senior) Design Engineer - m/f/d",
-   "url": "https://www.linkedin.com/jobs/view/4404338675/",
-   "location": "Berlin",
+   "id": "linkedin:4472644192",
+   "company": "Simon-Kucher",
+   "title": "Lead Software Engineer - Cloud & Data Platforms (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4472644192/",
+   "location": "Bonn",
    "remote": null,
    "postedAt": "2026-12-26",
    "salary": "",
@@ -16,20 +16,22 @@
    "industry": "",
    "source": "linkedin",
    "ats": "linkedin",
-   "stackHits": [],
-   "match": "title; relocate:berlin",
-   "facts": "",
-   "remoteProof": "",
-   "linkStatus": "ok",
-   "linkNote": "opened 2026-12-26",
-   "firstSeen": "2026-12-26T16:02:47+00:00"
+   "stackHits": [
+    "typescript"
+   ],
+   "match": "generic+stack; NRW",
+   "facts": "This is a hybrid position with flexible time split between working in our Berlin office and remote working. | 360-degree feedback) Satisfy your need for adventure with our opportunities to live and work abroad in one of our many international offices Enjoy our benefits, such as hybrid working, daycare allowance, corporate discounts, and wellbeing support (e.g. | Proficiency in backend development with TypeScript, including building APIs, microservices and distributed systems. | 5+ years of experience in software engineering, with at least 2+ years in a technical leadership role. | Exposure to AI / machine learning algorithms applied to pricing or similar domains.",
+   "remoteProof": "This is a hybrid position with flexible time split between working in our Berlin office and remote working. | 360-degree feedback) Satisfy your need for adventure with our opportunities to live and work abroad in one of our many international offices Enjoy our benefits, such as hybrid working, daycare allowance, corporate discounts, and wellbeing support (e.g.",
+   "linkStatus": "unchecked",
+   "linkNote": "HTTP 429",
+   "firstSeen": "2026-12-26T19:15:53+00:00"
   },
   {
-   "id": "linkedin:4505289642",
-   "company": "Blexity",
-   "title": "Product Engineer",
-   "url": "https://www.linkedin.com/jobs/view/4505289642/",
-   "location": "Berlin",
+   "id": "linkedin:4497714781",
+   "company": "Begun",
+   "title": "Full Stack Engineer ($200/hr)",
+   "url": "https://www.linkedin.com/jobs/view/4497714781/",
+   "location": "Hamburg",
    "remote": null,
    "postedAt": "2026-12-26",
    "salary": "",
@@ -39,12 +41,12 @@
    "source": "linkedin",
    "ats": "linkedin",
    "stackHits": [],
-   "match": "title; relocate:berlin",
+   "match": "title; relocate:hamburg",
    "facts": "",
    "remoteProof": "",
    "linkStatus": "ok",
    "linkNote": "opened 2026-12-26",
-   "firstSeen": "2026-12-26T16:02:47+00:00"
+   "firstSeen": "2026-12-26T19:15:53+00:00"
   }
  ]
 }

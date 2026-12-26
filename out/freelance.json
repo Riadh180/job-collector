@@ -1,15 +1,15 @@
 {
- "collectedAt": "2026-12-26T16:02:47+00:00",
- "count": 16,
+ "collectedAt": "2026-12-26T19:15:53+00:00",
+ "count": 14,
  "new": 0,
  "funnel": {
-  "passed": 17,
+  "passed": 15,
   "duplicate": 1,
-  "not_freelance": 99,
+  "not_freelance": 92,
   "too_old": 29,
   "location": 2,
-  "title": 119,
-  "company": 2
+  "title": 91,
+  "company": 1
  },
  "projects": [
   {
@@ -226,48 +226,6 @@
    "linkStatus": "ok",
    "linkNote": "project page opened 2026-12-26",
    "firstSeen": "2026-12-08T18:40:10+00:00"
-  },
-  {
-   "id": "linkedin_freelance:4505145251",
-   "company": "Alignerr",
-   "title": "Frontend TypeScript Engineer (AI Training)",
-   "url": "https://www.linkedin.com/jobs/view/4505145251/",
-   "location": "Berlin",
-   "remote": null,
-   "postedAt": "2026-12-22",
-   "salary": "",
-   "salaryMax": null,
-   "employment": "",
-   "industry": "",
-   "source": "linkedin_freelance",
-   "ats": "linkedin",
-   "remotePct": 100,
-   "start": "",
-   "duration": "",
-   "workload": "",
-   "fullTime": true,
-   "rate": "",
-   "rateMax": null,
-   "contractType": "Freiberuflich",
-   "germanRequired": false,
-   "referencesRequired": false,
-   "deadline": "",
-   "stack": [
-    "angular",
-    "next.js",
-    "node.js",
-    "react",
-    "typescript"
-   ],
-   "nrw": false,
-   "travel": "none",
-   "remoteProof": "This is a fully remote, flexible contract role.",
-   "facts": "About The Role What if your deep expertise in TypeScript could directly influence how AI writes code for millions of developers around the world? | We're looking for experienced Frontend TypeScript Engineers in Berlin and across Germany to review, evaluate, and guide AI-generated code — helping cutting-edge AI models understand what truly type-safe, scalable, and modern web development looks like. | This is a fully remote, flexible contract role. | You'll work alongside leading AI research teams, applying your real-world frontend knowledge to tasks that have a lasting impact on how AI understands and produces TypeScript code.",
-   "description": "About The Role What if your deep expertise in TypeScript could directly influence how AI writes code for millions of developers around the world? We're looking for experienced Frontend TypeScript Engineers in Berlin and across Germany to review, evaluate, and guide AI-generated code — helping cutting-edge AI models understand what truly type-safe, scalable, and modern web development looks like. This is a fully remote, flexible contract role. You'll work alongside leading AI research teams, applying your real-world frontend knowledge to tasks that have a lasting impact on how AI understands and produces TypeScript code. Organization: Alignerr Type: Hourly Contract Location: Remote Commitment: 10–40 hours/week What You'll Do Review AI-generated TypeScript code for strict type safety, accurate interface design, and correct generic usage Develop complex, type-safe frontend components that demonstrate best practices in modern web architecture Provide detailed technical commentary on architectural decisions and type-driven development strategies Identify and flag ambiguities or errors in AI responses related to complex type definitions and asynchronous frontend patterns Work independently and asynchronously — fully on your own schedule Who You Are Deep expertise in TypeScript — including static typing, generics, interfaces, and utility types 3–5 years of hands-on experience with modern frontend or full-stack frameworks such as React, Angular, Next.js, Nuxt.js, or Node.js Strong written and verbal communicator who can clearly articulate technical reasoning Naturally detail-oriented with a high standard for code quality and correctness Bachelor's degree or higher in Computer Science or a related field preferred Nice to Have Experience with data annotation, model evaluation, or AI training workflows Familiarity with full-stack TypeScript patterns and performance optimization Background in code review, technical writing, or engineering mentorship Why Join Us Work on cutting-edge AI projects alongside leading research labs Fully remote and flexible — work when and where it suits you Freelance autonomy with the structure of meaningful, task-based work Make a direct, tangible impact on how AI understands and writes modern TypeScript Potential for ongoing work and contract extension as new projects launch",
-   "fingerprint": " angular next.js node.js react typescript",
-   "linkStatus": "ok",
-   "linkNote": "project page opened 2026-12-26",
-   "firstSeen": "2026-12-05T11:01:04+00:00"
   },
   {
    "id": "freelancermap:fullstack-net-javascript-developers-100-prozent-remote-asap-12-months",
@@ -620,46 +578,6 @@
    "linkStatus": "ok",
    "linkNote": "project page opened 2026-12-26",
    "firstSeen": "2026-11-27T14:35:48+00:00"
-  },
-  {
-   "id": "linkedin_freelance:4490504257",
-   "company": "voize",
-   "title": "Senior Fullstack Engineer (m/f/d) - AI Health tech",
-   "url": "https://www.linkedin.com/jobs/view/4490504257/",
-   "location": "Hamburg",
-   "remote": null,
-   "postedAt": "2026-12-26",
-   "salary": "",
-   "salaryMax": null,
-   "employment": "",
-   "industry": "",
-   "source": "linkedin_freelance",
-   "ats": "linkedin",
-   "remotePct": null,
-   "start": "! We are building a category-d",
-   "duration": "",
-   "workload": "",
-   "fullTime": false,
-   "rate": "",
-   "rateMax": null,
-   "contractType": "Freiberuflich",
-   "germanRequired": false,
-   "referencesRequired": false,
-   "deadline": "",
-   "stack": [
-    "kotlin",
-    "react",
-    "typescript"
-   ],
-   "nrw": false,
-   "travel": "travel to Hamburg (on-site share not stated)",
-   "remoteProof": "",
-   "facts": "More than 200,000 nurses already use voize across Germany, the US, the UK and France, and we are backed by a $50M Series A led by Balderton Capital, with support from HV Capital, Y Combinator and other leading VCs. | In Germany alone, over 280,000 nurses could be missing by 2049 . | We are building a category-defining company and growing fast, from 30 to 230 people in under 2 years, all aimed at solving a massive problem, with huge social impact. | Make in-house tooling good enough that revisiting Labelbox/Encord-style vendors is permanently off the table, and unblock HIPAA-compliant training on US customer data.",
-   "description": "Why voize? Because we're more than just a job! voize is the voice-based agentic operating system for care. Nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . More than 200,000 nurses already use voize across Germany, the US, the UK and France, and we are backed by a $50M Series A led by Balderton Capital, with support from HV Capital, Y Combinator and other leading VCs. Care is facing one of the biggest structural shifts of our time. Every year more people need care, whilst the workforce is shrinking drastically. In Germany alone, over 280,000 nurses could be missing by 2049 . The way care work gets done has to change; voize already saves nurses a third of their documentation time per shift, and that is only the start! We are building a category-defining company and growing fast, from 30 to 230 people in under 2 years, all aimed at solving a massive problem, with huge social impact. This path has not been walked before. Things are ambiguous, priorities shift and the work asks a lot of you. We work hard for the mission and the nurses who feel the difference, and we care about outcomes and impact, not hours . If you bring ambition and agency, you will thrive here. Your Mission As a Senior Fullstack Engineer - Freelance at voize, you will be a co-owner of voize's ML App - the in-house platform for annotation, data exploration, ML training orchestration, model evaluation, and the HIPAA-bearing data flows that move PHI from customer to model. Make in-house tooling good enough that revisiting Labelbox/Encord-style vendors is permanently off the table, and unblock HIPAA-compliant training on US customer data. What you will do Co-own the ML App codebase (React/TS SPA + Kotlin services + Kotlin ETL on EKS) Design and ship features for data labelling, data exploration, ML training orchestration, model evaluation, model playgrounds, and ML-issue triage Drive the next iteration of in-house annotation tooling - UX, throughput, task-type extensibility - to the bar where vendor revisits are unnecessary Maintain CI/CD, EKS deploys, and LGTM-stack observability for ML App; triage and fix defects Pair with the Platform team on platform-side prerequisites (FGA proxy, OIDC) that the new training flows depend on What you bring 5+ years building production fullstack web apps with React + TypeScript Excellent Kotlin (or JVM) backend experience - services, ETL/data pipelines, schema design Demonstrated ownership of a complex, production-critical system Comfortable engineering with regulated / sensitive data (HIPAA, GDPR, BAA, PHI, or similar) Strong product / UX instincts (annotation, labeling, data exploration, ops UI) voize is not for you if… You expect work to stay neatly in its lane: voize is high-intensity and we lean in. You can thrive here with a family or other commitments, with real flexibility and trust, because we care about outcomes more than hours. But come ready to go for it You prefer to win on your own: we win as a team and change the care industry together You want to be told how to get your work done: we grow fast and priorities change month to month, so we need people who thrive in ambiguity, build their own roads and challenge the status quo Our offer Career growth: real responsibility early, and for many of us a career-defining step International colleagues: build a network of talented people across the globe A share in our success: a real ESOP (not a VSOP) with early exercise, and 19a EStG tax deferral Perks: 30 vacation days + birthday & 24.12 off, Deutschlandticket, Urban Sports Club and regular company offsites Purpose: work that changes the daily work of nurses and the lives of the people they care for Ready to talk? Apply now! We look forward to your application and can't wait to meet you - no matter who you are or what background you have!",
-   "fingerprint": "! we are bui kotlin react typescript",
-   "linkStatus": "ok",
-   "linkNote": "project page opened 2026-12-26",
-   "firstSeen": "2026-11-27T11:07:10+00:00"
   }
  ]
 }
