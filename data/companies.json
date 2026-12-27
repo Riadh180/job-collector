@@ -14817,7 +14817,8 @@
   "ats": "lever",
   "slug": "captivateiq",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-27"
+  "lastOk": "2026-12-27",
+  "failCount": 1
  },
  {
   "name": "BTG Pactual",
@@ -15640,7 +15641,8 @@
   "ats": "recruitee",
   "slug": "n2jsoft",
   "addedBy": "probe 2026-11-20",
-  "lastOk": "2026-12-27"
+  "lastOk": "2026-12-27",
+  "failCount": 1
  },
  {
   "name": "Parallel Wireless",
@@ -20069,6 +20071,22 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "radiant",
+  "addedBy": "probe 2026-12-27",
+  "lastOk": "2026-12-27"
+ },
+ {
+  "name": "Intetics 2",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "intetics-2",
+  "addedBy": "probe 2026-12-27"
+ },
+ {
+  "name": "Proalpha",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "proalpha",
+  "tld": "de",
   "addedBy": "probe 2026-12-27",
   "lastOk": "2026-12-27"
  }
