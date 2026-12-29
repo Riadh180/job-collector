@@ -1926,7 +1926,9 @@
   "slug": "researchgate",
   "addedBy": "probe 2026-10-06",
   "lastOk": "2026-12-27",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Meondi",
@@ -4471,7 +4473,9 @@
   "slug": "gate",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-27",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Overmind",
@@ -5060,8 +5064,7 @@
   "ats": "recruitee",
   "slug": "synera",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-29",
-  "failCount": 1
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Sophos",
@@ -5788,7 +5791,7 @@
   "ats": "workable",
   "slug": "codurance",
   "addedBy": "probe 2026-10-08",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "OKAPI:Orbits GmbH",
@@ -5885,7 +5888,7 @@
   "ats": "workable",
   "slug": "innovationteam",
   "addedBy": "probe 2026-10-08",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Complero GmbH",
@@ -6016,7 +6019,7 @@
   "ats": "workable",
   "slug": "spd-technology",
   "addedBy": "probe 2026-10-08",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Zencoder",
@@ -6064,7 +6067,7 @@
   "ats": "workable",
   "slug": "gridcog",
   "addedBy": "probe 2026-10-08",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Saviynt",
@@ -6128,7 +6131,7 @@
   "ats": "workable",
   "slug": "power-factors",
   "addedBy": "probe 2026-10-08",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Truv",
@@ -6144,7 +6147,7 @@
   "ats": "workable",
   "slug": "avomind",
   "addedBy": "probe 2026-10-08",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Revalize",
@@ -6208,7 +6211,7 @@
   "ats": "workable",
   "slug": "treantly",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Orgatex",
@@ -6240,8 +6243,7 @@
   "ats": "recruitee",
   "slug": "allyourbi",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-29",
-  "failCount": 1
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Assetmetrix Gmbh",
@@ -6513,7 +6515,7 @@
   "ats": "workable",
   "slug": "stakefish",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Zeal Network",
@@ -6537,7 +6539,7 @@
   "ats": "workable",
   "slug": "3ss",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Xibix Solutions Gmbh",
@@ -6577,7 +6579,7 @@
   "ats": "workable",
   "slug": "supportyourapp",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Applaudo Studios",
@@ -6849,7 +6851,7 @@
   "ats": "workable",
   "slug": "1kosmos",
   "addedBy": "probe 2026-10-10",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "CRB",
@@ -6881,7 +6883,7 @@
   "ats": "workable",
   "slug": "teamified",
   "addedBy": "probe 2026-10-10",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Envipco",
@@ -6921,7 +6923,7 @@
   "ats": "workable",
   "slug": "wordwall",
   "addedBy": "probe 2026-10-10",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "AppTweak",
@@ -7068,7 +7070,7 @@
   "ats": "workable",
   "slug": "symmetrio",
   "addedBy": "probe 2026-10-10",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "OptiTrack",
@@ -7076,7 +7078,7 @@
   "ats": "workable",
   "slug": "optitrack",
   "addedBy": "probe 2026-10-10",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "ResourceQ Services",
@@ -7140,7 +7142,7 @@
   "ats": "workable",
   "slug": "vasion",
   "addedBy": "probe 2026-10-10",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Comet",
@@ -7558,7 +7560,7 @@
   "ats": "workable",
   "slug": "crewai",
   "addedBy": "probe 2026-10-11",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Chariot Solutions",
@@ -7582,7 +7584,7 @@
   "ats": "workable",
   "slug": "khibraty",
   "addedBy": "probe 2026-10-11",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Provectus",
@@ -8099,7 +8101,7 @@
   "ats": "workable",
   "slug": "wpt-global",
   "addedBy": "probe 2026-10-13",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Luscii",
@@ -8139,7 +8141,7 @@
   "ats": "workable",
   "slug": "payabl",
   "addedBy": "probe 2026-10-13",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Sonicwall",
@@ -8484,7 +8486,7 @@
   "slug": "neuland-ai",
   "addedBy": "probe 2026-10-14",
   "lastOk": "2026-12-28",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "FutureFit AI",
@@ -8580,7 +8582,7 @@
   "ats": "workable",
   "slug": "houst",
   "addedBy": "probe 2026-10-14",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "CoLab Software",
@@ -8644,7 +8646,7 @@
   "ats": "workable",
   "slug": "sperasoft",
   "addedBy": "probe 2026-10-14",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "OKX",
@@ -8695,7 +8697,7 @@
   "ats": "workable",
   "slug": "azeus-convene",
   "addedBy": "probe 2026-10-14",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "sofatutor GmbH",
@@ -9069,7 +9071,7 @@
   "ats": "workable",
   "slug": "newrich-network",
   "addedBy": "probe 2026-10-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Valid",
@@ -9213,7 +9215,7 @@
   "ats": "workable",
   "slug": "crystalia-glass",
   "addedBy": "probe 2026-10-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Saga",
@@ -9237,7 +9239,7 @@
   "ats": "workable",
   "slug": "lucidya",
   "addedBy": "probe 2026-10-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Sardine",
@@ -9707,7 +9709,7 @@
   "ats": "workable",
   "slug": "hireframe",
   "addedBy": "probe 2026-10-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "PCS Systemtechnik GmbH",
@@ -10444,7 +10446,7 @@
   "ats": "workable",
   "slug": "searoutes",
   "addedBy": "probe 2026-10-22",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Voyant Photonics",
@@ -10471,7 +10473,7 @@
   "ats": "workable",
   "slug": "spaceinch",
   "addedBy": "probe 2026-10-22",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Canary Technologies",
@@ -10591,7 +10593,7 @@
   "ats": "workable",
   "slug": "writesonic",
   "addedBy": "probe 2026-10-23",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Getolo",
@@ -10599,7 +10601,7 @@
   "ats": "workable",
   "slug": "getolo",
   "addedBy": "probe 2026-10-23",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "EverAI",
@@ -10951,7 +10953,7 @@
   "ats": "workable",
   "slug": "moneyhub",
   "addedBy": "probe 2026-10-24",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "TrustEngine",
@@ -10959,7 +10961,7 @@
   "ats": "workable",
   "slug": "trustengine",
   "addedBy": "probe 2026-10-24",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "HireHawk",
@@ -10967,7 +10969,7 @@
   "ats": "workable",
   "slug": "hirehawk",
   "addedBy": "probe 2026-10-24",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "DigitalService",
@@ -11007,7 +11009,7 @@
   "ats": "workable",
   "slug": "intertek",
   "addedBy": "probe 2026-10-24",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Thorlabs",
@@ -11015,7 +11017,7 @@
   "ats": "workable",
   "slug": "thorlabs",
   "addedBy": "probe 2026-10-24",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "1Password",
@@ -11336,7 +11338,7 @@
   "ats": "workable",
   "slug": "ajaia",
   "addedBy": "probe 2026-10-25",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Lamdax",
@@ -11344,7 +11346,7 @@
   "ats": "workable",
   "slug": "lamdax",
   "addedBy": "probe 2026-10-25",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Leadway Pensure",
@@ -11602,7 +11604,7 @@
   "ats": "workable",
   "slug": "anypear",
   "addedBy": "probe 2026-10-26",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Intuitive",
@@ -11706,7 +11708,7 @@
   "ats": "workable",
   "slug": "dentons-europe",
   "addedBy": "probe 2026-10-27",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Distru",
@@ -11858,7 +11860,7 @@
   "ats": "workable",
   "slug": "cara-care",
   "addedBy": "probe 2026-10-27",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Wunder Mobility",
@@ -11978,7 +11980,7 @@
   "ats": "workable",
   "slug": "seeq",
   "addedBy": "probe 2026-10-30",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Yassir",
@@ -12283,7 +12285,7 @@
   "ats": "workable",
   "slug": "thanx",
   "addedBy": "probe 2026-10-31",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Rohrer",
@@ -12395,7 +12397,7 @@
   "ats": "workable",
   "slug": "paperpile",
   "addedBy": "probe 2026-10-31",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Makersite GmbH",
@@ -12483,7 +12485,7 @@
   "ats": "workable",
   "slug": "c-the-signs",
   "addedBy": "probe 2026-10-31",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Harbor",
@@ -12659,7 +12661,7 @@
   "ats": "workable",
   "slug": "quickteam",
   "addedBy": "probe 2026-11-02",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "AnywhereNow",
@@ -12843,7 +12845,7 @@
   "ats": "workable",
   "slug": "creativechaos",
   "addedBy": "probe 2026-11-02",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Exit83",
@@ -13147,7 +13149,7 @@
   "ats": "workable",
   "slug": "hero-software",
   "addedBy": "probe 2026-11-05",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Nomos",
@@ -13163,7 +13165,7 @@
   "ats": "workable",
   "slug": "circonomit",
   "addedBy": "probe 2026-11-05",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Acture Germany",
@@ -13307,7 +13309,7 @@
   "ats": "workable",
   "slug": "reworkssolutions",
   "addedBy": "probe 2026-11-05",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "WISE INTEGRATION",
@@ -13403,7 +13405,7 @@
   "ats": "workable",
   "slug": "exoticca",
   "addedBy": "probe 2026-11-05",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Edpuzzle",
@@ -13427,7 +13429,7 @@
   "ats": "workable",
   "slug": "archistar",
   "addedBy": "probe 2026-11-05",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Prominence Advisors",
@@ -13435,7 +13437,7 @@
   "ats": "workable",
   "slug": "prominence-advisors",
   "addedBy": "probe 2026-11-05",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Catapultsports",
@@ -13755,7 +13757,7 @@
   "ats": "workable",
   "slug": "geomagical-labs",
   "addedBy": "probe 2026-11-06",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Mayflower",
@@ -13916,7 +13918,7 @@
   "ats": "workable",
   "slug": "runware",
   "addedBy": "probe 2026-11-09",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Asseco Solutions AG",
@@ -14036,7 +14038,7 @@
   "ats": "workable",
   "slug": "portless",
   "addedBy": "probe 2026-11-10",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Neural Frames GmbH",
@@ -14100,7 +14102,7 @@
   "ats": "workable",
   "slug": "awesomemotive",
   "addedBy": "probe 2026-11-10",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Tulip",
@@ -14712,7 +14714,7 @@
   "ats": "workable",
   "slug": "covergo",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "cross-ING AG",
@@ -14728,7 +14730,7 @@
   "ats": "workable",
   "slug": "climax-studios",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "straight. GmbH",
@@ -14760,7 +14762,7 @@
   "ats": "workable",
   "slug": "triptease",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "ArabyBrand",
@@ -14768,7 +14770,7 @@
   "ats": "workable",
   "slug": "arabybrand",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "adorsys GmbH & Co. KG",
@@ -14872,7 +14874,7 @@
   "ats": "workable",
   "slug": "jadeclass-education",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Calibrant Energy",
@@ -14880,7 +14882,7 @@
   "ats": "workable",
   "slug": "calibrant-energy",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "payabl.",
@@ -14888,7 +14890,7 @@
   "ats": "workable",
   "slug": "payabl",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Trinetix",
@@ -14896,7 +14898,7 @@
   "ats": "workable",
   "slug": "trinetix",
   "addedBy": "probe 2026-11-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Doit",
@@ -14931,8 +14933,7 @@
   "ats": "lever",
   "slug": "worldwidemissioncritical",
   "addedBy": "probe 2026-11-17",
-  "lastOk": "2026-12-29",
-  "failCount": 1
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Shield",
@@ -15031,7 +15032,7 @@
   "ats": "workable",
   "slug": "symphony-solutions",
   "addedBy": "probe 2026-11-17",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "WorkMotion",
@@ -15039,7 +15040,7 @@
   "ats": "workable",
   "slug": "workmotion",
   "addedBy": "probe 2026-11-17",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "SYSTABUILD Software Group",
@@ -15095,7 +15096,7 @@
   "ats": "workable",
   "slug": "reversinglabs",
   "addedBy": "probe 2026-11-17",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Softworld",
@@ -15335,7 +15336,7 @@
   "ats": "workable",
   "slug": "neowork",
   "addedBy": "probe 2026-11-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "DYMATRIX GmbH",
@@ -15351,7 +15352,7 @@
   "ats": "workable",
   "slug": "scalepex",
   "addedBy": "probe 2026-11-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Treatwell",
@@ -15359,7 +15360,7 @@
   "ats": "workable",
   "slug": "treatwell",
   "addedBy": "probe 2026-11-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "ProMedia Group",
@@ -15383,7 +15384,7 @@
   "ats": "workable",
   "slug": "astrid-entertainment",
   "addedBy": "probe 2026-11-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Fin",
@@ -15439,7 +15440,7 @@
   "ats": "workable",
   "slug": "centralapp",
   "addedBy": "probe 2026-11-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Dataroid",
@@ -15463,7 +15464,7 @@
   "ats": "workable",
   "slug": "libra-solutions",
   "addedBy": "probe 2026-11-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Leland",
@@ -15616,7 +15617,7 @@
   "ats": "workable",
   "slug": "kasama",
   "addedBy": "probe 2026-11-20",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "intent",
@@ -15800,7 +15801,7 @@
   "ats": "workable",
   "slug": "community-sports-partners",
   "addedBy": "probe 2026-11-21",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "home24 SE",
@@ -15816,7 +15817,7 @@
   "ats": "workable",
   "slug": "it1",
   "addedBy": "probe 2026-11-21",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Prosper",
@@ -15840,7 +15841,7 @@
   "ats": "workable",
   "slug": "ripjar",
   "addedBy": "probe 2026-11-21",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Zerion",
@@ -16028,7 +16029,7 @@
   "ats": "workable",
   "slug": "leena-ai",
   "addedBy": "probe 2026-11-22",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Hoppe Marine GmbH",
@@ -16317,7 +16318,7 @@
   "ats": "workable",
   "slug": "dwf",
   "addedBy": "probe 2026-11-22",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Encephalo Investments",
@@ -16341,7 +16342,7 @@
   "ats": "workable",
   "slug": "everwest",
   "addedBy": "probe 2026-11-22",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Devsu",
@@ -16349,7 +16350,7 @@
   "ats": "workable",
   "slug": "devsu",
   "addedBy": "probe 2026-11-22",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Audacia Strategies",
@@ -16775,7 +16776,7 @@
   "ats": "workable",
   "slug": "1global",
   "addedBy": "probe 2026-11-25",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Dymatrix",
@@ -16969,7 +16970,7 @@
   "ats": "workable",
   "slug": "divio",
   "addedBy": "probe 2026-11-26",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "ORGATEX GmbH",
@@ -17018,7 +17019,7 @@
   "ats": "workable",
   "slug": "kahoot",
   "addedBy": "probe 2026-11-27",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Stealth Startup",
@@ -17189,7 +17190,7 @@
   "ats": "workable",
   "slug": "tuxcare",
   "addedBy": "probe 2026-11-27",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Loopio Inc.",
@@ -17205,7 +17206,7 @@
   "ats": "workable",
   "slug": "sedona-digital",
   "addedBy": "probe 2026-11-28",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "ticket i/O",
@@ -17225,7 +17226,7 @@
   "ats": "workable",
   "slug": "liferaft",
   "addedBy": "probe 2026-11-28",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Assured",
@@ -17338,7 +17339,7 @@
   "ats": "workable",
   "slug": "virtuestaff",
   "addedBy": "probe 2026-11-28",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "BuildOps",
@@ -17354,7 +17355,7 @@
   "ats": "workable",
   "slug": "pricelabs",
   "addedBy": "probe 2026-11-28",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Project Q GmbH",
@@ -17403,7 +17404,7 @@
   "ats": "workable",
   "slug": "sogeclair",
   "addedBy": "probe 2026-11-29",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Team Pumpkin",
@@ -17475,7 +17476,7 @@
   "ats": "workable",
   "slug": "getolo",
   "addedBy": "probe 2026-11-29",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Getnet",
@@ -17644,7 +17645,7 @@
   "ats": "workable",
   "slug": "riverside-insights",
   "addedBy": "probe 2026-11-30",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "SAP IT Business Systeme",
@@ -17676,7 +17677,7 @@
   "ats": "workable",
   "slug": "fuseenergy",
   "addedBy": "probe 2026-12-01",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Ediphi",
@@ -17756,7 +17757,7 @@
   "ats": "workable",
   "slug": "raydar",
   "addedBy": "probe 2026-12-01",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Siro",
@@ -17949,7 +17950,7 @@
   "ats": "workable",
   "slug": "c-serv",
   "addedBy": "probe 2026-12-04",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Userflow",
@@ -18093,7 +18094,7 @@
   "ats": "workable",
   "slug": "flosum",
   "addedBy": "probe 2026-12-04",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "OLX",
@@ -18110,7 +18111,7 @@
   "ats": "workable",
   "slug": "continuum-resource-network",
   "addedBy": "probe 2026-12-05",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Aperture",
@@ -18200,7 +18201,7 @@
   "ats": "workable",
   "slug": "fairmoney",
   "addedBy": "probe 2026-12-06",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Bosch Group",
@@ -18224,7 +18225,7 @@
   "ats": "workable",
   "slug": "ammortal",
   "addedBy": "probe 2026-12-08",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Keeper Security",
@@ -18389,7 +18390,7 @@
   "ats": "workable",
   "slug": "ninetwothree-ai-studio",
   "addedBy": "probe 2026-12-09",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Distilled",
@@ -18462,7 +18463,7 @@
   "ats": "workable",
   "slug": "universalquantum",
   "addedBy": "probe 2026-12-11",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Scale Virtually",
@@ -18470,7 +18471,7 @@
   "ats": "workable",
   "slug": "scale-virtually",
   "addedBy": "probe 2026-12-11",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Value1",
@@ -18526,7 +18527,7 @@
   "ats": "workable",
   "slug": "zyte",
   "addedBy": "probe 2026-12-11",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "OpenEd.co",
@@ -18582,7 +18583,7 @@
   "ats": "workable",
   "slug": "fluent",
   "addedBy": "probe 2026-12-11",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Netic",
@@ -18744,7 +18745,7 @@
   "ats": "workable",
   "slug": "futureplc",
   "addedBy": "probe 2026-12-13",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "The HALO Trust",
@@ -18752,7 +18753,7 @@
   "ats": "workable",
   "slug": "the-halo-trust",
   "addedBy": "probe 2026-12-13",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Apex Clean Energy",
@@ -18863,7 +18864,7 @@
   "ats": "workable",
   "slug": "huggingface",
   "addedBy": "probe 2026-12-14",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Paxos",
@@ -19028,7 +19029,7 @@
   "ats": "workable",
   "slug": "3-oaks-gaming",
   "addedBy": "probe 2026-12-16",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Digital Matter",
@@ -19281,7 +19282,7 @@
   "ats": "workable",
   "slug": "hero-software",
   "addedBy": "probe 2026-12-17",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "AutoLeap",
@@ -19289,7 +19290,7 @@
   "ats": "workable",
   "slug": "autoleap",
   "addedBy": "probe 2026-12-17",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "statworx",
@@ -19506,7 +19507,7 @@
   "ats": "workable",
   "slug": "northramp",
   "addedBy": "probe 2026-12-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Seven Starling",
@@ -19522,7 +19523,7 @@
   "ats": "workable",
   "slug": "akeno",
   "addedBy": "probe 2026-12-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "ClassDojo",
@@ -19554,7 +19555,7 @@
   "ats": "workable",
   "slug": "prointegrate",
   "addedBy": "probe 2026-12-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Jirav",
@@ -19562,7 +19563,7 @@
   "ats": "workable",
   "slug": "jirav",
   "addedBy": "probe 2026-12-19",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Atmosera",
@@ -19773,7 +19774,7 @@
   "ats": "workable",
   "slug": "revstar",
   "addedBy": "probe 2026-12-21",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "BaubleBar Inc.",
@@ -19861,7 +19862,7 @@
   "ats": "workable",
   "slug": "zaelab",
   "addedBy": "probe 2026-12-23",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Novig",
@@ -19910,7 +19911,7 @@
   "ats": "workable",
   "slug": "payabli",
   "addedBy": "probe 2026-12-24",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Claritas Rx",
@@ -19918,7 +19919,7 @@
   "ats": "workable",
   "slug": "claritasrx",
   "addedBy": "probe 2026-12-24",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Amplify",
@@ -19958,7 +19959,7 @@
   "ats": "workable",
   "slug": "ipullrank",
   "addedBy": "probe 2026-12-24",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Conga",
@@ -20088,7 +20089,7 @@
   "ats": "workable",
   "slug": "intetics-2",
   "addedBy": "probe 2026-12-27",
-  "lastOk": "2026-12-28"
+  "lastOk": "2026-12-29"
  },
  {
   "name": "Proalpha",
@@ -20152,6 +20153,14 @@
   "industry": "from job boards",
   "ats": "lever",
   "slug": "thetrevorproject",
+  "addedBy": "probe 2026-12-29",
+  "lastOk": "2026-12-29"
+ },
+ {
+  "name": "Driftrock",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "driftrock",
   "addedBy": "probe 2026-12-29",
   "lastOk": "2026-12-29"
  }
