@@ -1926,7 +1926,7 @@
   "slug": "researchgate",
   "addedBy": "probe 2026-10-06",
   "lastOk": "2026-12-27",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Meondi",
@@ -4471,7 +4471,7 @@
   "slug": "gate",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-27",
-  "failCount": 3
+  "failCount": 4
  },
  {
   "name": "Overmind",
@@ -5060,7 +5060,8 @@
   "ats": "recruitee",
   "slug": "synera",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-29"
+  "lastOk": "2026-12-29",
+  "failCount": 1
  },
  {
   "name": "Sophos",
@@ -6239,7 +6240,8 @@
   "ats": "recruitee",
   "slug": "allyourbi",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2026-12-29"
+  "lastOk": "2026-12-29",
+  "failCount": 1
  },
  {
   "name": "Assetmetrix Gmbh",
@@ -8482,7 +8484,7 @@
   "slug": "neuland-ai",
   "addedBy": "probe 2026-10-14",
   "lastOk": "2026-12-28",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "FutureFit AI",
@@ -14929,7 +14931,8 @@
   "ats": "lever",
   "slug": "worldwidemissioncritical",
   "addedBy": "probe 2026-11-17",
-  "lastOk": "2026-12-29"
+  "lastOk": "2026-12-29",
+  "failCount": 1
  },
  {
   "name": "Shield",
@@ -20133,6 +20136,22 @@
   "industry": "from job boards",
   "ats": "lever",
   "slug": "humanityprotocol",
+  "addedBy": "probe 2026-12-29",
+  "lastOk": "2026-12-29"
+ },
+ {
+  "name": "Cologix, Inc.",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "cologix",
+  "addedBy": "probe 2026-12-29",
+  "lastOk": "2026-12-29"
+ },
+ {
+  "name": "The Trevor Project",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "thetrevorproject",
   "addedBy": "probe 2026-12-29",
   "lastOk": "2026-12-29"
  }
