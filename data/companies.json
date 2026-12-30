@@ -4287,7 +4287,8 @@
   "ats": "recruitee",
   "slug": "ancientgaming",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-30"
+  "lastOk": "2026-12-30",
+  "failCount": 1
  },
  {
   "name": "DVT",
@@ -4440,7 +4441,8 @@
   "ats": "recruitee",
   "slug": "csc",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-30"
+  "lastOk": "2026-12-30",
+  "failCount": 1
  },
  {
   "name": "Hire Hangar",
@@ -4464,7 +4466,8 @@
   "ats": "recruitee",
   "slug": "digitalforms",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2026-12-30"
+  "lastOk": "2026-12-30",
+  "failCount": 1
  },
  {
   "name": "Gate",
@@ -4739,7 +4742,7 @@
   "slug": "metawealth",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-29",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Greenhouse",
@@ -7889,7 +7892,7 @@
   "slug": "q-ant-gmbh",
   "addedBy": "probe 2026-10-12",
   "lastOk": "2026-12-29",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Tonies",
@@ -20213,6 +20216,70 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "ohme",
+  "addedBy": "probe 2026-12-30",
+  "lastOk": "2026-12-30"
+ },
+ {
+  "name": "IT Nunweiler GmbH",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "itnunweiler",
+  "addedBy": "probe 2026-12-30",
+  "lastOk": "2026-12-30"
+ },
+ {
+  "name": "Cera Care",
+  "industry": "from job boards",
+  "ats": "smartrecruiters",
+  "slug": "ceracare",
+  "addedBy": "probe 2026-12-30",
+  "lastOk": "2026-12-30"
+ },
+ {
+  "name": "Snyk",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "snyk",
+  "addedBy": "probe 2026-12-30",
+  "lastOk": "2026-12-30"
+ },
+ {
+  "name": "RTB House",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "rtbhouse",
+  "addedBy": "probe 2026-12-30",
+  "lastOk": "2026-12-30"
+ },
+ {
+  "name": "Cin7",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "cin7",
+  "addedBy": "probe 2026-12-30",
+  "lastOk": "2026-12-30"
+ },
+ {
+  "name": "Teramind",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "teramind",
+  "addedBy": "probe 2026-12-30",
+  "lastOk": "2026-12-30"
+ },
+ {
+  "name": "Aramaz Digital",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "aramazdigital",
+  "addedBy": "probe 2026-12-30",
+  "lastOk": "2026-12-30"
+ },
+ {
+  "name": "Autexis AG",
+  "industry": "from job boards",
+  "ats": "recruitee",
+  "slug": "autexis",
   "addedBy": "probe 2026-12-30",
   "lastOk": "2026-12-30"
  }
