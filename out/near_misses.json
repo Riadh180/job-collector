@@ -712,44 +712,100 @@
   "url": "https://news.ycombinator.com/item?id=50338775"
  },
  {
-  "company": "Bonterra",
-  "title": "Software Engineer",
+  "company": "Swish Analytics",
+  "title": "Data Engineer",
   "location": "United States",
   "remote": true,
   "source": "himalayas",
-  "url": "https://himalayas.app/companies/bonterra/jobs/software-engineer?utm_source=api"
+  "url": "https://himalayas.app/companies/swish-analytics/jobs/data-engineer?utm_source=api"
  },
  {
-  "company": "Growth Acceleration Partners",
-  "title": "Staff Data Engineer (Databricks)",
-  "location": "Colombia / United States",
+  "company": "Cardata",
+  "title": "Fullstack Software Engineer",
+  "location": "Canada",
   "remote": true,
   "source": "himalayas",
-  "url": "https://himalayas.app/companies/wearegap/jobs/staff-data-engineer-databricks?utm_source=api"
+  "url": "https://himalayas.app/companies/cardata/jobs/fullstack-software-engineer?utm_source=api"
  },
  {
-  "company": "Asaas",
-  "title": "Engenheiro(a) de Software Full Stack Pleno (Segurança de Aplicação)",
-  "location": "Brazil",
+  "company": "Houzz",
+  "title": "Senior Full Stack Software Engineer - Payments",
+  "location": "Israel",
   "remote": true,
   "source": "himalayas",
-  "url": "https://himalayas.app/companies/asaas/jobs/engenheiro-a-de-software-full-stack-pleno-seguranca-de-aplicacao?utm_source=api"
+  "url": "https://himalayas.app/companies/houzz/jobs/senior-full-stack-software-engineer-payments?utm_source=api"
  },
  {
-  "company": "micro1",
-  "title": "Software Engineer, Platform Engineering",
+  "company": "Toplent",
+  "title": "Full-Stack Developer",
+  "location": "Mexico",
+  "remote": true,
+  "source": "himalayas",
+  "url": "https://himalayas.app/companies/toplent/jobs/full-stack-developer-6453572137?utm_source=api"
+ },
+ {
+  "company": "Mainspring Energy",
+  "title": "Fleet Operations & Analytics Engineer",
   "location": "United States",
   "remote": true,
   "source": "himalayas",
-  "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering?utm_source=api"
+  "url": "https://himalayas.app/companies/mainspring-energy/jobs/fleet-operations-analytics-engineer?utm_source=api"
  },
  {
-  "company": "Nebius",
-  "title": "Structured Cabling Design Engineer",
+  "company": "myLaurel",
+  "title": "Senior Software Engineer",
   "location": "United States",
   "remote": true,
   "source": "himalayas",
-  "url": "https://himalayas.app/companies/nebius/jobs/structured-cabling-design-engineer?utm_source=api"
+  "url": "https://himalayas.app/companies/mylaurel/jobs/senior-software-engineer?utm_source=api"
+ },
+ {
+  "company": "Stem, Inc.",
+  "title": "Staff Software Engineer",
+  "location": "Poland / Romania",
+  "remote": true,
+  "source": "himalayas",
+  "url": "https://himalayas.app/companies/stem-inc/jobs/staff-software-engineer?utm_source=api"
+ },
+ {
+  "company": "DataSpring",
+  "title": "Senior Data Analytics Engineer",
+  "location": "United States",
+  "remote": true,
+  "source": "himalayas",
+  "url": "https://himalayas.app/companies/dataspring/jobs/senior-data-analytics-engineer?utm_source=api"
+ },
+ {
+  "company": "DMI",
+  "title": "IT Systems Developer",
+  "location": "United States",
+  "remote": true,
+  "source": "himalayas",
+  "url": "https://himalayas.app/companies/dmi/jobs/it-systems-developer?utm_source=api"
+ },
+ {
+  "company": "Pomelo Care",
+  "title": "Staff Software Engineer",
+  "location": "United States",
+  "remote": true,
+  "source": "himalayas",
+  "url": "https://himalayas.app/companies/pomelo-care/jobs/staff-software-engineer?utm_source=api"
+ },
+ {
+  "company": "Pavago",
+  "title": "Business Applications Developer",
+  "location": "Philippines",
+  "remote": true,
+  "source": "himalayas",
+  "url": "https://himalayas.app/companies/pavago/jobs/business-applications-developer-7616570141?utm_source=api"
+ },
+ {
+  "company": "EUROPEAN DYNAMICS",
+  "title": "Web Developer",
+  "location": "Greece",
+  "remote": true,
+  "source": "himalayas",
+  "url": "https://himalayas.app/companies/european-dynamics/jobs/web-developer?utm_source=api"
  },
  {
   "company": "Angel Studios",
@@ -872,12 +928,28 @@
   "url": "https://himalayas.app/companies/scaletech/jobs/senior-frontend-engineer-next-js-agentic-ai?utm_source=api"
  },
  {
-  "company": "Powerprozesse",
-  "title": "🇩🇪 Softwareentwickler für Datenmigration und Kunden-Onboarding (100% Remote) – D",
-  "location": "Albania / Bosnia and Herzegovina / Bulgaria / Croatia / Czechia / Egypt / Estonia / Hungary / Latvia / Lithuania / Moroc",
-  "remote": true,
-  "source": "himalayas",
-  "url": "https://himalayas.app/companies/powerprozesse/jobs/softwareentwickler-fur-datenmigration-und-kunden-onboarding-100-remote-d-2321590722?utm_source=api"
+  "company": "mozilla",
+  "title": "Staff Software Engineer, Tools & Systems",
+  "location": "",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/mozilla/staff-software-engineer-tools-systems-308436"
+ },
+ {
+  "company": "mozilla",
+  "title": "Staff Software Engineer, Tools & Systems",
+  "location": "",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/staff-software-engineer-tools-systems-495022"
+ },
+ {
+  "company": "Snyk",
+  "title": "Senior Software Engineer",
+  "location": "United Kingdom - London Local",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/snyk/senior-software-engineer-london-432806"
  },
  {
   "company": "OnTarget Communications",
@@ -886,6 +958,38 @@
   "remote": false,
   "source": "arbeitnow",
   "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/lead-product-engineer-electronic-control-systems-toomebridge-71404"
+ },
+ {
+  "company": "mozilla",
+  "title": "Staff Software Engineer, Tools & Systems",
+  "location": "",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/staff-software-engineer-tools-systems-13922"
+ },
+ {
+  "company": "Doctolib",
+  "title": "Senior IA Inference Engineer (x/f/m)",
+  "location": "Paris",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-ia-inference-engineer-levallois-perret-384250"
+ },
+ {
+  "company": "mozilla",
+  "title": "Staff Software Engineer, Tools & Systems",
+  "location": "",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/staff-software-engineer-tools-systems-143009"
+ },
+ {
+  "company": "Royal Den Hartogh Logistics",
+  "title": "Data Engineer",
+  "location": "Rotterdam, Zuid-Holland, Netherlands",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.nl/jobs/companies/royal-den-hartogh-logistics/data-engineer-rotterdam-158196"
  },
  {
   "company": "Fleetcraft",
@@ -936,30 +1040,6 @@
   "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/senior-product-engineer-london-495378"
  },
  {
-  "company": "Royal Den Hartogh Logistics",
-  "title": "Data Engineer",
-  "location": "Rotterdam, Zuid-Holland, Netherlands",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.nl/jobs/companies/royal-den-hartogh-logistics/data-engineer-rotterdam-158196"
- },
- {
-  "company": "LessonUp",
-  "title": "Full Stack Tech Lead",
-  "location": "Den Haag, Zuid-Holland, Netherlands",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.nl/jobs/companies/lessonup/full-stack-tech-lead-den-haag-370521"
- },
- {
-  "company": "IT Nunweiler GmbH",
-  "title": "KI-Entwickler (m/w/d) - KI-Agenten & Schnittstellen | Vollzeit",
-  "location": "Hannover, Niedersachsen, Deutschland",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ki-entwickler-ki-agenten-schnittstellen-vollzeit-hannover-167083"
- },
- {
   "company": "hyperexponential",
   "title": "Product Engineer",
   "location": "London (hybrid)",
@@ -968,36 +1048,20 @@
   "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/product-engineer-london-188465"
  },
  {
-  "company": "Prima",
-  "title": "Software/Data Engineer",
-  "location": "London",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-data-engineer-london-161138"
- },
- {
-  "company": "Prima",
-  "title": "Data Engineer",
-  "location": "London",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/data-engineer-london-419468"
- },
- {
-  "company": "Openai",
-  "title": "Full-Stack Software Engineer, Child Safety Tools & Systems (London)",
-  "location": "London, UK",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/full-stack-software-engineer-child-safety-tools-systems-london-90619"
- },
- {
   "company": "Climeworks",
   "title": "Principal Design Engineer - Mechanical Equipment (80-100%)",
   "location": "Zurich, Zürich, Switzerland",
   "remote": false,
   "source": "arbeitnow",
   "url": "https://www.arbeitnow.ch/jobs/companies/climeworks/principal-design-engineer-mechanical-equipment-80-100-zurich-81582"
+ },
+ {
+  "company": "LessonUp",
+  "title": "Full Stack Tech Lead",
+  "location": "Den Haag, Zuid-Holland, Netherlands",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.nl/jobs/companies/lessonup/full-stack-tech-lead-den-haag-370521"
  },
  {
   "company": "Cyclomedia Technology",
@@ -1032,6 +1096,14 @@
   "url": "https://www.arbeitnow.nl/jobs/companies/momo-medical/medior-senior-full-stack-developer-delft-111142"
  },
  {
+  "company": "IT Nunweiler GmbH",
+  "title": "KI-Entwickler (m/w/d) - KI-Agenten & Schnittstellen | Vollzeit",
+  "location": "Hannover, Niedersachsen, Deutschland",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ki-entwickler-ki-agenten-schnittstellen-vollzeit-hannover-167083"
+ },
+ {
   "company": "virtual7 GmbH",
   "title": "Senior Oracle Data Engineer (m/w/d)",
   "location": "Homeoffice",
@@ -1064,36 +1136,28 @@
   "url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-developer-germany-315063"
  },
  {
-  "company": "Bjak",
-  "title": "Full Stack Software Engineer - AI Finance Agent",
-  "location": "Germany",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935"
- },
- {
-  "company": "Bjak",
-  "title": "Full Stack Engineer",
-  "location": "Germany",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064"
- },
- {
-  "company": "Riplo",
-  "title": "Founding Engineer (Product)",
+  "company": "Prima",
+  "title": "Software/Data Engineer",
   "location": "London",
   "remote": false,
   "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/riplo/founding-engineer-product-london-41414"
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-data-engineer-london-161138"
  },
  {
-  "company": "Techary",
-  "title": "Graduate Developer",
-  "location": "Orpington",
+  "company": "Prima",
+  "title": "Data Engineer",
+  "location": "London",
   "remote": false,
   "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/techary/graduate-developer-orpington-55847"
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/data-engineer-london-419468"
+ },
+ {
+  "company": "Openai",
+  "title": "Full-Stack Software Engineer, Child Safety Tools & Systems (London)",
+  "location": "London, UK",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/full-stack-software-engineer-child-safety-tools-systems-london-90619"
  },
  {
   "company": "Vocca",
@@ -1126,14 +1190,6 @@
   "remote": false,
   "source": "arbeitnow",
   "url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400"
- },
- {
-  "company": "Exa",
-  "title": "Software Engineer, Web Crawling",
-  "location": "Zurich",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-web-crawling-zurich-56042"
  },
  {
   "company": "Luware",
@@ -1176,6 +1232,22 @@
   "url": "https://www.arbeitnow.nl/jobs/companies/insify/product-engineer-shop-amsterdam-285585"
  },
  {
+  "company": "Bjak",
+  "title": "Full Stack Software Engineer - AI Finance Agent",
+  "location": "Germany",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935"
+ },
+ {
+  "company": "Bjak",
+  "title": "Full Stack Engineer",
+  "location": "Germany",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064"
+ },
+ {
   "company": "Mischok GmbH",
   "title": "Lead Engineer (m/w/d)",
   "location": "Augsburg",
@@ -1184,12 +1256,20 @@
   "url": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/lead-engineer-augsburg-478214"
  },
  {
-  "company": "Clipbook",
-  "title": "Founding Senior Software Engineer (Germany)",
-  "location": "Germany",
+  "company": "Riplo",
+  "title": "Founding Engineer (Product)",
+  "location": "London",
   "remote": false,
   "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/clipbook/founding-senior-software-engineer-germany-berlin-349580"
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/riplo/founding-engineer-product-london-41414"
+ },
+ {
+  "company": "Techary",
+  "title": "Graduate Developer",
+  "location": "Orpington",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/techary/graduate-developer-orpington-55847"
  },
  {
   "company": "Oxa",
@@ -1214,6 +1294,38 @@
   "remote": false,
   "source": "arbeitnow",
   "url": "https://www.arbeitnow.co.uk/jobs/companies/pleo/senior-data-engineer-growth-intelligence-united-kingdom-243444"
+ },
+ {
+  "company": "Athora Netherlands",
+  "title": "Senior Frontend Engineer / Technical Lead",
+  "location": "Amsterdam, Noord-Holland, Nederland",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-frontend-engineer-technical-lead-amsterdam-192036"
+ },
+ {
+  "company": "Redwoodsoftware",
+  "title": "Principal Software Engineer",
+  "location": "",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.nl/jobs/companies/redwoodsoftware/principal-software-engineer-110780"
+ },
+ {
+  "company": "Clipbook",
+  "title": "Founding Senior Software Engineer (Germany)",
+  "location": "Germany",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/clipbook/founding-senior-software-engineer-germany-berlin-349580"
+ },
+ {
+  "company": "Makersite GmbH",
+  "title": "Senior Product Engineer (m/f/x)",
+  "location": "Remote job",
+  "remote": true,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337"
  },
  {
   "company": "Smarkets",
@@ -1248,28 +1360,12 @@
   "url": "https://www.arbeitnow.co.uk/jobs/companies/anyvan/senior-software-engineer-london-212789"
  },
  {
-  "company": "Athora Netherlands",
-  "title": "Senior Frontend Engineer / Technical Lead",
-  "location": "Amsterdam, Noord-Holland, Nederland",
+  "company": "Futurewhiz",
+  "title": "Senior Full Stack Engineer",
+  "location": "Amsterdam, Noord-Holland, Netherlands",
   "remote": false,
   "source": "arbeitnow",
-  "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-frontend-engineer-technical-lead-amsterdam-192036"
- },
- {
-  "company": "Redwoodsoftware",
-  "title": "Principal Software Engineer",
-  "location": "",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.nl/jobs/companies/redwoodsoftware/principal-software-engineer-110780"
- },
- {
-  "company": "Makersite GmbH",
-  "title": "Senior Product Engineer (m/f/x)",
-  "location": "Remote job",
-  "remote": true,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337"
+  "url": "https://www.arbeitnow.nl/jobs/companies/futurewhiz/senior-full-stack-engineer-amsterdam-6199"
  },
  {
   "company": "Stratos",
@@ -1288,44 +1384,12 @@
   "url": "https://www.arbeitnow.co.uk/jobs/companies/algo1/full-stack-engineer-london-314567"
  },
  {
-  "company": "Futurewhiz",
-  "title": "Senior Full Stack Engineer",
-  "location": "Amsterdam, Noord-Holland, Netherlands",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.nl/jobs/companies/futurewhiz/senior-full-stack-engineer-amsterdam-6199"
- },
- {
-  "company": "virtual7 GmbH",
-  "title": "Data Analytics Engineer (m/w/d)",
-  "location": "Homeoffice",
-  "remote": true,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956"
- },
- {
-  "company": "Amber",
-  "title": "(Senior) Fullstack Engineer (F/M/*)",
-  "location": "Aachen",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/amber/senior-fullstack-engineer-f-m-aachen-230600"
- },
- {
   "company": "Elevenlabs",
   "title": "Website Growth Engineer",
   "location": "London",
   "remote": false,
   "source": "arbeitnow",
   "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/website-growth-engineer-london-52790"
- },
- {
-  "company": "Adclear",
-  "title": "Product Engineer",
-  "location": "London",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/adclear/product-engineer-london-441479"
  },
  {
   "company": "Infinit",
@@ -1336,20 +1400,20 @@
   "url": "https://www.arbeitnow.fr/jobs/companies/infinit/full-stack-software-engineer-paris-289487"
  },
  {
-  "company": "Square Enix Europe",
-  "title": "Senior Data Engineer",
-  "location": "London, UK",
+  "company": "Amber",
+  "title": "(Senior) Fullstack Engineer (F/M/*)",
+  "location": "Aachen",
   "remote": false,
   "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/square-enix-europe/senior-data-engineer-london-304763"
+  "url": "https://www.arbeitnow.com/jobs/companies/amber/senior-fullstack-engineer-f-m-aachen-230600"
  },
  {
-  "company": "Navys",
+  "company": "Adclear",
   "title": "Product Engineer",
   "location": "London",
   "remote": false,
   "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/navys/product-engineer-london-39628"
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/adclear/product-engineer-london-441479"
  },
  {
   "company": "Nabla",
@@ -1376,20 +1440,36 @@
   "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-ts-developer-backend-oriented-paris-20824"
  },
  {
-  "company": "Orasio",
-  "title": "Senior Fullstack Engineer",
-  "location": "Paris",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.fr/jobs/companies/orasio/senior-fullstack-engineer-paris-159075"
- },
- {
   "company": "epilot GmbH",
   "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
   "location": "Remote job",
   "remote": true,
   "source": "arbeitnow",
   "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050"
+ },
+ {
+  "company": "Square Enix Europe",
+  "title": "Senior Data Engineer",
+  "location": "London, UK",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/square-enix-europe/senior-data-engineer-london-304763"
+ },
+ {
+  "company": "Navys",
+  "title": "Product Engineer",
+  "location": "London",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/navys/product-engineer-london-39628"
+ },
+ {
+  "company": "Orasio",
+  "title": "Senior Fullstack Engineer",
+  "location": "Paris",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.fr/jobs/companies/orasio/senior-fullstack-engineer-paris-159075"
  },
  {
   "company": "Checkout.com",
@@ -1416,14 +1496,6 @@
   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/staff-software-engineer-full-stack-london-248900"
  },
  {
-  "company": "Spread Group",
-  "title": "Fullstack Engineer with Frontend Focus (f/m/d)",
-  "location": "Leipzig, Sachsen, Germany",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390"
- },
- {
   "company": "Taptapsend",
   "title": "Analytics Engineer",
   "location": "London",
@@ -1446,6 +1518,14 @@
   "remote": false,
   "source": "arbeitnow",
   "url": "https://www.arbeitnow.co.uk/jobs/companies/writer/software-engineer-generative-ai-uk-london-365687"
+ },
+ {
+  "company": "Spread Group",
+  "title": "Fullstack Engineer with Frontend Focus (f/m/d)",
+  "location": "Leipzig, Sachsen, Germany",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390"
  },
  {
   "company": "Writer",
@@ -1480,22 +1560,6 @@
   "url": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/senior-full-stack-software-engineer-london-gb-7973"
  },
  {
-  "company": "SkelTech GmbH",
-  "title": "Senior Data Engineer (m/w/d) Azure und Databricks",
-  "location": "Frechen",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/senior-data-engineering-azure-und-databricks-frechen-172745"
- },
- {
-  "company": "SkelTech GmbH",
-  "title": "Senior Node.js Fullstack Developer (m/w/d) Azure und Databricks",
-  "location": "Frechen",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/senior-java-fullstack-developer-azure-und-databricks-frechen-170633"
- },
- {
   "company": "Synthesia",
   "title": "Senior Frontend Engineer, Marketing Website",
   "location": "London",
@@ -1510,6 +1574,22 @@
   "remote": false,
   "source": "arbeitnow",
   "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/software-engineer-engineering-acceleration-london-164756"
+ },
+ {
+  "company": "SkelTech GmbH",
+  "title": "Senior Data Engineer (m/w/d) Azure und Databricks",
+  "location": "Frechen",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/senior-data-engineering-azure-und-databricks-frechen-172745"
+ },
+ {
+  "company": "SkelTech GmbH",
+  "title": "Senior Node.js Fullstack Developer (m/w/d) Azure und Databricks",
+  "location": "Frechen",
+  "remote": false,
+  "source": "arbeitnow",
+  "url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/senior-java-fullstack-developer-azure-und-databricks-frechen-170633"
  },
  {
   "company": "Monday.com",
@@ -1552,14 +1632,6 @@
   "url": "https://www.arbeitnow.co.uk/jobs/companies/infinit/full-stack-software-engineer-london-41793"
  },
  {
-  "company": "Airwallex",
-  "title": "Senior Fullstack Engineer, Scale",
-  "location": "UK - London",
-  "remote": false,
-  "source": "arbeitnow",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-fullstack-engineer-scale-london-125077"
- },
- {
   "company": "Filigran",
   "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
   "location": "France",
@@ -2008,12 +2080,12 @@
   "url": "https://jobicy.com/jobs/172942-senior-software-engineer-fullstack-international-accelerator"
  },
  {
-  "company": "BMW Group",
-  "title": "Praktikant Softwareentwicklung und Full-Stack Webentwicklung (w/m/x)",
+  "company": "DriveCare",
+  "title": "Lead Developer",
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7862194361046762805?ckey=softwareentwickler+react&rgn=55146&pos=1&groupId=-846279423&elckey=5418103574613990763&p=1&aq=6395457883039041738&cid=22409&jobAge=275&brelb=100&bscr=51.869743&scr=51.869743"
+  "url": "https://jooble.org/desc/-861610185072260636?ckey=frontend+entwickler&rgn=55146&pos=1&groupId=40304&elckey=4989245212097037886&p=1&aq=2382566264254664306&cid=22409&jobAge=255&brelb=100&bscr=27.141922&scr=27.141922"
  },
  {
   "company": "Software Engineering· Full-time",
@@ -2021,15 +2093,39 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7034827663521341358?ckey=softwareentwickler+react&rgn=55146&pos=4&groupId=-846279423&elckey=5418103574613990763&p=1&aq=6395457883039041738&cid=22409&jobAge=4715&brelb=100&bscr=21.536434&scr=21.536434"
+  "url": "https://jooble.org/desc/7034827663521341358?ckey=frontend+entwickler&rgn=55146&pos=2&groupId=40304&elckey=4989245212097037886&p=1&aq=2382566264254664306&cid=22409&jobAge=4719&brelb=100&bscr=23.408913&scr=23.408913"
  },
  {
-  "company": "Axcelis Technologies, Inc.",
-  "title": "Applications Engineer II",
+  "company": "BMW Group",
+  "title": "Praktikant Softwareentwicklung und Full-Stack Webentwicklung (w/m/x)",
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/-6611287502848274206?ckey=softwareentwickler+react&rgn=55146&pos=5&groupId=-846279423&elckey=5418103574613990763&p=1&aq=6395457883039041738&cid=22409&jobAge=875&brelb=100&bscr=21.15092&scr=21.15092"
+  "url": "https://jooble.org/desc/7862194361046762805?ckey=frontend+entwickler&rgn=55146&pos=4&groupId=40304&elckey=4989245212097037886&p=1&aq=2382566264254664306&cid=22409&jobAge=279&brelb=100&bscr=18.49363&scr=18.49363"
+ },
+ {
+  "company": "BMW Group",
+  "title": "Praktikant Softwareentwicklung und Full-Stack Webentwicklung (w/m/x)",
+  "location": "Germany / Deutschland",
+  "remote": null,
+  "source": "jooble",
+  "url": "https://jooble.org/desc/7862194361046762805?ckey=react&rgn=55146&pos=1&groupId=40846&elckey=2068868395796459528&p=1&aq=-2613489945562414931&cid=22409&jobAge=279&brelb=100&bscr=51.495308&scr=51.495308"
+ },
+ {
+  "company": "Software Engineering· Full-time",
+  "title": "Full-Stack Developer, Music & Audio",
+  "location": "Germany / Deutschland",
+  "remote": null,
+  "source": "jooble",
+  "url": "https://jooble.org/desc/7034827663521341358?ckey=react&rgn=55146&pos=8&groupId=40846&elckey=2068868395796459528&p=1&aq=-2613489945562414931&cid=22409&jobAge=4719&brelb=100&bscr=12.185495&scr=12.185495"
+ },
+ {
+  "company": "DriveCare",
+  "title": "Lead Developer",
+  "location": "Germany / Deutschland",
+  "remote": null,
+  "source": "jooble",
+  "url": "https://jooble.org/desc/-861610185072260636?ckey=react&rgn=55146&pos=10&groupId=40846&elckey=2068868395796459528&p=1&aq=-2613489945562414931&cid=22409&jobAge=255&brelb=100&bscr=7.603584&scr=7.603584"
  },
  {
   "company": "Runware",
@@ -2037,7 +2133,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/6398432569780616575?ckey=softwareentwickler+react&rgn=55146&pos=8&groupId=-846279423&elckey=5418103574613990763&p=1&aq=6395457883039041738&cid=22409&jobAge=1247&brelb=100&bscr=18.029243&scr=18.029243"
+  "url": "https://jooble.org/desc/6398432569780616575?ckey=react&rgn=55146&pos=16&groupId=40846&elckey=2068868395796459528&p=1&aq=-2613489945562414931&cid=22409&jobAge=1250&brelb=100&bscr=4.6558914&scr=4.6558914"
  },
  {
   "company": "Chainguard",
@@ -2045,15 +2141,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/-2104912685432798332?ckey=softwareentwickler+react&rgn=55146&pos=9&groupId=-846279423&elckey=5418103574613990763&p=1&aq=6395457883039041738&cid=22409&jobAge=728&brelb=100&bscr=18.029243&scr=18.029243"
- },
- {
-  "company": "DriveCare",
-  "title": "Lead Developer",
-  "location": "Germany / Deutschland",
-  "remote": null,
-  "source": "jooble",
-  "url": "https://jooble.org/desc/-861610185072260636?ckey=softwareentwickler+react&rgn=55146&pos=10&groupId=-846279423&elckey=5418103574613990763&p=1&aq=6395457883039041738&cid=22409&jobAge=251&brelb=100&bscr=17.843327&scr=17.843327"
+  "url": "https://jooble.org/desc/-2104912685432798332?ckey=react&rgn=55146&pos=17&groupId=40846&elckey=2068868395796459528&p=1&aq=-2613489945562414931&cid=22409&jobAge=731&brelb=100&bscr=4.6558914&scr=4.6558914"
  },
  {
   "company": "BMW Group",
@@ -2061,7 +2149,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7862194361046762805?ckey=softwareentwickler+react&rgn=55146&pos=1&groupId=-846279423&elckey=5418103574613990763&p=1&aq=8441241741508124900&cid=22409&jobAge=275&brelb=100&bscr=51.869743&scr=51.869743"
+  "url": "https://jooble.org/desc/7862194361046762805?ckey=react&rgn=55146&pos=1&groupId=40846&elckey=2068868395796459528&p=1&aq=-130756882536471647&cid=22409&jobAge=279&brelb=100&bscr=51.495308&scr=51.495308"
  },
  {
   "company": "Software Engineering· Full-time",
@@ -2069,15 +2157,15 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7034827663521341358?ckey=softwareentwickler+react&rgn=55146&pos=4&groupId=-846279423&elckey=5418103574613990763&p=1&aq=8441241741508124900&cid=22409&jobAge=4715&brelb=100&bscr=21.536434&scr=21.536434"
+  "url": "https://jooble.org/desc/7034827663521341358?ckey=react&rgn=55146&pos=8&groupId=40846&elckey=2068868395796459528&p=1&aq=-130756882536471647&cid=22409&jobAge=4719&brelb=100&bscr=12.185495&scr=12.185495"
  },
  {
-  "company": "Axcelis Technologies, Inc.",
-  "title": "Applications Engineer II",
+  "company": "DriveCare",
+  "title": "Lead Developer",
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/-6611287502848274206?ckey=softwareentwickler+react&rgn=55146&pos=5&groupId=-846279423&elckey=5418103574613990763&p=1&aq=8441241741508124900&cid=22409&jobAge=875&brelb=100&bscr=21.15092&scr=21.15092"
+  "url": "https://jooble.org/desc/-861610185072260636?ckey=react&rgn=55146&pos=10&groupId=40846&elckey=2068868395796459528&p=1&aq=-130756882536471647&cid=22409&jobAge=255&brelb=100&bscr=7.603584&scr=7.603584"
  },
  {
   "company": "Runware",
@@ -2085,7 +2173,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/6398432569780616575?ckey=softwareentwickler+react&rgn=55146&pos=8&groupId=-846279423&elckey=5418103574613990763&p=1&aq=8441241741508124900&cid=22409&jobAge=1247&brelb=100&bscr=18.029243&scr=18.029243"
+  "url": "https://jooble.org/desc/6398432569780616575?ckey=react&rgn=55146&pos=16&groupId=40846&elckey=2068868395796459528&p=1&aq=-130756882536471647&cid=22409&jobAge=1250&brelb=100&bscr=4.6558914&scr=4.6558914"
  },
  {
   "company": "Chainguard",
@@ -2093,15 +2181,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/-2104912685432798332?ckey=softwareentwickler+react&rgn=55146&pos=9&groupId=-846279423&elckey=5418103574613990763&p=1&aq=8441241741508124900&cid=22409&jobAge=728&brelb=100&bscr=18.029243&scr=18.029243"
- },
- {
-  "company": "DriveCare",
-  "title": "Lead Developer",
-  "location": "Germany / Deutschland",
-  "remote": null,
-  "source": "jooble",
-  "url": "https://jooble.org/desc/-861610185072260636?ckey=softwareentwickler+react&rgn=55146&pos=10&groupId=-846279423&elckey=5418103574613990763&p=1&aq=8441241741508124900&cid=22409&jobAge=251&brelb=100&bscr=17.843327&scr=17.843327"
+  "url": "https://jooble.org/desc/-2104912685432798332?ckey=react&rgn=55146&pos=17&groupId=40846&elckey=2068868395796459528&p=1&aq=-130756882536471647&cid=22409&jobAge=731&brelb=100&bscr=4.6558914&scr=4.6558914"
  },
  {
   "company": "BMW Group",
@@ -2109,7 +2189,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7862194361046762805?ckey=softwareentwickler+react&rgn=55146&pos=1&groupId=-846279423&elckey=5418103574613990763&p=1&aq=5944662566595039288&cid=22409&jobAge=275&brelb=100&bscr=51.869743&scr=51.869743"
+  "url": "https://jooble.org/desc/7862194361046762805?ckey=react&rgn=55146&pos=1&groupId=40846&elckey=2068868395796459528&p=1&aq=-1152603281024204253&cid=22409&jobAge=279&brelb=100&bscr=51.495308&scr=51.495308"
  },
  {
   "company": "Software Engineering· Full-time",
@@ -2117,15 +2197,15 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7034827663521341358?ckey=softwareentwickler+react&rgn=55146&pos=4&groupId=-846279423&elckey=5418103574613990763&p=1&aq=5944662566595039288&cid=22409&jobAge=4715&brelb=100&bscr=21.536434&scr=21.536434"
+  "url": "https://jooble.org/desc/7034827663521341358?ckey=react&rgn=55146&pos=8&groupId=40846&elckey=2068868395796459528&p=1&aq=-1152603281024204253&cid=22409&jobAge=4719&brelb=100&bscr=12.185495&scr=12.185495"
  },
  {
-  "company": "Axcelis Technologies, Inc.",
-  "title": "Applications Engineer II",
+  "company": "DriveCare",
+  "title": "Lead Developer",
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/-6611287502848274206?ckey=softwareentwickler+react&rgn=55146&pos=5&groupId=-846279423&elckey=5418103574613990763&p=1&aq=5944662566595039288&cid=22409&jobAge=875&brelb=100&bscr=21.15092&scr=21.15092"
+  "url": "https://jooble.org/desc/-861610185072260636?ckey=react&rgn=55146&pos=10&groupId=40846&elckey=2068868395796459528&p=1&aq=-1152603281024204253&cid=22409&jobAge=255&brelb=100&bscr=7.603584&scr=7.603584"
  },
  {
   "company": "Runware",
@@ -2133,7 +2213,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/6398432569780616575?ckey=softwareentwickler+react&rgn=55146&pos=8&groupId=-846279423&elckey=5418103574613990763&p=1&aq=5944662566595039288&cid=22409&jobAge=1247&brelb=100&bscr=18.029243&scr=18.029243"
+  "url": "https://jooble.org/desc/6398432569780616575?ckey=react&rgn=55146&pos=16&groupId=40846&elckey=2068868395796459528&p=1&aq=-1152603281024204253&cid=22409&jobAge=1250&brelb=100&bscr=4.6558914&scr=4.6558914"
  },
  {
   "company": "Chainguard",
@@ -2141,31 +2221,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/-2104912685432798332?ckey=softwareentwickler+react&rgn=55146&pos=9&groupId=-846279423&elckey=5418103574613990763&p=1&aq=5944662566595039288&cid=22409&jobAge=728&brelb=100&bscr=18.029243&scr=18.029243"
- },
- {
-  "company": "DriveCare",
-  "title": "Lead Developer",
-  "location": "Germany / Deutschland",
-  "remote": null,
-  "source": "jooble",
-  "url": "https://jooble.org/desc/-861610185072260636?ckey=softwareentwickler+react&rgn=55146&pos=10&groupId=-846279423&elckey=5418103574613990763&p=1&aq=5944662566595039288&cid=22409&jobAge=251&brelb=100&bscr=17.843327&scr=17.843327"
- },
- {
-  "company": "DriveCare",
-  "title": "Lead Developer",
-  "location": "Germany / Deutschland",
-  "remote": null,
-  "source": "jooble",
-  "url": "https://jooble.org/desc/-861610185072260636?ckey=frontend+entwickler&rgn=55146&pos=1&groupId=40304&elckey=8889915259816938393&p=1&aq=-8435456726693675400&cid=22409&jobAge=251&brelb=100&bscr=27.199121&scr=27.199121"
- },
- {
-  "company": "Software Engineering· Full-time",
-  "title": "Full-Stack Developer, Music & Audio",
-  "location": "Germany / Deutschland",
-  "remote": null,
-  "source": "jooble",
-  "url": "https://jooble.org/desc/7034827663521341358?ckey=frontend+entwickler&rgn=55146&pos=2&groupId=40304&elckey=8889915259816938393&p=1&aq=-8435456726693675400&cid=22409&jobAge=4715&brelb=100&bscr=23.611742&scr=23.611742"
+  "url": "https://jooble.org/desc/-2104912685432798332?ckey=react&rgn=55146&pos=17&groupId=40846&elckey=2068868395796459528&p=1&aq=-1152603281024204253&cid=22409&jobAge=731&brelb=100&bscr=4.6558914&scr=4.6558914"
  },
  {
   "company": "BMW Group",
@@ -2173,15 +2229,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7862194361046762805?ckey=frontend+entwickler&rgn=55146&pos=4&groupId=40304&elckey=8889915259816938393&p=1&aq=-8435456726693675400&cid=22409&jobAge=275&brelb=100&bscr=18.443838&scr=18.443838"
- },
- {
-  "company": "DriveCare",
-  "title": "Lead Developer",
-  "location": "Germany / Deutschland",
-  "remote": null,
-  "source": "jooble",
-  "url": "https://jooble.org/desc/-861610185072260636?ckey=frontend+entwickler&rgn=55146&pos=1&groupId=40304&elckey=8889915259816938393&p=1&aq=6650051794024124881&cid=22409&jobAge=251&brelb=100&bscr=27.199121&scr=27.199121"
+  "url": "https://jooble.org/desc/7862194361046762805?ckey=react&rgn=55146&pos=1&groupId=40846&elckey=2068868395796459528&p=1&aq=-5580940756392393376&cid=22409&jobAge=279&brelb=100&bscr=51.495308&scr=51.495308"
  },
  {
   "company": "Software Engineering· Full-time",
@@ -2189,15 +2237,7 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7034827663521341358?ckey=frontend+entwickler&rgn=55146&pos=2&groupId=40304&elckey=8889915259816938393&p=1&aq=6650051794024124881&cid=22409&jobAge=4715&brelb=100&bscr=23.611742&scr=23.611742"
- },
- {
-  "company": "BMW Group",
-  "title": "Praktikant Softwareentwicklung und Full-Stack Webentwicklung (w/m/x)",
-  "location": "Germany / Deutschland",
-  "remote": null,
-  "source": "jooble",
-  "url": "https://jooble.org/desc/7862194361046762805?ckey=frontend+entwickler&rgn=55146&pos=4&groupId=40304&elckey=8889915259816938393&p=1&aq=6650051794024124881&cid=22409&jobAge=275&brelb=100&bscr=18.443838&scr=18.443838"
+  "url": "https://jooble.org/desc/7034827663521341358?ckey=react&rgn=55146&pos=8&groupId=40846&elckey=2068868395796459528&p=1&aq=-5580940756392393376&cid=22409&jobAge=4719&brelb=100&bscr=12.185495&scr=12.185495"
  },
  {
   "company": "DriveCare",
@@ -2205,23 +2245,23 @@
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/-861610185072260636?ckey=frontend+entwickler&rgn=55146&pos=1&groupId=40304&elckey=8889915259816938393&p=1&aq=-471450480781854278&cid=22409&jobAge=251&brelb=100&bscr=27.199121&scr=27.199121"
+  "url": "https://jooble.org/desc/-861610185072260636?ckey=react&rgn=55146&pos=10&groupId=40846&elckey=2068868395796459528&p=1&aq=-5580940756392393376&cid=22409&jobAge=255&brelb=100&bscr=7.603584&scr=7.603584"
  },
  {
-  "company": "Software Engineering· Full-time",
-  "title": "Full-Stack Developer, Music & Audio",
+  "company": "Runware",
+  "title": "Senior Software Engineer - Serverless",
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7034827663521341358?ckey=frontend+entwickler&rgn=55146&pos=2&groupId=40304&elckey=8889915259816938393&p=1&aq=-471450480781854278&cid=22409&jobAge=4715&brelb=100&bscr=23.611742&scr=23.611742"
+  "url": "https://jooble.org/desc/6398432569780616575?ckey=react&rgn=55146&pos=16&groupId=40846&elckey=2068868395796459528&p=1&aq=-5580940756392393376&cid=22409&jobAge=1250&brelb=100&bscr=4.6558914&scr=4.6558914"
  },
  {
-  "company": "BMW Group",
-  "title": "Praktikant Softwareentwicklung und Full-Stack Webentwicklung (w/m/x)",
+  "company": "Chainguard",
+  "title": "Senior Software Engineer, Containers",
   "location": "Germany / Deutschland",
   "remote": null,
   "source": "jooble",
-  "url": "https://jooble.org/desc/7862194361046762805?ckey=frontend+entwickler&rgn=55146&pos=4&groupId=40304&elckey=8889915259816938393&p=1&aq=-471450480781854278&cid=22409&jobAge=275&brelb=100&bscr=18.443838&scr=18.443838"
+  "url": "https://jooble.org/desc/-2104912685432798332?ckey=react&rgn=55146&pos=17&groupId=40846&elckey=2068868395796459528&p=1&aq=-5580940756392393376&cid=22409&jobAge=731&brelb=100&bscr=4.6558914&scr=4.6558914"
  },
  {
   "company": "itmX GmbH",
@@ -2440,6 +2480,38 @@
   "url": "https://jobs.ashbyhq.com/sanity/52fc85b3-fa35-48ec-ae43-63f8e7d22ac7"
  },
  {
+  "company": "Neo4j",
+  "title": "Full-Stack Software Engineer - Aura, Instances",
+  "location": "Malmö / Malmö",
+  "remote": null,
+  "source": "greenhouse",
+  "url": "https://boards.greenhouse.io/neo4j/jobs/4711176006?gh_jid=4711176006"
+ },
+ {
+  "company": "Neo4j",
+  "title": "Software Engineer - Connectors",
+  "location": "London / London / Malmö",
+  "remote": null,
+  "source": "greenhouse",
+  "url": "https://boards.greenhouse.io/neo4j/jobs/4711501006?gh_jid=4711501006"
+ },
+ {
+  "company": "Neo4j",
+  "title": "Software Engineer - Connectors",
+  "location": "Malmö / London / Malmö",
+  "remote": null,
+  "source": "greenhouse",
+  "url": "https://boards.greenhouse.io/neo4j/jobs/4711499006?gh_jid=4711499006"
+ },
+ {
+  "company": "Neo4j",
+  "title": "Sr. Consulting Engineer (Federal - TS/SCI and FSP required)",
+  "location": "Washington, D.C. / Washington, D.C.",
+  "remote": null,
+  "source": "greenhouse",
+  "url": "https://boards.greenhouse.io/neo4j/jobs/4729436006?gh_jid=4729436006"
+ },
+ {
   "company": "Supabase",
   "title": "Developer Relations Engineer",
   "location": "Remote, San Francisco, CA, US / United States",
@@ -2478,38 +2550,6 @@
   "remote": true,
   "source": "ashby",
   "url": "https://jobs.ashbyhq.com/supabase/1acade7a-0b80-4c6c-9253-7c27a165739d"
- },
- {
-  "company": "Neo4j",
-  "title": "Full-Stack Software Engineer - Aura, Instances",
-  "location": "Malmö / Malmö",
-  "remote": null,
-  "source": "greenhouse",
-  "url": "https://boards.greenhouse.io/neo4j/jobs/4711176006?gh_jid=4711176006"
- },
- {
-  "company": "Neo4j",
-  "title": "Software Engineer - Connectors",
-  "location": "London / London / Malmö",
-  "remote": null,
-  "source": "greenhouse",
-  "url": "https://boards.greenhouse.io/neo4j/jobs/4711501006?gh_jid=4711501006"
- },
- {
-  "company": "Neo4j",
-  "title": "Software Engineer - Connectors",
-  "location": "Malmö / London / Malmö",
-  "remote": null,
-  "source": "greenhouse",
-  "url": "https://boards.greenhouse.io/neo4j/jobs/4711499006?gh_jid=4711499006"
- },
- {
-  "company": "Neo4j",
-  "title": "Sr. Consulting Engineer (Federal - TS/SCI and FSP required)",
-  "location": "Washington, D.C. / Washington, D.C.",
-  "remote": null,
-  "source": "greenhouse",
-  "url": "https://boards.greenhouse.io/neo4j/jobs/4729436006?gh_jid=4729436006"
  },
  {
   "company": "Vercel",
@@ -2602,14 +2642,6 @@
  {
   "company": "Vercel",
   "title": "Software Engineer, Trust & Safety",
-  "location": "Remote - United States / Office - New York City / Office - San Francisco",
-  "remote": null,
-  "source": "greenhouse",
-  "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004"
- },
- {
-  "company": "Vercel",
-  "title": "Software Engineer, Trust & Safety",
   "location": "Hybrid - San Francisco, New York City / Office - New York City / Office - San Francisco",
   "remote": null,
   "source": "greenhouse",
@@ -2670,14 +2702,6 @@
   "remote": null,
   "source": "greenhouse",
   "url": "https://job-boards.greenhouse.io/canonical/jobs/2804965"
- },
- {
-  "company": "JTL-Software",
-  "title": "Senior Fullstack Engineer – Developer Platform (f/m/d)",
-  "location": "Mobil",
-  "remote": null,
-  "source": "personio",
-  "url": "https://jtl-software-gmbh.jobs.personio.de/job/2712705?language=en"
  },
  {
   "company": "Isar Aerospace",
@@ -2872,6 +2896,14 @@
   "url": "https://job-boards.eu.greenhouse.io/vay/jobs/4980384101"
  },
  {
+  "company": "JTL-Software",
+  "title": "Senior Fullstack Engineer – Developer Platform (f/m/d)",
+  "location": "Mobil",
+  "remote": null,
+  "source": "personio",
+  "url": "https://jtl-software-gmbh.jobs.personio.de/job/2712705?language=en"
+ },
+ {
   "company": "Tanium",
   "title": "Senior Software Engineer - Full Stack",
   "location": "Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) / Durham, NC Office",
@@ -2894,6 +2926,22 @@
   "remote": null,
   "source": "greenhouse",
   "url": "https://job-boards.greenhouse.io/tanium/jobs/8250447"
+ },
+ {
+  "company": "Hornetsecurity",
+  "title": "Frontend Engineer",
+  "location": "MKD - Skopje",
+  "remote": null,
+  "source": "personio",
+  "url": "https://hornetsecurity.jobs.personio.de/job/2632224?language=en"
+ },
+ {
+  "company": "Hornetsecurity",
+  "title": "Full Stack Developer, Malta",
+  "location": "MLT - San Gwann",
+  "remote": null,
+  "source": "personio",
+  "url": "https://hornetsecurity.jobs.personio.de/job/345240?language=en"
  },
  {
   "company": "Autoscout24",
@@ -3150,53 +3198,5 @@
   "remote": null,
   "source": "greenhouse",
   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/4956760101"
- },
- {
-  "company": "Ebury",
-  "title": "Staff Engineer (Client Ops)",
-  "location": "Málaga / Madrid / Málaga",
-  "remote": null,
-  "source": "greenhouse",
-  "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/4956759101"
- },
- {
-  "company": "Ebury",
-  "title": "Staff Fullstack Engineer (Business Cards)",
-  "location": "Tel Aviv / Tel Aviv",
-  "remote": null,
-  "source": "greenhouse",
-  "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5090153101"
- },
- {
-  "company": "Mollie",
-  "title": "Application Engineer I",
-  "location": "Milan / Italy",
-  "remote": false,
-  "source": "ashby",
-  "url": "https://jobs.ashbyhq.com/mollie/e48fca62-5224-431d-9fb6-3081cd845f5d"
- },
- {
-  "company": "Mollie",
-  "title": "Application Engineer II",
-  "location": "Milan / Italy",
-  "remote": false,
-  "source": "ashby",
-  "url": "https://jobs.ashbyhq.com/mollie/ddf75627-d6bc-49cf-92d0-c986157887ef"
- },
- {
-  "company": "Mollie",
-  "title": "Analytics Engineer II",
-  "location": "Amsterdam / Netherlands",
-  "remote": false,
-  "source": "ashby",
-  "url": "https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297"
- },
- {
-  "company": "Stripe",
-  "title": "Design Engineer, Design AI",
-  "location": "US / Canada / US",
-  "remote": null,
-  "source": "greenhouse",
-  "url": "https://stripe.com/jobs/search?gh_jid=8464634"
  }
 ]
