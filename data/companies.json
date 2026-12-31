@@ -629,8 +629,7 @@
   "ats": "recruitee",
   "slug": "shopwareag",
   "addedBy": "probe 2026-10-05",
-  "lastOk": "2026-12-30",
-  "failCount": 1
+  "lastOk": "2026-12-31"
  },
  {
   "name": "Workpath",
@@ -4741,7 +4740,9 @@
   "slug": "metawealth",
   "addedBy": "probe 2026-10-07",
   "lastOk": "2026-12-29",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Greenhouse",
@@ -7891,7 +7892,9 @@
   "slug": "q-ant-gmbh",
   "addedBy": "probe 2026-10-12",
   "lastOk": "2026-12-29",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Tonies",
@@ -8121,8 +8124,7 @@
   "ats": "recruitee",
   "slug": "indg",
   "addedBy": "probe 2026-10-13",
-  "lastOk": "2026-12-30",
-  "failCount": 1
+  "lastOk": "2026-12-31"
  },
  {
   "name": "Itility B.V.",
@@ -8290,8 +8292,7 @@
   "ats": "recruitee",
   "slug": "nextventures",
   "addedBy": "probe 2026-10-14",
-  "lastOk": "2026-12-30",
-  "failCount": 1
+  "lastOk": "2026-12-31"
  },
  {
   "name": "CrazyGames",
@@ -8363,8 +8364,7 @@
   "ats": "recruitee",
   "slug": "almavivadebelgique",
   "addedBy": "probe 2026-10-14",
-  "lastOk": "2026-12-30",
-  "failCount": 1
+  "lastOk": "2026-12-31"
  },
  {
   "name": "Nopan",
@@ -20299,6 +20299,14 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "twelve",
+  "addedBy": "probe 2026-12-31",
+  "lastOk": "2026-12-31"
+ },
+ {
+  "name": "Mindex",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "mindex",
   "addedBy": "probe 2026-12-31",
   "lastOk": "2026-12-31"
  }
