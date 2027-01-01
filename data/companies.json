@@ -6623,7 +6623,8 @@
   "ats": "lever",
   "slug": "serotonin",
   "addedBy": "probe 2026-10-09",
-  "lastOk": "2027-01-01"
+  "lastOk": "2027-01-01",
+  "failCount": 1
  },
  {
   "name": "Sierra7",
@@ -10440,7 +10441,7 @@
   "slug": "plexus",
   "addedBy": "probe 2026-10-22",
   "lastOk": "2026-12-31",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Appspace",
@@ -15563,8 +15564,7 @@
   "ats": "recruitee",
   "slug": "ticketswap",
   "addedBy": "probe 2026-11-20",
-  "lastOk": "2027-01-01",
-  "failCount": 1
+  "lastOk": "2027-01-01"
  },
  {
   "name": "Vericast",
@@ -19293,7 +19293,7 @@
   "ats": "workable",
   "slug": "hero-software",
   "addedBy": "probe 2026-12-17",
-  "lastOk": "2026-12-31"
+  "lastOk": "2027-01-01"
  },
  {
   "name": "AutoLeap",
@@ -19534,7 +19534,7 @@
   "ats": "workable",
   "slug": "akeno",
   "addedBy": "probe 2026-12-19",
-  "lastOk": "2026-12-31"
+  "lastOk": "2027-01-01"
  },
  {
   "name": "ClassDojo",
@@ -19899,7 +19899,7 @@
   "tld": "de",
   "addedBy": "probe 2026-12-23",
   "lastOk": "2026-12-31",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Granted",
@@ -20111,7 +20111,7 @@
   "tld": "de",
   "addedBy": "probe 2026-12-27",
   "lastOk": "2026-12-31",
-  "failCount": 2
+  "failCount": 3
  },
  {
   "name": "Information Technology Partners",
@@ -20312,7 +20312,7 @@
   "ats": "workable",
   "slug": "mindex",
   "addedBy": "probe 2026-12-31",
-  "lastOk": "2026-12-31"
+  "lastOk": "2027-01-01"
  },
  {
   "name": "Ayming",
@@ -20353,6 +20353,22 @@
   "industry": "from job boards",
   "ats": "ashby",
   "slug": "a-place-for-mom",
+  "addedBy": "probe 2027-01-01",
+  "lastOk": "2027-01-01"
+ },
+ {
+  "name": "Digacore",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "digacore",
+  "addedBy": "probe 2027-01-01",
+  "lastOk": "2027-01-01"
+ },
+ {
+  "name": "prolific",
+  "industry": "from job boards",
+  "ats": "greenhouse",
+  "slug": "prolific",
   "addedBy": "probe 2027-01-01",
   "lastOk": "2027-01-01"
  }
