@@ -10440,7 +10440,7 @@
   "slug": "plexus",
   "addedBy": "probe 2026-10-22",
   "lastOk": "2026-12-31",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Appspace",
@@ -15563,7 +15563,8 @@
   "ats": "recruitee",
   "slug": "ticketswap",
   "addedBy": "probe 2026-11-20",
-  "lastOk": "2027-01-01"
+  "lastOk": "2027-01-01",
+  "failCount": 1
  },
  {
   "name": "Vericast",
@@ -18408,8 +18409,7 @@
   "ats": "recruitee",
   "slug": "distilled",
   "addedBy": "probe 2026-12-09",
-  "lastOk": "2026-12-31",
-  "failCount": 1
+  "lastOk": "2027-01-01"
  },
  {
   "name": "Confidential",
@@ -19899,7 +19899,7 @@
   "tld": "de",
   "addedBy": "probe 2026-12-23",
   "lastOk": "2026-12-31",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Granted",
@@ -20111,7 +20111,7 @@
   "tld": "de",
   "addedBy": "probe 2026-12-27",
   "lastOk": "2026-12-31",
-  "failCount": 1
+  "failCount": 2
  },
  {
   "name": "Information Technology Partners",
@@ -20319,6 +20319,40 @@
   "industry": "from job boards",
   "ats": "smartrecruiters",
   "slug": "ayming",
+  "addedBy": "probe 2027-01-01",
+  "lastOk": "2027-01-01"
+ },
+ {
+  "name": "Ubica Robotics",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "ubica-robotics",
+  "tld": "de",
+  "addedBy": "probe 2027-01-01",
+  "lastOk": "2027-01-01"
+ },
+ {
+  "name": "Astreya",
+  "industry": "from job boards",
+  "ats": "lever",
+  "slug": "astreya",
+  "addedBy": "probe 2027-01-01",
+  "lastOk": "2027-01-01"
+ },
+ {
+  "name": "Certania",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "certania",
+  "tld": "de",
+  "addedBy": "probe 2027-01-01",
+  "lastOk": "2027-01-01"
+ },
+ {
+  "name": "A Place for Mom",
+  "industry": "from job boards",
+  "ats": "ashby",
+  "slug": "a-place-for-mom",
   "addedBy": "probe 2027-01-01",
   "lastOk": "2027-01-01"
  }
