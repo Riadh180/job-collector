@@ -5068,8 +5068,7 @@
   "ats": "recruitee",
   "slug": "synera",
   "addedBy": "probe 2026-10-07",
-  "lastOk": "2027-01-01",
-  "failCount": 1
+  "lastOk": "2027-01-02"
  },
  {
   "name": "Sophos",
@@ -10441,7 +10440,9 @@
   "slug": "plexus",
   "addedBy": "probe 2026-10-22",
   "lastOk": "2026-12-31",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Appspace",
@@ -18682,7 +18683,8 @@
   "ats": "recruitee",
   "slug": "brainstack",
   "addedBy": "probe 2026-12-13",
-  "lastOk": "2027-01-02"
+  "lastOk": "2027-01-02",
+  "failCount": 1
  },
  {
   "name": "Melious AI",
@@ -18707,7 +18709,8 @@
   "ats": "recruitee",
   "slug": "speedlinehub",
   "addedBy": "probe 2026-12-13",
-  "lastOk": "2027-01-02"
+  "lastOk": "2027-01-02",
+  "failCount": 1
  },
  {
   "name": "Bolster Inc.",
@@ -19899,7 +19902,9 @@
   "tld": "de",
   "addedBy": "probe 2026-12-23",
   "lastOk": "2026-12-31",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Granted",
@@ -20111,7 +20116,9 @@
   "tld": "de",
   "addedBy": "probe 2026-12-27",
   "lastOk": "2026-12-31",
-  "failCount": 4
+  "failCount": 5,
+  "disabled": true,
+  "disabledReason": "HTTP 404"
  },
  {
   "name": "Information Technology Partners",
@@ -20393,6 +20400,23 @@
   "industry": "from job boards",
   "ats": "greenhouse",
   "slug": "rubrik",
+  "addedBy": "probe 2027-01-02",
+  "lastOk": "2027-01-02"
+ },
+ {
+  "name": "Fluent",
+  "industry": "from job boards",
+  "ats": "workable",
+  "slug": "fluent",
+  "addedBy": "probe 2027-01-02",
+  "lastOk": "2027-01-02"
+ },
+ {
+  "name": "STARFACE GmbH'",
+  "industry": "from job boards",
+  "ats": "personio",
+  "slug": "starface",
+  "tld": "de",
   "addedBy": "probe 2027-01-02",
   "lastOk": "2027-01-02"
  }
